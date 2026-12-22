@@ -43,6 +43,7 @@ Car Nicobar|कार निकोबार|Car Nicobar|||e
 हम्पी||Hampi|||e
 वाराणसी||Varanasi|||e
 मिनिकॉय||Minicoy|||e
+चेतलात||Chetlat|11.683|72.70|e
 Parambikulam|परंबिकुलम (कादर क्षेत्र)|Parambikulam|||r
 Narayanpur|नारायणपुर|Narayanpur|||r
 Leh|लेह|Leh|||e

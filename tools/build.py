@@ -23,6 +23,10 @@ for f in geo['features']:
     g=f['geometry']; nm=f['properties']['ST_NM'].strip(); cs=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]
     if nm not in NAME: sys.exit('अनजान राज्य: '+nm)
     polys[NAME[nm]]=[[[proj(*c[:2]) for c in ring] for ring in poly] for poly in cs]
+# मूल नक्शे में लक्षद्वीप का सिर्फ़ मिनिकॉय था और माहे था ही नहीं: सही जगह पर, दिखने लायक बड़ा टापू (असली तट-रेखा नहीं)
+def isle(lat,lon,a=.035,b=.055): return [[proj(lon+a*math.cos(t*math.pi/8),lat+b*math.sin(t*math.pi/8)) for t in range(17)]]
+ISLES=[(10.57,72.64),(10.81,73.67),(10.09,73.64),(11.223,72.776),(10.85,72.19),(11.123,72.724),(11.483,73.005),(11.55,72.15),(11.683,72.70),(8.28,73.05)] # कवरत्ती पहले
+polys['LD']=[isle(*c) for c in ISLES]; polys['PY'].append(isle(11.701,75.537,.03,.03))
 assert len(polys)==36 and set(polys)==set(states)
 xs=[x for ps in polys.values() for po in ps for x,_ in po[0]]; ys=[y for ps in polys.values() for po in ps for _,y in po[0]]
 W=1000; sc=W/(max(xs)-min(xs)); x0,y1=min(xs),max(ys); H=(max(ys)-min(ys))*sc
@@ -44,7 +48,8 @@ def dist(x,y,ring):
 M={}
 for k,ps in polys.items():
     rings=[[px(*c) for c in po[0]] for po in ps]; holes=[[px(*c) for c in h] for po in ps for h in po[1:]]
-    big=max(rings,key=lambda r:abs(area(r))); d=''
+    big=rings[0] if k=='LD' else max(rings,key=lambda r:abs(area(r))); d=''
+    if k=='PY': big=max((r for r in rings if inside(*P(79.80,11.93),r)),key=lambda r:abs(area(r))) # पुदुच्चेरी शहर वाला हिस्सा
     dec=2 if k in('CH','LD','DN','PY','DL','SK','GA') else 1
     for r in rings+holes:
         d+='M'+'L'.join(f'{x:.{dec}f},{y:.{dec}f}' for x,y in r[:-1])+'Z'
@@ -113,8 +118,11 @@ for nm in list(play)+list(hist):
 # ---------- हर राज्य में पिन ----------
 def spread(k,need,avoid):
     m=M[k]; big=m['big']; rings=m['rings'] if k in('AN','LD','PY','DN') else [big]
-    if k in ('LD','PY','DN','CH'):   # बहुत छोटे: केंद्र के चारों ओर घुमाव में
-        cx,cy=m['c']; s={'LD':1.1,'PY':1.0,'DN':.55,'CH':.32}[k]
+    if k=='LD': # हर खेल अलग द्वीप पर, जहाँ पहले से कोई न हो
+        free=[c for c in (P(b,a) for a,b in ISLES) if all(math.hypot(c[0]-a,c[1]-b)>4 for a,b in avoid)]
+        return [free[i%len(free)] for i in range(need)]
+    if k in ('PY','DN','CH'):   # बहुत छोटे: केंद्र के चारों ओर घुमाव में
+        cx,cy=m['c']; s={'PY':1.0,'DN':.55,'CH':.32}[k]
         return [(cx+s*math.sqrt(i+.5)*math.cos(i*2.39996),cy+s*math.sqrt(i+.5)*math.sin(i*2.39996)) for i in range(need)]
     A=sum(abs(area(r)) for r in rings); step=math.sqrt(A/max(need,1))*1.05
     for _ in range(60):
