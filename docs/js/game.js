@@ -45,12 +45,12 @@ export async function play(main,g){
   if(!g.g)return void(location.hash='#/g/'+g.i); const {e,v,p}=parse(g.g),m=await engine(e); let end,mode,level=1;
   const modes=m.modes?.(v,p,e)||['solo']; mode=modes[0]; const stage=h('div',{class:'stage'}),M={ai:L("कंप्यूटर से","vs computer"),two:L("दो खिलाड़ी","Two players"),four:L("चार खिलाड़ी","Four players"),solo:""},r=m.rules?.(v,p,e);
   const start=()=>{end?.();const msg=h('p',{class:'msg',role:'status','aria-live':'polite'}),sc=h('div',{class:'score'}),body=h('div',{style:'width:100%;display:flex;flex-direction:column;align-items:center;gap:12px'}),dead={v:false};
-    stage.replaceChildren(sc,msg,body,...(r?[h('details',{class:'rules'},h('summary',null,L('नियम','Rules')),steps(L(...r)))]:[]));
+    stage.replaceChildren(sc,msg,body,...(r?[h('details',{class:'rules',open:true},h('summary',null,L('नियम','Rules')),steps(L(...r)))]:[]));
     const c={stage:body,v,p,g,e,mode,level,msg:(t,w)=>{if(dead.v)return;msg.textContent=t;msg.classList.toggle('win',!!w)},score:a=>!dead.v&&sc.replaceChildren(...a.map(([t,x,on])=>h('span',{class:on?'on':''},t,x==null?null:h('b',null,String(x))))),restart:start};
     const d=m.default(c); end=()=>{dead.v=true;d?.();end=null}};
   main.replaceChildren(h('div',{class:'arena'},h('div',{class:'abar'},h('a',{class:'back',href:'#/g/'+g.i,'aria-label':L('इतिहास पर लौटें','Back to history')},'← ',L('इतिहास','History')),h('h1',null,nm(g)),
     modes.length>1?h('select',{'aria-label':L('किसके साथ','Opponent'),onchange:x=>{mode=x.target.value;start()}},modes.map(x=>h('option',{value:x},M[x]))):null,
-    modes.includes('ai')||m.levels?h('select',{'aria-label':L('कठिनाई','Difficulty'),onchange:x=>{level=+x.target.value;start()}},[[0,L('आसान','Easy')],[1,L('मध्यम','Medium')],[2,L('कठिन','Hard')]].map(([a,b])=>h('option',{value:a,selected:a===1},b))):null,
+    (modes.includes('ai')&&m.levels!==false)||m.levels?h('select',{'aria-label':L('कठिनाई','Difficulty'),onchange:x=>{level=+x.target.value;start()}},[[0,L('आसान','Easy')],[1,L('मध्यम','Medium')],[2,L('कठिन','Hard')]].map(([a,b])=>h('option',{value:a,selected:a===1},b))):null,
     m.printable?.(v,e)?h('button',{class:'ghost',onclick:()=>print()},L('बोर्ड छापें','Print board')):null,
     h('button',{class:'ghost',onclick:start},L('नया खेल','New game'))),stage)); start(); return()=>end?.()}
 // मैदान सहायक: टीम, टॉस, घड़ी, अंक

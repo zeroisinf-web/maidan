@@ -18,3 +18,4 @@ export default function(c){const np=c.mode==='four'?4:2,p=Array(np).fill(0),u=10
     const n=p[t],j=UP[n]||DN[n];let m='';if(j){m=UP[n]?L(`${NM[n][0]} की सीढ़ी! ${n} से ${j}.`,`The ladder of ${NM[n][1]}! ${n} to ${j}.`):L(`${NM[n][0]} का साँप! ${n} से ${j}.`,`The snake of ${NM[n][1]}! ${n} to ${j}.`);p[t]=j}busy=false;
     if(p[t]===68){end=true;draw();return c.msg(L(`${nm(t)} वैकुंठ पहुँच गए!`,`${nm(t)} reached Vaikuntha!`),true)}if(r!==6)t=(t+1)%np;next(m)})()}
   next();return()=>{dead=1;clearTimeout(tm)}}
+export const levels=false;

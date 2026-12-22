@@ -103,6 +103,7 @@ canvas.cv{width:100%;max-width:min(760px,calc((100dvh - 230px)*var(--ar,1.2)));d
 .arena .line{background:var(--gd);color:var(--chalk);border-color:#ffffff55}.arena .line[aria-pressed=true]{background:var(--hal);color:var(--halink);border-color:var(--hal)}
 .rules{background:var(--pa);color:var(--ink);border-radius:var(--r);padding:16px 18px;width:100%;max-width:680px}.rules h2{font-size:21px;margin-bottom:6px}
 details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details summary::after{content:"";margin-left:auto;width:11px;height:11px;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px)}details[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
 /* डिब्बा */
 dialog{border:0;border-radius:18px;padding:0;width:min(620px,calc(100vw - 24px));max-height:min(88dvh,860px);background:var(--pa);color:var(--ink)}dialog::backdrop{background:#04130aa8}
 .dg{display:flex;flex-direction:column;max-height:inherit}.dgh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px 8px}.dgh h2{font-size:26px}.dgb{overflow-y:auto;padding:4px 18px 20px}

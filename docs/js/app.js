@@ -32,4 +32,4 @@ $('#suggest').onclick=()=>openSuggest({state:/^#\/s\/(\w\w)/.exec(location.hash)
 addEventListener('hashchange',()=>route().catch(fail));
 const fail=e=>{console.error(e);main.replaceChildren(h('p',{class:'boot'},L('यह पन्ना नहीं खुल पाया। इंटरनेट देखकर दोबारा कोशिश करें। ','This page could not open. Check your connection and try again. '),h('button',{class:'cta',onclick:()=>location.reload()},L('दोबारा खोलें','Reload'))))};
 chrome();load().then(route).catch(fail);
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!location.host.includes('claude'))navigator.serviceWorker.register('sw.js').catch(()=>{});

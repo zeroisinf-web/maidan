@@ -1,6 +1,6 @@
 import {h,s,L,D,CAT,cat,marble,nm,sn,short,item,nf,calm,LANG,stat} from './core.js';
 // लेबल की जगह: जहाँ राज्य छोटा है वहाँ रेखा खींचकर बाहर
-const OFF={DL:[118,-46],CH:[-150,-44],GA:[-74,30],DN:[-92,22],PY:[74,8],LD:[40,42],SK:[-26,-56],TR:[-52,74],MZ:[26,84],MN:[108,28],NL:[108,2],ML:[-58,62],AN:[-84,0],KL:[-84,-6],HR:[-134,34],PB:[-138,-4],UK:[100,-14],HP:[112,-28],JK:[-96,6],AS:[-52,-62],WB:[74,58],AR:[-30,-62]};
+const OFF={DL:[118,-46],CH:[-150,-44],GA:[-74,30],DN:[-92,22],PY:[74,8],LD:[40,42],SK:[-26,-56],TR:[-9,96],MZ:[26,84],MN:[108,28],NL:[108,2],ML:[-58,62],AN:[-84,0],KL:[-84,-6],HR:[-134,34],PB:[-138,-4],UK:[100,-14],HP:[112,-28],JK:[-96,6],AS:[-52,-62],WB:[56,46],AR:[-30,-62]};
 const FILL=['var(--clay)','var(--clay2)','var(--clay3)','var(--clay4)'];
 const TONE={JK:0,LA:3,HP:2,PB:3,CH:1,HR:1,DL:0,UK:0,UP:3,RJ:2,GJ:3,MP:1,BR:0,JH:2,WB:1,SK:3,AS:2,AR:0,NL:3,MN:1,MZ:3,TR:0,ML:3,OD:3,CG:0,MH:0,GA:1,KA:3,TG:2,AP:1,TN:2,KL:0,PY:3,LD:0,AN:2,DN:1};
 export default function home(root,k,q){
