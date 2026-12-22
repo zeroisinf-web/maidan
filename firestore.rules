@@ -3,13 +3,13 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{db}/documents {
     match /suggestions/{id} {
-      function txt(k, n) { return request.resource.data[k] is string && request.resource.data[k].size() <= n; }
+      // हर खाना लेख हो, तय लंबाई में हो और उसमें वेबसाइट का पता न हो
+      function txt(k, n) { return request.resource.data[k] is string && request.resource.data[k].size() <= n && !request.resource.data[k].matches('(?is).*(https?:|www[.]).*'); }
       allow read: if true;
       allow create: if request.resource.data.keys().hasOnly(['name','aka','state','place','how','by','at','reports','ok'])
         && txt('name',80) && request.resource.data.name.size() >= 2
         && txt('aka',120) && txt('state',2) && txt('place',120)
         && txt('how',1500) && request.resource.data.how.size() >= 8 && txt('by',60)
-        && !request.resource.data.how.matches('(?s).*https?:.*')
         && request.resource.data.at == request.time
         && request.resource.data.reports == 0 && request.resource.data.ok == false;
       allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reports'])
