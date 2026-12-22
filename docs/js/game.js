@@ -50,7 +50,7 @@ export async function play(main,g){
     const d=m.default(c); end=()=>{dead.v=true;d?.();end=null}};
   main.replaceChildren(h('div',{class:'arena'},h('div',{class:'abar'},h('a',{class:'back',href:'#/g/'+g.i,'aria-label':L('इतिहास पर लौटें','Back to history')},'← ',L('इतिहास','History')),h('h1',null,nm(g)),
     modes.length>1?h('select',{'aria-label':L('किसके साथ','Opponent'),onchange:x=>{mode=x.target.value;start()}},modes.map(x=>h('option',{value:x},M[x]))):null,
-    modes.includes('ai')?h('select',{'aria-label':L('कठिनाई','Difficulty'),onchange:x=>{level=+x.target.value;start()}},[[0,L('आसान','Easy')],[1,L('मध्यम','Medium')],[2,L('कठिन','Hard')]].map(([a,b])=>h('option',{value:a,selected:a===1},b))):null,
+    modes.includes('ai')||m.levels?h('select',{'aria-label':L('कठिनाई','Difficulty'),onchange:x=>{level=+x.target.value;start()}},[[0,L('आसान','Easy')],[1,L('मध्यम','Medium')],[2,L('कठिन','Hard')]].map(([a,b])=>h('option',{value:a,selected:a===1},b))):null,
     m.printable?.(v,e)?h('button',{class:'ghost',onclick:()=>print()},L('बोर्ड छापें','Print board')):null,
     h('button',{class:'ghost',onclick:start},L('नया खेल','New game'))),stage)); start(); return()=>end?.()}
 // मैदान सहायक: टीम, टॉस, घड़ी, अंक

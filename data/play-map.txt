@@ -116,7 +116,7 @@ cards:naqsh = Naqsh
 cards:rummy = Indian Rummy ; Open Rummy (Rajasthan) ; Fish (Bengal Rummy) ; Marriage (Card game)
 cards:bid28 = Twenty-eight (28) ; Twenty-nine (29) ; 304 (Three nought four) ; Fifty-six (56)
 # --- छूना-पकड़ना ---
-chase:tag = Pakdam-Pakdai (Tag) ; Surr ; Champo ; Chor-Sipahi ; Dongal Ata ; Hau Khel ; Lakkar Kath ; Bichhu Katta ; Amrit Brichh ; Bechhu Aata ; Chalak Chalanu ; Duka Dukaual ; Jhabar ; Odiyadal ; Tar Lotoknga ; Chhampa Daud ; Muria Chase Game (Ganda) ; Altanal Samti ; Hinam Turnam ; Urli Burli ; Hole Taso Dukanaram ; Ao Cow Catching ; Purampokku ; Kaya Pazhama
+chase:tag = Pakdam-Pakdai (Tag) ; Surr ; Champo ; Chor-Sipahi ; Dongal Ata ; Hau Khel ; Lakkar Kath ; Bichhu Katta ; Amrit Brichh ; Bechhu Aata ; Chalak Chalanu ; Duka Dukaual ; Jhabar ; Odiyadal ; Tar Lotoknga ; Chhampa Daud ; Muria Chase Game ; Altanal Samti ; Hinam Turnam ; Urli Burli ; Hole Taso Dukanaram ; Ao Cow Catching ; Purampokku ; Kaya Pazhama
 chase:safe?s=stones = Nadi-Parvat ; Nalugu Rallu Aata ; Jethol-kala ; Mankada Kumbhira
 chase:safe?s=pillars = Char Khamb (Four Pillars) ; Khambyani ; Naku Kallu Aata
 chase:safe?s=trees = Aati-Paati (Tree Tag) ; Jhad Bendra ; Chilhor ; Dal ma Chadhan-Utaran
