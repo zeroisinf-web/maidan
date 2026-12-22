@@ -1,0 +1,20 @@
+rules_version = '2';
+// सुझाव-डिब्बा: कोई भी पढ़ और जोड़ सकता है; बदलना या मिटाना सिर्फ़ मालिक (फ़ायरबेस कंसोल से)।
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /suggestions/{id} {
+      function txt(k, n) { return request.resource.data[k] is string && request.resource.data[k].size() <= n; }
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['name','aka','state','place','how','by','at','reports','ok'])
+        && txt('name',80) && request.resource.data.name.size() >= 2
+        && txt('aka',120) && txt('state',2) && txt('place',120)
+        && txt('how',1500) && request.resource.data.how.size() >= 8 && txt('by',60)
+        && !request.resource.data.how.matches('(?s).*https?:.*')
+        && request.resource.data.at == request.time
+        && request.resource.data.reports == 0 && request.resource.data.ok == false;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reports'])
+        && request.resource.data.reports == resource.data.reports + 1;
+      allow delete: if false;
+    }
+  }
+}
