@@ -1,5 +1,5 @@
 // बिना इंटरनेट भी चले: पहली बार सब कुछ सँभालकर रखो, फिर हर बार पीछे से ताज़ा करते रहो
-const C='maidan-1',E='graph align sow race chess snakes pasa solo kit cards chase guess words carrom aim hop bat goal dodge spin power duel rush rhythm toss'.split(' ');
+const C='maidan-2',E='graph align sow race chess snakes pasa solo kit cards chase guess words carrom aim hop bat goal dodge spin power duel rush rhythm toss cue seep lit'.split(' ');
 const A=['./','config.js','manifest.webmanifest','icon.svg','css/app.css','data/games.json','data/map.json',...['app','core','home','pages','suggest','game','how'].map(f=>`js/${f}.js`),...E.map(f=>`js/engines/${f}.js`),...['devanagari-400','devanagari-600','devanagari-800','latin-400','latin-600','latin-800','latin-ext-400'].map(f=>`fonts/mukta-${f}-normal.woff2`),'fonts/mukta-mahee-gurmukhi-600-normal.woff2','fonts/mukta-malar-tamil-600-normal.woff2','fonts/mukta-vaani-gujarati-600-normal.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(A)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

@@ -127,7 +127,7 @@
 अट्ठाईस|Twenty-eight (28)|28;Irupathiyettu|KL,BR|4|B|WEN|D||केरल और बिहार, दोनों में बहुत लोकप्रिय
 तीन-दो-पाँच|3-2-5 (Teen Do Paanch)|પાંચ ત્રણ બે|IN,GJ|4|C|WEN,GJV|D||
 काचूफूल (जजमेंट)|Kachufool|Judgement|GJ,MH,IN|4|C|WEN|D||
-लिटरेचर|Literature|Sets|IN,KL,TN|4|C|WEN|D||
+लिटरेचर|Literature|Sets|IN,KL,TN|4|C|WEN,PAG|D||
 मैरिज|Marriage (Card game)|Marriage|SK,WB,IN|4|C|WEN|D||
 भारतीय रमी|Indian Rummy|Paplu;Rummy;રમી|IN|4|C|WEN,GJV|D||बिना पैसे के
 तीन सौ चार|304 (Three nought four)|304|TN,KL|4|C|WEN|D||

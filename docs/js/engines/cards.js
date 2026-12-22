@@ -26,19 +26,19 @@ const RU={court:[['चार खिलाड़ी, आमने-सामने
 export const rules=v=>RU[v];
 export const DB={shuf,deck,F};
 // ---------- पत्ता ----------
-function card(c,{on,dim,sm,pick,back}={}){
+export function card(c,{on,dim,sm,pick,back}={}){
   const st=`position:relative;display:inline-block;flex:none;width:${sm?50:58}px;height:${sm?72:84}px;border-radius:8px;border:${pick?'3px solid #0b5cff':'1px solid #0006'};background:${back?'repeating-linear-gradient(45deg,#8c1c13 0 6px,#b3392d 6px 12px)':'#fffdf6'};padding:0;box-shadow:0 1px 3px #0005;opacity:${dim?.45:1};line-height:1;font-weight:800;${pick?'translate:0 -10px;':''}`;
   if(back)return h('span',{style:st});let lab,inner;
   if(c.g){lab=L(...c.g);inner=h('span',{style:`position:absolute;inset:0;border-radius:50%;margin:${sm?'11px 0':'13px 0'};background:${c.col};color:#fff;display:grid;place-content:center;text-align:center`},h('b',{style:'font-size:19px'},c.r===12?L('राजा','Raja'):c.r===11?L('मंत्री','Mir'):String(c.r)),h('span',{style:'font-size:12px;margin-top:3px'},lab))}
   else{lab=L(...SU[c.s]);inner=[h('span',{style:`position:absolute;left:6px;top:6px;font-size:${sm?18:21}px;color:${SU[c.s][2]}`},String(rk(c.r))),s('svg',{viewBox:'0 0 24 24',style:`position:absolute;right:5px;bottom:6px;width:${sm?24:30}px;height:${sm?24:30}px`},s('path',{d:PIP[c.s],fill:SU[c.s][2]})),s('svg',{viewBox:'0 0 24 24',style:`position:absolute;left:6px;top:${sm?27:31}px;width:13px;height:13px`},s('path',{d:PIP[c.s],fill:SU[c.s][2]}))]}
   return h(on?'button':'span',{style:st+(on?'cursor:pointer':''),onclick:on,'aria-label':`${rk(c.r)} ${lab}`},inner)}
-const again=(c,a)=>a.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')));
-const row=(a,g=5)=>h('div',{style:`display:flex;flex-wrap:wrap;gap:${g}px;justify-content:center`},a);
-const big=(t,f)=>h('button',{class:'line',style:'min-width:56px',onclick:f},t);
+export const again=(c,a)=>a.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')));
+export const row=(a,g=5)=>h('div',{style:`display:flex;flex-wrap:wrap;gap:${g}px;justify-content:center`},a);
+export const big=(t,f)=>h('button',{class:'line',style:'min-width:56px',onclick:f},t);
 const suitIcon=x=>h('span',{style:'display:inline-flex;gap:6px;align-items:center;background:#fffdf6;color:#1b1206;border-radius:99px;padding:2px 12px'},L('तुरुप: ','Trump: '),s('svg',{viewBox:'0 0 24 24',width:18,height:18},s('path',{d:PIP[x],fill:SU[x][2]})),L(SU[x][0],SU[x][1]));
 export default function(c){const {v}=c;let dead=false,tms=[];const wait=(f,ms)=>{tms.push(setTimeout(()=>{if(!dead)f()},calm.matches?Math.min(ms,250):ms))};const area=h('div',{style:'width:100%;display:flex;flex-direction:column;gap:16px;align-items:center'});c.stage.append(area);
   const X={c,v,area,wait,dead:()=>dead};({satti,bhabhi,teenpatti,naqsh,rummy,match}[v]||tricks)(X);return()=>{dead=true;tms.forEach(clearTimeout)}}
-const NM=(np,i,tm)=>i===0?L('आप','You'):tm&&i===2?L('साथी','Partner'):np===2?L('कंप्यूटर','Computer'):L(['','रमा','श्याम','मीरा'][i],['','Rama','Shyam','Meera'][i]);
+export const NM=(np,i,tm)=>i===0?L('आप','You'):tm&&i===2?L('साथी','Partner'):np===2?L('कंप्यूटर','Computer'):L(['','रमा','श्याम','मीरा'][i],['','Rama','Shyam','Meera'][i]);
 // ---------- हाथ बनाने वाले खेल ----------
 function tricks({c,v,area,wait}){
   const f={...F[v]},np=f.np,e=c.g?.e||'',dbl=v==='bid28'&&/56/.test(e),p304=/304/.test(e),p29=/29/.test(e);let H,trump,trick,lead,turn,won,tens,pts,rnd=1,tot=Array(np).fill(0),bids,maker=0,target,bidder,open=true,phase='',dealer=0,hiddenBy;
