@@ -1,0 +1,86 @@
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+गेड़ी|Gedi|Gedi race;बोगोली ठेंगिया;Bogoli thengia;गेंड़ी;চাক ঘোঁৰা বাঁহৰ ঠেং;பொய்க்கால் நடை;Bamboo stick walk;পেং খেল|CG,OD,AS,AR|9|A|WEB,ODP,IKS,WAS,CGH|S|हरेली पर्व|बाँस पर चलना
+फुगड़ी|Fugdi|फुगड़ी|CG,MH,GA|10|A|CGK,CGG|S||
+भिर्री|Bhirri|भिर्री|CG|10|A|CGK|S||फिरकी
+कुचि|Kuchi|कुचि|CG|10|A|CGK|Q||
+संडउवा|Sandauva|संडउवा|CG|10|A|CGK|Q||
+तरोई फूल|Taroi Phool|तरोईफूल|CG|10|A|CGK|Q||
+फोदा|Foda|फोदा|CG|7|A|CGK|S||
+टेकन|Tekan|टेकन|CG|10|A|CGK|Q||
+चूरी-लुकउल|Churi Lukaul|चुरी लुकउल;चूरी लुकौवला;चूड़ी;வளையல் விளையாட்டு|CG,TN|10|A|CGK,CGH,WTA|S||चूड़ी छिपाना-ढूँढना
+धायगोड़|Dhaygod|धायगोड़|CG|10|A|CGK|Q||
+बिरो|Biro|बिरो|CG|10|A|CGK|Q||
+खुडुवा|Khuduwa|खुडुवा|CG|5|A|CGG|S||छत्तीसगढ़ी कबड्डी जैसा
+डांडी-पौहा|Dandi Pauha|डांडी पौहा;डांड़ी-पऊहा|CG|5|A|CGG,CGH|S||
+इल्लर-डिल्लर|Illar Dillar|इल्लर-डिल्लर|CG|10|A|CGK|Q||
+अजला-बजला|Ajla Bajla|अजला-बजला|CG|10|A|CGG|Q||
+गिदिगादा|Gidigada|गिदिगादा|CG|6|A|CGK|S||
+फल्ली|Falli|फल्ली|CG|5|A|CGK|S||
+परी-पखरा|Pari Pakhra|परी-पखरा;परी परवरा|CG|5|A|CGK|S||
+उलानबाँटी|Ulanbanti|उलानबांटी|CG|10|A|CGK|S||कलाबाज़ी
+ईभ्भा|Ibbha|ईभ्भा|CG|6|A|CGK|Q||
+नौगोटिया|Naugotiya|नौगाटिया|CG|1|A|CGK|Q||
+चुहउल|Chuhaul|चुहउल|CG|10|A|CGK|Q||
+सोना-चाँदी|Sona Chandi|सोना-चांदी|CG|10|A|CGK|Q||
+अल्लग-कूद|Allag Kood|अल्लग-कूद|CG|10|A|CGK|S||
+झाड़-बेंदरा|Jhad Bendra|झाड़ बेंदरा|CG|5|A|CGK|S||पेड़-बंदर, सबसे पुराना माना गया
+सूर|Sur|सूर|CG|5|A|CGH|Q||
+चर्रा|Charra|चर्रा|CG|5|A|CGH|Q||
+घानी-मुनी घोर दे|Ghani Muni|घानी मुनी घोर दे|CG|10|A|CGH|S||
+चिंगरी-बरबट्टी|Chingri Barbatti|चिंगरी बरबट्टी|CG|10|A|CGH|Q||
+बितंगी|Bitangi|बितंगी|CG|7|A|CGH|Q||
+कांदली|Kandli|कांदली|CG|10|A|CGH|Q||
+लाठी-सुरौला|Lathi Suraula|लाठी-सुरौला|CG|6|A|CGH|Q||
+साँखली|Sankhli|Sankhali|CG|5|A|WEB|Q||
+धनुष-बाण (बैगा)|Baiga Dhanushban|Dhanushban|MP,CG|6|A|BAI|D|बैहर, बालाघाट|
+भाला-फेंक (बैगा)|Bhalafenk|Bhalafenk|MP|6|A|BAI|S|बैहर, बालाघाट|
+लीपा-पोती|Lipa-poti|Lipa-poti|MP|9|A|BAI|S|बैहर, बालाघाट|
+बजनी (बैगा कुश्ती)|Bajni|Vajni game|MP|8|A|BAI|S|बैहर, बालाघाट|
+धुकधुकड़ियाँ|Dhukdhukdiyan|Dhukdhukdiyan|MP|9|A|WEB|S|भील अंचल|उथले पानी में लुका-छिपी
+गिप्पी|Gippi|गिप्पी|MP,UP|5|A|BUN|Q|बुंदेलखंड|
+तीर-धनुष|Teer Dhanush|teer-dhanush;কাঁড় খেল;విలువిద్య;வில்லுக்குச்சி|IN,BR,AS,AP|6|C|SAH,WAS,WTE|D||
+एखट-दुखट|Ekhat Dukhat|ekhat-dukhat|BR|5|A|SAH|S||
+कट्टम-कुट्टई|Kattam Kuttai|kattam-kuttai|BR|1|A|SAH|D||
+सेक्कोर / भौंरा|Sekkor|Sekkor;Sekor;Bhowra|JH|7|A|IKS,TIT|D|खूँटी|मुंडा समुदाय का लट्टू-युद्ध
+काती|Kati|Santhal katti;काती;Kati|JH,OD,WB|6|A|IKS,TIT,WHI|S|कोल्हान, मयूरभंज|संथाल
+फोदी|Phodi|Phodi|JH|6|A|TIT|S|खूँटी, तमाड़|मुंडा हॉकी
+छूर|Chhur|Chhur|JH|5|A|WEB|Q||
+तिल-गुटी|Til Guti|Til-guti|JH|7|A|WEB|Q||मुंडा
+कौड़ी-इनु|Kouri Inu|kouri-inu|JH|2|A|WEB|Q||मुंडा
+डुंडू-खेल|Dundu Khel|Dundu-khel|JH|6|A|WEB|Q||मुंडा
+कंतारा-कंतारा|Kantara Kantara|kantara-kantara|JH|10|A|WEB|Q||मुंडा
+बिट्टी|Bitti||JH|6|A|WEB|Q||
+अइंख-मुंदवल खइतकुल|Ainkh Mundwal|Ainkh Mundwal Khaitkul|JH|5|A|WEB|Q||
+झेलुवा|Jheluwa||JH|10|A|WEB|Q||
+छलकउवा|Chhalkauwa||JH|9|A|WEB|Q||
+पानी में छुआ-छुई|Pani mein Chhuachhui||JH,TN|9|A|WEB,WTA|S||பानी
+हड़ा-पोटा|Hada Pota||JH|10|A|WEB|Q||
+ठेंगा-गबवइल|Thenga Gabawail||JH|6|A|WEB|Q||
+घापी|Ghapi|Ghhapi|JH|6|A|WEB|Q||
+पुची|Puchi|ପୁଚି ଖେଳ;Thia Puchi|OD|10|A|WOR,WEN,ODP|S||कुमार पूर्णिमा पर लड़कियों का खेल
+गउड़ बाड़ी|Gauda Badi|ଗଉଡ଼ ବାଡ଼ି ଖେଳ;Badi Khela|OD|8|A|WOR,ODP|S||ग्वालों का लाठी-खेल
+गह्मा डियाँ|Gahma Diaan|ଗହ୍ମା ଡିଆଁ|OD|9|A|WOR|S||मिट्टी के टीले से कूदना
+चकी-बाड़ी|Chaki Badi|Chaki Khela;Chaki badi|OD|6|A|IKS,TIT|S|सुकिंदा (जाजपुर)|जुआंग समुदाय
+खपरा डियाँ|Khapara Dian|Khapara Dian|OD|5|A|WEB|S|ब्रह्मपुर|
+दउड़ी डियाँ|Daudi Dian|Daudi Dian|OD|10|A|WEB|S|ब्रह्मपुर|रस्सी-कूद का रूप
+राजा डोली|Raja Doli|Raja Doli|OD|9|A|WEB|S||रज पर्व का झूला
+गुची-तांडू|Guchi Tandu|Guchi Tandu|OD|6|A|WEB|Q||
+मुदी-लुचा|Mudi Lucha|Mudi lucha;மோதிரம் வைத்தல்|OD,TN|10|A|ODP,WTA|S||अँगूठी छिपाना; विवाह की रस्म
+चास-बास|Chasabasa|Chasabasa|OD|10|A|ODP|Q||
+हाट-बिका|Hatabika|Hatabika;சீப்பு விற்கிறது|OD|10|A|ODP|Q||
+कठाजीबा|Kathajiba|Kathajiba|OD|10|A|ODP|Q||
+माँकड़-कुंभीर|Mankada Kumbhira|Mankada-Kumbhira|OD|5|A|ODP|S||बंदर-मगर, पंचतंत्र की कथा से
+पाइका अखाड़ा|Paika Akhada|Paika akhada|OD|8|A|WEN|S|खुर्दा|
+नौका बाइच|Nouka Baich|Nouka Baich|WB,TR,AS|9|A|WEN|S||
+लाठी खेला|Lathi Khela|Lathi khela;লাঠি খেল;তৰোৱাল খেল|WB,AS,OD|8|A|WEN,WAS|S||
+गाइगोदानी|Gaigodani||WB|6|A|WEN|S||कीचड़ में छड़ी गाड़ना
+अयांग-अयांग|Ayanga Ayanga||WB|5|A|WEN|S||बाघ घेरे से बकरियाँ खींचता है
+चिक्का|Chikka|Chikka|WB,UP,BR|8|A|WEN|S||रेखा के आर-पार खींचकर गिराना
+एलाटिंग-बेलाटिंग|Elating Belating||WB|10|A|WEN|S||दो पंक्तियाँ, गीत, और खिलाड़ी खींचना
+बऊची|Bouchi|Baucchi|WB|5|A|WEN|S||"दुल्हन" को छुड़ाना
+छी-छत्तर|Chhi Chhattar||WB|5|A|WEN|S||चील घेरा तोड़कर भागती है
+गोलाप-टगर|Golap Tagar|Phul Tokka|WB|10|A|WEN|S||आँख बंद, माथा किसने छुआ?
+गोल्लाछूट / गेल्ला छुट|Gollachut|Gella-Chutt;Gella chhutt|TR,WB|5|A|IKS,WEN|S||
+होलदुग|Holdug||WB|9|A|WEN|S||पानी में पकड़म-पकड़ाई
+मुर्गों की लड़ाई|Cockfighting|Cock fighting;কুকুৰা যুঁজ;Kolikatta;சேவல் சண்டை;கத்திக்கட்டு சேவல் சண்டை;ਕੁੱਕੜਾਂ ਦੀ ਲੜਾਈ|WB,TN,AP,KA,AS,OD,JH,NL,PB|9|B|WEN,WTA,WTS,WAS,WPA|H||जानवर: केवल इतिहास
+लाब्बो-डाल|Labbo Daal|Soljhapta|WB|5|A|WEN|Q||

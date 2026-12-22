@@ -1,0 +1,142 @@
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+चतुरंग|Chaturanga|চতুরঙ্গ;ಚದುರಂಗದ ಕಾಯಿ;Chaturanga (al-Adli);Chaturanga (al-Biruni)|IN,UP|1|B|LUD,WEN,GJV|D|उत्तर भारत|शतरंज का पूर्वज; उत्पत्ति पर ईरान का दावा भी दिखाया जाएगा
+चतुरंग 12×12|Chaturanga (12x12)||MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|
+चतुरंग 14×14 (हरिहरचतुरंग)|Chaturanga (14x14)||OD|1|B|LUD|D|कटक@20.46,85.88|
+चतुरंग 14×14 (क्रीड़ाकौशल्य)|Chaturanga (Kridakausalya 14x14)||MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|
+चतुरंग (क्रीड़ाकौशल्य)|Chaturanga (Kridakausalya)||MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|
+चतुरंग (पायगुंडे)|Chaturanga (Payagunda)||UP|1|B|LUD|D|वाराणसी@25.32,82.97|
+चतुराजी|Chaturaji|Four-Handed Chaturanga;Four-Player Chaturanga (al-Biruni);चार खिलाड़ी चतुरंग|IN,WB|1|B|LUD|D||पासे से चार खिलाड़ी
+सर्वतोभद्र|Sarvatobhadra||KA|1|B|LUD,MAN|D|कल्याण (चालुक्य राजधानी)|मानसोल्लास
+चित्तभ्रमणृपस्य खेलनम्|Cittabhramanrpasya Khelanam||MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|
+क्रीड़ा बुद्धिबलाश्रिता|Krida Buddhibalasrita||UP|1|B|LUD|D|वाराणसी@25.27,82.73|
+हिंदुस्तानी शतरंज|Hindustani Chess|Shatranj;बुद्धिबळ;చదరంగం (ఆట)|UP,IN|1|B|LUD,WMR,WTE,GJV|D|वाराणसी@25.32,82.97|
+पारसी शतरंज|Parsi Chess||MH|1|B|LUD|D|मुंबई@19.07,72.87|
+शतरंज दीवाना शाह|Shatranj Diwana Shah||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+शतरंज शेर-बकरी|Shatranj Shir Bakri||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+शतरंज 12×12 (पटियाला)|Shatranj (12x12)||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+शतरंज 14×14 (पटियाला)|Shatranj (14x14)||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+क़तरंज|Qatranj||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+शत्र इख़ पदान|Shatr ikh Padan||PB|1|A|LUD|D|पटियाला@30.34,76.38|
+रूमी शतरंज|Rumi Shatranj||IN|1|C|LUD|D||
+शतरंज (10×10, क्रीड़ाकौशल्य)|Shataranja||MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|
+घोड़े की चाल (अश्व-भ्रमण)|Knight's Tour||IN,KA|1|C|LUD|D||एक खिलाड़ी की पहेली
+अष्टापद|Ashtapada||IN,BR|1|B|LUD,PLI|R|प्राचीन मगध|नियम खो चुके
+दशपद|Dasapada||IN,BR|1|B|LUD,PLI|R|प्राचीन मगध|नियम खो चुके
+आकाश अष्टापद|Akasam Ashtapadam|Akasa|IN,BR|1|B|PLI|R|प्राचीन मगध|बिना बिसात, मन में खेला जाता था
+लोथल की बिसात|Lothal Game||GJ|1|A|LUD|R|लोथल@22.52,72.25|हड़प्पा काल की बिसात; नियम अज्ञात
+नागार्जुनकोंडा की बिसात|Nagarjunakonda Game||AP|1|A|LUD|R|नागार्जुनकोंडा@16.52,79.25|पत्थर पर खुदी
+बादामी की बिसात|Badami Game||KA|1|A|LUD|R|बादामी@15.92,75.68|पत्थर पर खुदी
+भुवनेश्वर की बिसात|Bhubaneswar Game||OD|1|A|LUD|R|भुवनेश्वर@20.24,85.84|मंदिर पर खुदी
+विजयनगर की बिसात|Vijayanagara Game||KA|1|A|LUD|R|हम्पी@15.32,76.47|पत्थर पर खुदी
+बाघ-बकरी|Bagh-Bakri|Bagh Bukree;Bagh Chagol;Bagha Chheli;Bagh-Cheli;Sher Bakr;Sher-bakar;வாக்;বাঘবোল;Bagh chal;Baghchal|IN,GA,RJ,MH,OD,AS,SK,UK,PB,CG|1|C|LUD,WEN,WAS,ODP|D||परिवार का सामान्य नाम
+आडु-पुलि आट्टम|Aadu Puli Attam|Adu Puli Attam;ஆடு புலி ஆட்டம்|TN|1|A|IKS,WTA|D||
+पुलिजूदम|Puli Joodam|Pulijudamu;పులిజూదం;పులి మేక (పులిజూదం);Puli-mekalu;Pulijudamu (Three Tigers);Pulijudamu (Four Tigers)|AP,TG,KA|1|A|LUD,WTE,WEN,ADP|D|विजयनगर क्षेत्र@15.32,76.47|
+हुलि-मने आटा|Huli-Mane Ata||KA|1|A|LUD|D|हम्पी@15.32,76.47|
+मैसूर बाघ खेल (एक बाघ)|Mysore Tiger Game||KA|1|A|LUD|D|मैसूर@12.30,76.64|
+मैसूर बाघ खेल (दो बाघ)|Mysore Tiger Game (Two Tigers)||KA|1|A|LUD|D|मैसूर@12.30,76.64|
+मैसूर बाघ खेल (तीन बाघ)|Mysore Tiger Game (Three Tigers)||KA|1|A|LUD|D|मैसूर@12.30,76.64|
+पंद्रह कुत्ते और बाघ|Pathinanchu Nayum Puliyum|പതിനഞ്ചു നായും പുലിയും|KL|1|A|WML|D||
+अट्ठाईस कुत्ते और बाघ|28 Nayum Puliyum|28 നായും പുലിയും|KL|1|A|WML|D||
+नरियुम पुलियुम|Nariyum Puliyum|നരിയും പുലിയും കളി|KL|1|A|WML|Q||सियार और बाघ
+बाघ-बंदी|Bagh Bandi||WB|1|A|LUD,WEN|D|सुंदरबन क्षेत्र@22.59,88.93|
+बाघ बट्टी|Bagh Batti||UK|1|A|LUD|D|गढ़वाल|
+बाघा गुटी|Bagha Guti||BR|1|A|LUD|D|पटना@25.61,85.15|
+भेड़ी-बाखरी|Bheri Bakhri||UK|1|A|LUD|D|गढ़वाल|
+ओड़िशा बाघ खेल (एक बाघ)|Orissa Tiger Game (One Tiger)||OD|1|A|LUD|D||
+ओड़िशा बाघ खेल (चार बाघ)|Orissa Tiger Game (Four Tigers)||OD|1|A|LUD|D||
+बाम ब्लांग बेह ख्ला|Bam Blang Beh Khla|khla bam blang|ML|1|A|LUD,MLC|D|जयंतिया पहाड़ियाँ@25.45,92.21|बकरी खाना, बाघ भगाना
+कुलाओचल|Kulaochal||JH|1|A|LUD|D|हो आदिवासी क्षेत्र|
+मुद्रुंगगम|Mudrunggum||TG,KA,MH|1|B|LUD|D|दक्कन|
+कौआ (काऊआ)|Kaooa||MP|1|A|LUD,WEN|D|कटनी क्षेत्र@23.40,80.06|पाँच कोने वाले तारे पर
+माओ नागा बाघ खेल|Mao Naga Tiger Game||MN|1|A|LUD|D|माओ क्षेत्र|
+सुमी नागा बाघ खेल|Sumi Naga Game (Hunt)||NL|1|A|LUD|D|ज़ुन्हेबोटो क्षेत्र|
+रोंगमेई नागा बाघ खेल|Rongmei Naga Hunt Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
+मुग़ल-पठान (सोलह गोटी)|Mughal Pathan|Mogul Putt'han;Sholo Guti;Shulo Guti;सोलह गोटी;ਬਾਰਾਂ ਟਾਹਣੀ;ਬਾਰਾਂ ਟਹਿਣੀ;Barah tahni;ষোল্ল গুটি;কচুগুটি খেল|IN,WB,MP,PB,AS,UP|1|C|LUD,WEN,BUN,WPM,WAS|D|बीरभूम-बर्धमान@23.69,86.97|
+लाउ काटा काटी|Lau Kata Kati||WB,UP|1|A|LUD,WEN|D|बर्धमान@23.23,87.86|
+दस गुटी|Dash Guti|Dash-guti|MP,UP,WB|1|A|LUD,WEN|D|कटनी@23.40,80.06|
+एगारा गुटी|Egara Guti|Egara-guti|MH,WB|1|A|LUD,WEN|D|नागपुर@21.18,79.66|
+अठारह गुटी|Ahtarah Guti||UP,MP|1|A|LUD|D|चित्रकूट@25.21,80.92|
+बारह गुटी|Bara Guti|Bara Guti (Bihar)|HP,PB,BR|1|A|LUD|D|शिमला क्षेत्र@31.05,77.41|बिहार में गोल बिसात वाला अलग रूप
+बीस गुटिया|Bis Gutiya||BR|1|A|LUD|D|पटना@25.59,85.19|
+चालीस घुटिया|Challis Ghutia|Challis Ghutia (Titagarh)|WB,UP|1|A|LUD|D|कोलकाता@22.59,88.38|
+गोल इक्कीस|Gol Ekuish|Gol-skuish|MP,WB|1|A|LUD,WEN|D|कटनी@23.40,80.06|
+कौआ दोड़की|Kaua Dorki||UP|1|A|LUD|D|प्रयागराज@25.36,81.40|
+लाम पुसरी|Lam Pusri||WB,SK|1|A|LUD|D|तीस्ता घाटी|
+लाम तुर्की|Lam Turki||IN|1|C|LUD|D||अकेले खेलने वाला
+नौ गुटिया बैठानेका|Nao Gutiya Baithaneka||BR|1|A|LUD|D|पटना@25.61,85.15|अकेले खेलने वाला
+राम तीर|Ram Tir||BR|1|A|LUD|D|पटना@25.61,85.15|
+प्रेतवा|Pretwa||BR|1|A|IKS,LUD|D||गोल बिसात
+पाम पैत|Pam Pait||ML,AS|1|A|LUD|D|जयंतिया पहाड़ियाँ@25.45,92.21|
+तुले पैद|Tule Paid||ML,AS|1|A|LUD|D|जयंतिया पहाड़ियाँ@25.45,92.21|
+रत्ती-चित्ती-बकरी|Ratti-Chitti-Bakri||PB|1|B|LUD|D||अविभाजित पंजाब
+पड़ैवेट्टु|Padaivettu|പടവെട്ട് കളി|TN,KL|1|A|LUD,WML|D||
+तबलन|Tablan||KA|1|A|LUD|D|मैसूर@12.30,76.64|
+टाब्ला फळे|Tabulfale|Tablam;Tabul Phale|GA|2|A|WEB|Q|साल्सेत|पुनर्जीवन की ख़बरें; नियम जुटाने बाक़ी
+टिकटेम|Tiktem|Ticktem|GA|1|A|WEB|D||तीन गोटी एक सीध में
+श्मशान-द्यूत|Smasandyutakankarikrida|Smasandyutakankarikrida (Allahabad);Smasandyutakankarikrida (Large Triangles)|MH,UP|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|घर में खेलना मना था
+मणिपुर नागा मार-खेल|Manipur Capturing Game||MN|1|A|LUD|D||
+रोंगमेई नागा सीध-खेल|Rongmei Naga Alignment Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
+रोंगमेई नागा मार-खेल|Rongmei Naga Capturing Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
+सुमी नागा युद्ध-खेल|Sumi Naga Game (War)||NL|1|A|LUD|D|ज़ुन्हेबोटो क्षेत्र|
+तेरह्यूचू|Terhuchu|Terhüchü;Terhuchu (Small)|NL|1|A|LUD,WEN|D|कोहिमा|अंगामी नागा
+मावरिंगक्नेंग एकल-खेल|Mawryngkneng Solitaire Game||ML|1|A|LUD|D|मावरिंगक्नेंग@25.56,92.06|
+नव-कंकरी|Navkankari|Navakankari;Daadi;దాడి ఆట;Sujjua;Nine men's morris;નવ કૂકા;നിര കളി;नव गोठिया;चर-भर;नर-छारी;Char Bhar|IN,AP,TG,RJ,GJ,UP,CG,KL,MP|1|C|IKS,LUD,WTE,RJH,GJV,CGH,WML|D|चित्रकूट@25.21,80.92|राजस्थान में "चर-भर"
+तीन गोटी (टुक टाक)|Tuk Tak|Tant Fant;तिरी चौंक;काना-दुआ|WB,CG,MP|1|A|LUD,CGH,BUN|D|बीरभूम@23.69,86.97|
+पचीसी|Pachisi|Pachesi;Pachisi;పచ్చిసి;pachisi;पच्चीसा|IN,UP,BR,CG|2|B|LUD,WEN,WTE,SAH,CGK|D|फ़तेहपुर सीकरी|लूडो का पूर्वज
+चौपड़|Chaupar|Chaupad;ਚੌਪੜ;सारीपाट;ಪಗಡೆ;સોગઠાંબાજી;പകിട കളി;சொக்கட்டான்;Sokkattan;Pagade|IN,PB,MH,KA,GJ,KL,TN,RJ|2|B|IKS,LUD,WMR,WKN,WPM,GJV,WML|D|मथुरा|
+चौकाबारा / अष्टा-चम्मा|Chowka Bara / Ashta Chamma|Ashta Kashte;Ashta-kashte;ಚೌಕಾಬಾರ;అష్టా చెమ్మ;అష్ట చమ్మా;Katte mane;चंगा पौ;Champul;Koli kaDam;अष्टा-चंगा|KA,AP,TG,RJ,MP,MH,UP|2|C|IKS,LUD,WKN,WTE,WEN,RJH|D||कौड़ियों वाली दौड़
+तायम|Thayam|Thaayam;தாயம்;சூது தாயம்;தாயக் கட்டை;தாயக்கட்டை;തായം കളി;ദായക്കളി;Gavalata;കമ്പിത്തായം;ദായംപാര;Tayam Sonalu|TN,KL,PY|2|A|LUD,WTA,WML|D||
+चोनपा|Chonpa||UP,MP|2|A|LUD|D|चित्रकूट@25.21,80.92|
+पंची|Panchi||KA|2|A|LUD|D|मैसूर@12.30,76.64|
+पंच (महाबलिपुरम)|Pancha (Mahabalipuram)|Pancha (Mahabalipuram with Loop);Pancha (Mahabalipuram with Double Loop)|TN|2|A|LUD|D|महाबलिपुरम@12.63,80.19|पत्थर पर खुदी बिसात
+पगड़े कायी आटा (सोलह-हाथी)|Pagade Kayi Ata (Sixteen-handed)||KA|2|A|LUD|D|मैसूर@12.30,76.64|16 खिलाड़ियों की चौपड़
+छोल्लो|Chollo||HP|2|A|LUD|D|लाहौल@32.55,77.04|
+पाशक-क्रीड़ा|Pasakakrida|Pasakakrida (Type 1);Pasakakrida (Type 2);Pasakakrida (Type 3);Pasakakrida (Type 4);Pasakakrida (Type 5);Pasakakrida (Type 6)|KA|2|B|LUD,MAN|D|कल्याण (चालुक्य राजधानी)|मानसोल्लास में छह रूप
+फंजिका|Phanjika||KA|2|B|LUD,MAN|D|कल्याण (चालुक्य राजधानी)|पचीसी का पूर्वज माना जाता है
+अक्ष-द्यूत|Akshadyuta|Aksadyuta;வல்லு;வல்லாட்டம்;கவறு;পাশা খেল|IN,HR,TN,AS|2|B|LUD,WTS,WAS|D|कुरुक्षेत्र|महाभारत; बिना दाँव के खेला जाएगा
+विमानम्|Vimanam|परमपद सोपान;Kurankatta|TN|2|A|IKS|D||कौड़ियों से दो खिलाड़ियों की दौड़
+आशा (कोच्चि यहूदी)|Aasha||KL|2|A|LUD|D|कोच्चि@9.93,76.27|कोच्चि के यहूदी समुदाय का खेल
+ज्ञान चौपड़ / मोक्षपटम्|Gyan Chaupar (Moksha Patam)|Moksh patam;Vaikuntapali;వైకుంఠపాళి;వైకుంఠపాళీ;સાપસીડી;Snakes and ladders|IN,RJ,AP,TG,GJ,MH,TN|2|C|IKS,LUD,WTE,WEN,GJV|D||साँप-सीढ़ी का पूर्वज
+पल्लांगुळि|Pallanguzhi|Pallankunji;Pallanguli;பல்லாங்குழி;പല്ലാങ്കുഴി;Pallankuli|TN,KL,PY|3|A|IKS,LUD,WTA,WML|D||
+अळिगुळि मणे / चेन्नेमणे|Aliguli Mane / Chenne Mane|Ali Guli Mane;ಚೆನ್ನೆಮಣೆ ಆಟಗಳು;ಚೆನ್ನೆ ಮನೆ|KA|3|A|WEN,WKN|D|दक्षिण कन्नड़|
+एदुरु पेर्गे|Eduru Perge|ಎದುರು ಪೆರ್ಗೆ|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
+बुळे पेर्गे|Bule Perge|ಬುಳೆ ಪೆರ್ಗೆ|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
+अरसु-प्रधानी|Arasu Pradhani|ಅರಸು ಪ್ರದಾನಿ;ಅರಸು ಪ್ರಧಾನಿ|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
+मूले कट्टु|Moole Kattu|ಮೂಲೆ ಕಟ್ಟು;ಮೂಲೆ ಕಟ್ಟ್|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
+कोप्पळ कट्टु|Koppala Kattu|ಕೊಪ್ಪಳ ಕಟ್ಟು;ಕೊಪ್ಪಳ ಕಟ್ಟ್|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
+सीते आटा (एकल)|Seethe Ata|ಸೀತೆ ಆಟ|KA|3|A|WKN|D|तुळुनाडु|अकेले खेलने वाला
+वामन गुंटलु|Vamana Guntalu|Vamanaguntalu;వామన గుంటలు;Omangunta Peeta;Wana Gunta|AP,TG|3|A|WEN,LUD,WTE,ADP|D||
+सात-गोल|Sat Gol||MP|3|A|LUD|D|कटनी@23.40,80.06|गोल घेरे में गड्ढे
+पचगढ़वा|Pachgarhwa||UP,MP|3|A|LUD|D|चित्रकूट@25.21,80.92|
+कांजी गुटी|Kanji Guti|କାଞ୍ଜି ଗାତ;Kanjipata|OD|3|A|LUD,WOR,ODP|D||
+मावकर कातिया|Mawkar Katiya|maw-kor-ka-tia|ML|3|A|LUD,MLC|D|खासी पहाड़ियाँ|
+वाइ लुंग थ्लान|Vai Lung Thlan||MZ|3|A|LUD,WEN|D||
+लॉनोगोई चोकमुंग|Longoi Chokmung||TR|10|A|WEN|S||पेड़ से बाँधे झूले पर गीत के साथ
+कुळित्तप्पि|Kuzhithappi|കുഴിത്തപ്പി|KL|3|A|WML|Q||
+पांडी (कौड़ी-गड्ढा) ਖੱਡਾ|Khadda|ਖੱਡਾ;Gaji Chara;ਚੀਰਾ|PB|3|A|WPM|D||
+बोड़ा खूह|Borha Khuh|ਬੋੜਾ ਖੂਹ;Borha khu|PB|1|A|WPM|Q||
+बोड़ियो कुओ|Bodiyo Kuo|बोड़ियो कुओ|RJ|1|A|RJA|Q||
+उडट पगड़ा|Udat Pagada|Udat Pagada (Historical)|MH|2|A|LUD|D|नासिक क्षेत्र@19.94,73.75|
+राम चिंवरा|Ram Chinwara|राम चिंवरा|CG|1|A|CGH|Q||
+गंजीफ़ा|Ganjifa|Kreeda;Kreeda Patram;गंजिफा;Navadurga Ganjifa|IN,MH,OD,TG,KA,WB,RJ|4|C|IKS,WMR,ADP|D|सावंतवाड़ी, बिष्णुपुर, निर्मल|हाथ से बने ताश
+गंजपा (अठ-रंगी)|Ganjapa|ଗଞ୍ଜପା|OD|4|A|WOR,WEN|D|रघुराजपुर, पुरी|
+दशावतार ताश|Dashavatara Cards|Dashavatara|WB,MH|4|A|WEN|D|बिष्णुपुर|
+तीन पत्ती|Teen Patti|Flash|IN|4|C|WEN|D||बिना पैसे के
+कोट पीस|Court Piece|Rang;kot kudi bad latai|IN,PB,UP,ML|4|C|WEN|D||
+मेंढीकोट|Mendikot|Mendicot|MH,GJ|4|C|PAG|D||
+अट्ठाईस|Twenty-eight (28)|28;Irupathiyettu|KL,BR|4|B|WEN|D||केरल और बिहार, दोनों में बहुत लोकप्रिय
+तीन-दो-पाँच|3-2-5 (Teen Do Paanch)|પાંચ ત્રણ બે|IN,GJ|4|C|WEN,GJV|D||
+काचूफूल (जजमेंट)|Kachufool|Judgement|GJ,MH,IN|4|C|WEN|D||
+लिटरेचर|Literature|Sets|IN,KL,TN|4|C|WEN|D||
+मैरिज|Marriage (Card game)|Marriage|SK,WB,IN|4|C|WEN|D||
+भारतीय रमी|Indian Rummy|Paplu;Rummy;રમી|IN|4|C|WEN,GJV|D||बिना पैसे के
+तीन सौ चार|304 (Three nought four)|304|TN,KL|4|C|WEN|D||
+भाभी|Bhabhi|Thulla;Get Away|PB,HR,IN|4|C|WEN,PAG|D||
+सीप|Seep|Sweep;Shiv|PB,HR,DL|4|C|WEN,PAG|D||
+ट्वेंटी-नाइन|Twenty-nine (29)|29|WB,AS,TR|4|C|WEN|D||
+ढगबाजी|Dhagbaji|ઢગબાજી|GJ|4|A|GJV|Q||
+सरबाजी|Sarbaji|સરબાજી|GJ|4|A|GJV|Q||
+झब्बो|Jhabbo|ઝભ્ભો|GJ|4|A|GJV|Q||
+पाटिन (कश्मीरी ताश)|Patin||JK|4|A|KGK|Q||
+सेवी कळि (पेट्टियडि)|Sevikali|സേവികളി|KL|7|A|WML|Q||
+तीप्पेट्टि-पडम (माचिस-चित्र)|Theeppetti Padam Kali|തീപ്പെട്ടിപ്പടം കളി;പെട്ടിപ്പടം|KL|4|A|WML|D||माचिस की डिब्बी के चित्रों का ताश

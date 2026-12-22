@@ -1,0 +1,153 @@
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+सर्कल कबड्डी|Circle Kabaddi|Punjabi kabaddi;পাঞ্জাবি কাবাডি|PB,HR,CH|5|A|WEN|S||
+लंबी कौडी|Lambi Kabaddi|ਲੰਬੀ ਕੌਡੀ|PB|5|A|WEN,WPM|S||
+सौंची-पक्की|Saunchi Pakki|ਸੌਚੀ-ਪੱਕੀ;ਸੌਂਚੀ ਪੱਕੀ|PB|8|A|WEN,WPM|S|मालवा, पंजाब|मुक्केबाज़ी जैसी
+गूँगी कबड्डी|Goongi Kabaddi||PB|5|A|WEN|S||बिना बोले
+गतका|Gatka|ਗਤਕਾ|PB|8|A|WEN|S||सिख शस्त्र-विद्या
+खिद्दो-खूँडी|Khiddo Khundi|Khuddo khoondi;ਖਿੱਦੋ ਖੂੰਡੀ|PB,CH|6|A|WEN,WPM,WPA|S||देसी हॉकी
+बाँदर-किल्ला|Bandar Killa|Bandar keela;ਬਾਂਦਰ ਕੀਲਾ|PB,CH|5|A|IKS,WPM|S||
+टिब्बला-टिब्बली|Tibbla Tibbli|Tibla tiblee;ਟਿਬਲਾ ਟਿਬਲੀ|PB|5|A|WEN,WPM|S||किस घर में क्या है, बूझो; हारे तो पीठ पर ढोओ
+रब्ब दी खुत्ती / राम-कुंड|Rabb di Khutti|Ram Kund;ਰੱਬ ਦੀ ਖੁੰਡੀ|PB|6|A|IKS,WPM|S||
+नून-मियाणी|Noon Miani|ਨੂਣ ਮਿਆਣੀ|PB|5|A|IKS,WPM|S||
+नून-तेल लल्ले|Noon Tel Lalle|ਨੂਣ ਤੇਲ ਲੱਲੇ|PB|6|A|WPM|Q||
+डंड-परंबल|Dand Parambal|ਡੰਡ ਪਰੰਬਲ|PB|5|A|WPM|Q||मैदान वाला रूप
+शक्कर-भिज्जी|Shakkar Bhijji|ਸ਼ੱਕਰ ਭਿੱਜੀ;ਸ਼ੱਕਰ ਭੁੱਜੀ|PB|5|A|WPM,WPA|S||पीठ पर चढ़ने वाला दल-खेल
+अखरोट|Akhrot|ਅਖਰੋਟ|PB,JK|7|A|WPM|Q||अखरोट से कंचे जैसा
+तिप्परी|Tippri|Tipri|PB,HR|9|A|WEN|S|पटियाला|वामन द्वादशी पर दो-दो डंडियों का दल-खेल
+थाल|Thaal|ਥਾਲ਼;ਥਾਲ ਜਾਂ ਖਿੱਦੋ|PB|10|A|WEN,WPA|S||गीत के साथ गेंद उछालना
+किक्कली|Kikli|ਕਿੱਕਲੀ|PB,CH|10|A|WEN,WPA|S||
+अड्डी-छड़प्पा|Addi Chharappa|Adhi chharhappa;ਅੱਡੀ ਛੜੱਪਾ;ਸਮੁੰਦਰ ਪਟੜਾ|PB|10|A|WEN,WPA|S||बैठी लड़कियों के पैरों के ऊपर से कूदना
+हरा समुंदर|Hara Samundar|Hara samundar;ਹਰਾ ਸਮੁੰਦਰ;ਸਮੁੰਦਰ ਤੇ ਮੱਛੀ|PB,IN|10|C|WEN,WPM|S||
+चीचो-चीच गनेरियाँ|Chicho Chich Ganerian||PB|10|A|WEN|S||कम समय में ज़्यादा रेखाएँ खींचना
+अल्लीए-पत्तलीए|Alliye Pattaliye||PB|5|A|WEN|S||गीदड़ और कपास चुनने वाले
+भंडा-भंडारिया|Bhanda Bhandaria|Bhanda bhandarya;ਭੰਡਾ ਭੰਡਾਰੀਆ|PB|10|A|WEN,WPA|S||मुट्ठियों का ढेर, फिर भागना
+कूकां-काँगड़े|Kooka Kangre|Kooka kanghrhey;ਕੂਕਾਂ ਕਾਂਘੜੇ;ਕੂਕਾ ਕਾਂਗੜੇ|PB|5|A|IKS,WPM|S||गली में छिपी रेखाएँ खोजना
+टोचन|Tochan|ਟੋਚਨ ਪਾ ਬਈ ਟੋਚਨ ਪਾ|PB|10|A|WPA|Q||
+माई पतंगड़ा|Mai Patangra|ਮਾਈ ਪਤੰਗੜਾ ਮਾਈ ਪਤੰਗੜਾ|PB|10|A|WPA|Q||
+ना नी मासी|Na Ni Masi|ਨਾ ਨੀ ਮਾਸੀ ਮੈਂ ਨੀ ਖਾਧਾ|PB|10|A|WPA|Q||
+तीन ताड़ियाँ|Tin Tarian|ਤਿੰਨ ਤਾੜੀਆਂ|PB|10|A|WPA|Q||
+माई-माई की लभदी|Mai Mai Ki Labhdi|ਮਾਈ ਮਾਈ ਕੀ ਲੱਭਦੀ -ਸੂਈ ਧਾਗਾ|PB|10|A|WPA|Q||
+तेरा-मेरा मेल नहीं|Tera Mera Mel Nahin|ਤੇਰਾ ਮੇਰਾ ਮੇਲ ਨਹੀਂ|PB|10|A|WPA|Q||
+चूँढी-मुक्का|Chundhi Mukka|ਚੂੰਢੀ-ਮੁੱਕਾ|PB|10|A|WPA|Q||
+ऊठक-बैठक|Uthak Baithak|ਊਠਕ ਬੈਠਕ|PB|10|A|WPA,WPM|Q||
+दो मंज़ली|Do Manzli|ਦੋ ਮੰਜ਼ਲੀ|PB|5|A|WPA|Q||
+नदी-किनारा|Nadi Kinara|ਨਦੀ ਕਿਨਾਰਾ|PB,IN|10|C|WPA,WPM|S||
+चिड़ी उड़, काँ उड़|Chidiya Ud|ਚਿੜੀ ੳੱਡ ਕਾਂ ਉੱਡ;ਚਿੜੀ ਓੱਡ;ચકલી ઊડે|IN,PB,GJ|10|C|WPA,GJV|D||
+लंगड़ा शेर|Langra Sher|ਲੰਗੜਾ ਸ਼ੇਰ|PB|5|A|WPA|Q||
+भड़प्पा-सोटी|Bharappa Soti|ਭੜੱਪਾ ਸੋਟੀ|PB|6|A|WPA|Q||
+हलट रेस|Halt Race|ਹਲਟ ਰੇਸ|PB|9|A|WPA|H||बैलों से रहट चलाने की दौड़
+लीडर ढूँढना|Leader Labhna|ਲੀਡਰ ਲੱਭਣਾ|PB|10|A|WPA|S||
+डूमणा मखियाल|Dumna Makhial|ਡੁਮਣਾ ਮਖਿਆਲ;ਡੂਮਣਾ ਮਖ਼ਿਆਲ|PB|5|A|WPA,WPM|S||मधुमक्खी का छत्ता
+राजे दे नौकर|Raje de Naukar|ਰਾਜੇ ਦੇ ਨੌਕਰ;ਰਾਜਾ ਤੇ ਨੌਕਰ|PB|10|A|WPA,WPM|Q||
+धैं गोली|Dhain Goli|ਧੈਂ ਗੋਲੀ;Maran Pitti;Maram pitti;వీపు సాపులు/జొరు బాల్|PB,AP,TG|6|A|WPM|S||गेंद से मारना
+घुग्गू / आका-बाका|Ghuggu|ਘੁੱਗੂ ਜਾਂ ਆਕਾ ਬਾਕਾ|PB|10|A|WPM|S||गीली मिट्टी के खिलौने
+मोरा-मोरा तूँ की पींदा|Mora Mora|ਮੋਰਾ ਮੋਰਾ ਤੂੰ ਕੀ ਪੀਂਦਾ|PB|10|A|WPM|Q||
+राजा माँगे बकरी|Raja Mange Bakri|ਰਾਜਾ ਮੰਗੇ ਬੱਕਰੀ|PB|10|A|WPM|S||
+डीटी लकोण|Diti Lakon|ਡੀਟੀ ਲਕੋਣ|PB|10|A|WPM|Q||
+मेरे कोठे ते कौण|Mere Kothe te Kaun|ਮੇਰੇ ਕੋਠੇ ਤੇ ਕੌਣ|PB|10|A|WPM|Q||
+काँ-घोड़ी|Kan Ghori|ਕਾਂ ਘੋੜੀ;ਖਾਨ ਘੋੜੀ|PB|10|A|WPM|Q||
+बुड्ढी माई|Buddhi Mai|ਬੁੱਢੀ ਮਾਈ|PB|10|A|WPM|Q||
+चूहे-बिल्ली|Chuha Billi|ਚੂਹੇ ਤੇ ਬਿੱਲੀ;எலியும் பூனையும்|IN,PB,TN|5|C|WPM,WTA|S||
+बिल्ली मासी|Billi Masi|ਬਿੱਲੀ ਮਾਸੀ|PB|10|A|WPM|Q||
+डार-तोड़|Dar Tor|ਡਾਰ ਤੋੜ|PB|5|A|WPM|Q||
+कली-जोटा|Kali Jota|ਕਲੀ ਜੋਟਾ (ਲੋਕ-ਖੇਡ);ஒற்றையா இரட்டையா|PB,TN,IN|10|C|WPA,WTA|D||मुट्ठी में सम या विषम
+तेखो|Tekho|ਤੇਖੋ (ਖੇਡ)|PB|5|A|WPA|Q||
+पंगूड़ा|Panghura|Pangurha;ਪੰਘੂੜ|PB|10|A|WEN,WPM|S||चार बैठीं, चार खड़ीं; बाँहों का पालना
+खिदू|Khidu||PB|6|A|WEN|S||
+हरियाणवी हॉकी (हुल्ली)|Hulli|खुलिया|HR|6|A|WEB|S||खुलिया = पेड़ से काटी मुड़ी छड़ी
+बित्ती-डंका|Bitti Danka||HR|6|A|WEB|Q||
+चूखल|Chukhal||HR|5|A|WEB|Q||
+झिरना|Jhirna||HR|5|A|WEB|Q||
+मारदड़ी|Mardadi|मारदड़ी;अमर गाळियो;हींगदड़ो;મારદડી|RJ,GJ|6|A|RJA,RJH,GJV|S||कपड़े की गेंद से मारना
+चोर कूंडियो|Chor Kundiyo|चोर कूंडियो|RJ|6|A|RJA|Q||
+चिबदड़ी|Chibdadi|चिबदड़ी|RJ|6|A|RJA|Q||
+हड़दड़ो|Hardado|हड़दड़ो;हड़दड़ी|RJ|6|A|RJA|Q||
+घोड़ा-दड़ी|Ghoda Dadi||RJ|6|A|WEB|Q||
+उत्तो-घुत्तो|Utto Ghutto|उत्तो-घुत्तो|RJ|6|A|RJA|Q||
+राई-राई|Rai Rai|राई-राई|RJ|5|A|RJA|Q||
+खल्ला-खूंटी|Khalla Khunti|खल्ला खूंटी|RJ|5|A|RJA|Q||
+चूंघ-चुंगाळी|Chungh Chungali|चूंघ-चुंगाळी|RJ|5|A|RJA|Q||
+लाला लिगतर|Lala Ligtar|लाला लिगतर|RJ|5|A|RJA|Q||
+चम्पो|Champo|चम्पो;आडुलो-पाडुलो|RJ|5|A|RJA,RJH|S||दो दल, एक छिपे एक खोजे
+हूंस-हूंस|Huns Huns|हूंस हूंस|RJ|5|A|RJA|Q||
+काठकठूली|Kath Kathuli|काठकठूली|RJ|5|A|RJA|Q||
+गड्डा|Gadda (Rajasthan)|गड्डा|RJ|10|A|RJA|Q||
+हडबळी|Hadbali|हडबळी|RJ|5|A|RJA|Q||
+फुदकण|Phudkan|फुदकण|RJ|10|A|RJA|Q||
+हेली|Heli|हेली|RJ|10|A|RJA|Q||
+सूरज-कुंडाळो|Suraj Kundalo|सूरज कुंडाळो|RJ|5|A|RJA|Q||
+कूरका|Kurka|कूरका|RJ|10|A|RJA|Q||
+खांड-गळी|Khand Gali|खांड गळी|RJ|5|A|RJA|Q||
+छायां-छकड़ी|Chhayan Chhakdi|छायां छकड़ी;તલ્લકછાંયડો|RJ,GJ|5|A|RJA,GJV|S||धूप-छाँव में पकड़
+ओक्या|Okya|ओक्या|RJ|10|A|RJA|Q||
+ओबरी|Obri|ओबरी|RJ|10|A|RJA|Q||
+सरण-बरण री कांकरी|Saran Baran ri Kankri|सरण-बरण री कांकरी|RJ|10|A|RJA|Q||
+मकड़ी|Makdi|मकड़ी|RJ|5|A|RJA|Q||
+उतर भीखा म्हारी बारी|Utar Bhikha Mhari Bari|उतर भीखा म्हारी बारी|RJ|5|A|RJH|S||घोड़ी बनकर चढ़ने का खेल
+खीला-गधी|Khila Gadhi|खीला-गधी;ખીલા ખૂંચામણી;खीलामार;खिलामार;Khuchaman;Khuchamani|RJ,GJ,CG|6|A|RJH,GJV,CGK,IKS|S||गीली ज़मीन में कील गाड़ना
+खोड़िया|Khodiya|खोड़िया;ખોડિયોપાડો|RJ,GJ|5|A|RJH,GJV|S||लंगड़ी टाँग से पकड़
+खोड़ियो खाती|Khodiyo Khati|खोड़ियो खाती|RJ|10|A|RJH|S||
+चिरमी-ठोला|Chirmi Thola|चिरमी ठोला|RJ|10|A|RJH|S||किसने मारा, पहचानो
+ऊँट-दौड़|Camel Race|ઊંટ|RJ,GJ|9|A|WEB,GJV|H|बीकानेर, जैसलमेर|जानवर: केवल इतिहास
+गेडी-दड़ो|Gedi Dado|ગેડીદડા;ગેડીદડો;સાલદાવ;કૂંડાળાદાવ|GJ|6|A|GJV|S||होली के आसपास; हॉकी जैसा
+नारगोळ|Nargol|નારગોળ|GJ|5|A|GJV|S||
+अटीसो-मटीसो|Atiso Matiso|અટીસોમટીસો|GJ|5|A|GJV|Q||पकड़म-पकड़ाई का रूप
+अक्कल-भूली|Akkal Bhuli|અક્કલભૂલી|GJ|5|A|GJV|Q||पकड़म-पकड़ाई का रूप
+एरंडो|Erando|એરંડો|GJ|5|A|GJV|Q||पकड़म-पकड़ाई का रूप
+नागरवेल|Nagarvel|નાગરવેલ|GJ|5|A|GJV|Q||पकड़म-पकड़ाई का रूप
+वाघ-बकरी (मैदानी)|Vagh Bakri (Tag)|વાઘબકરી;ஆடும் ஓநாயும் (விளையாட்டு);Wagh Bakari|GJ,IN,TN|5|C|GJV,WTA,IKS|S||घेरे के भीतर बकरी को बाघ से बचाना
+आँधली खिसकोली|Andhli Khiskoli|આંધળી ખિસકોલી|GJ|5|A|GJV|Q||पकड़म-पकड़ाई का रूप
+डाही नो घोड़ो|Dahi no Ghodo|ડાહીનો ઘોડો|GJ|5|A|GJV|S||लुका-छिपी का रूप
+उठांग-तुडांग|Uthang Tudang|ઉઠાંગતુડાંગ|GJ|5|A|GJV|S||लुका-छिपी का रूप
+आंटी-फांटी|Anti Fanti|આંટીફાંટી|GJ|5|A|GJV|S||लुका-छिपी का रूप
+भट्टो|Bhatto|ભટ્ટો|GJ|7|A|GJV|Q||लखोटा (कंचा)
+एक्का-दुग्गा|Ekka Dugga|એક્કા-દુગ્ગા|GJ|7|A|GJV|Q||लखोटा (कंचा)
+बावीस टोचा|Bavis Tocha|બાવીસ ટોચા|GJ|7|A|GJV|Q||लखोटा (कंचा)
+पोसापोस|Posapos|પોસાપોસ|GJ|7|A|GJV|Q||लखोटा (कंचा)
+छूटक बिल्लस|Chhutak Billas|છૂટક બિલ્લસ|GJ|7|A|GJV|Q||लखोटा (कंचा)
+भींत-पछाड़|Bhint Pachhad|ભીંતપછાડ|GJ|7|A|GJV|Q||लखोटा (कंचा)
+लंगरियाँ|Langariya|લંગરિયાં;ઘિસ્સા|GJ|7|A|GJV|S||डोरी-ठीकरी लड़ाना
+जगु (मोई-डंडा)|Jagu|જગુ;વકટ|GJ|6|A|GJV|S||
+लालम-लाल|Lalam Lal|લાલમ લાલ|GJ|6|A|GJV|Q||
+आबक-दूबक|Abak Dubak|આબક દૂંબક|GJ|6|A|GJV|Q||
+सोदंडा|Sodanda|સોદંડા|GJ|6|A|GJV|Q||
+दीवाल-दड़ो|Dival Dado|દીવાલદડો|GJ|6|A|GJV|S||
+दड़ा-मार|Dadamar|દડામાર|GJ|6|A|GJV|Q||
+गाय खोवाणी|Gay Khovani|ગાય ખોવાણી|GJ|10|A|GJV|Q||
+अड़को-दड़को|Adko Dadko|અડકોદડકો|GJ|10|A|GJV|S||
+दस्ता-पिंजर|Dasta Pinjar|દસ્તાપિંજર|GJ|10|A|GJV|Q||
+बकरां नी झांझर|Bakra ni Jhanjhar|બકરાંની ઝાંઝર|GJ|10|A|GJV|Q||
+चलक-चलाणुं|Chalak Chalanu|Chalak chalanu;ચાલણગાડી|GJ|5|A|IKS|S||
+भूख्यो सिंह|Bhukhyo Sinh|Hungry Lion|GJ,DN|5|A|TIT|S|दक्षिण गुजरात|आदिवासी खेल; लगभग लुप्त
+वलय-दंड (रिंग गोल)|Valay Dand|Ring Goal|MH,GJ|6|A|IKS|S||
+साज़ नाला दौड़ (ख़ोडिज)|Khodji Gindun||JK|7|A|WEB|Q||गड्ढे तक दौड़
+तुलै लांगुन|Tulai Langun|Tulai Lungum;Tulai Lungur;tulthai langun|JK|8|A|IKS,KGK,KKL|S||उलटी बाँहों से खींचना
+हिकट|Hikat|Hakit Karinn;Hak Cheche|JK|10|A|KGK|S||जोड़ी में घूमना
+हुकुस-बुकुस|Hukus Bukus|Hakus Bukus;okkus bokkus;okkusbokkus|JK|10|A|KGK,KKL|D||
+अथे-गेम (एब्सुम)|Athegame|aebsum|JK|10|A|KGK|S||उँगलियों पर धागे की आकृतियाँ
+खरयगुर|Kharaygur|stick-striker|JK|6|A|KGK|S||
+कटरे चोर|Katreh Choor||JK|5|A|KGK|Q||
+बंदूक़बंद|Bundukband||JK|10|A|KGK|Q||रेखाएँ खींचना
+वुटन (लंबी कूद)|Wutan||JK|10|A|KGK|S||
+टिक वाविज|Tick Wavij||JK|10|A|KGK|S||दौड़ता पंखा
+ज़ांगी तार|Zaangi Taar||JK|10|A|KGK|Q||कूदने का खेल
+टुप-टुप|Tup Tup||JK|10|A|KGK|Q||मिट्टी का खेल
+चरख़ा कोटी|Charkha Koti||JK|10|A|KGK|S||
+शीन जंग|Sheen Jung||JK|9|A|KGK|S||बर्फ़ की लड़ाई
+शीन मोहन्युव|Sheen Mohenuv||JK|9|A|KGK|S||बर्फ़ का आदमी बनाना
+दज्जी बॉल|Dajji Ball|Dajji Ball;dajji ball|JK|6|A|KKL|S||कपड़े की गेंद
+रंग-रंग (टिप्पी-टॉप)|Colour Colour|colour-colour;tippi-tippi-top;కలర్స్ ఆట|IN,JK,AP,TG|10|C|KKL|D||
+आर्यो-मार्यो|Aaryo Maryo||JK|10|A|WEB|Q||पारी चुनने का मंत्र-खेल
+स्क़ै|Sqay|SQAY|JK|8|A|WEN|S||
+लद्दाखी पोलो|Ladakhi Polo|Polo|LA|9|A|INZ,WEB|S|लेह, द्रास, चुशोत|घोड़े: बिना हिंसा
+लद्दाखी तीरंदाज़ी|Ladakhi Archery|archery|LA|6|A|INZ,WEB|D|लेह|
+ठोडा|Thoda|Thoda;ठोडा|HP,UK|6|A|WEB,INZ|S|शिमला, सिरमौर, सोलन|तीर, नृत्य और संगीत
+छिंज|Chhinj|छिंज|HP,JK|8|B|WEB|S||मेले की कुश्ती; स्रोत मज़बूत करना बाक़ी
+गिंदी (गेंद मेला)|Gindi|Gindi mela|UK|6|A|WEB|S|डाडामंडी, थलनदी (पौड़ी)|मकर संक्रांति पर
+मुर्गा-झपट|Murga Jhapat|Murgha Jhapat;கோழிச்சண்டை;Arpa Insual;कुकरा-कुकरी;কুকুৰা যুঁজ খেল;Morog Lorai|IN,UK,TN,CG,AS,WB,MZ|8|C|IKS,WTA,CGK|S||एक टाँग पर भिड़ंत
+सुर्र|Surr||UP|5|A|IKS,WEN|S|अयोध्या|
+दंगल-पतंग: कबूतरबाज़ी|Kabootarbaazi||DL,UP,PB,HR|9|B|WEN|H|पुरानी दिल्ली, लखनऊ|जानवर: केवल इतिहास
+पोषम-पा|Posham Pa|पोसम पा;Openti Bioscope;London Aata|IN,UP,DL,CG|10|C|CGK,WEN|D||
+अक्कड़-बक्कड़|Akkad Bakkad|अटकन-मटकन;Openti;અડકો|IN,UP,CG|10|C|CGK,CGG|D||
+घोघो रानी|Ghogho Rani|घोर घोर रानी;गोल गोल रानी;Ghogho-Ghogho Rani|UP,CG,JH,BR|10|A|CGH,CGG,WEB|S||
+लाठी-संचालन (बनेटी)|Baneti|બનેટી;Lathi|GJ,UP,BR|8|C|GJV|S||

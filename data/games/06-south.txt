@@ -1,0 +1,283 @@
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+अच्चुप्पूट्टु|Achuppoottu|அச்சுப்பூட்டு|TN|10|A|WTA|S||
+अट्टलंगाय-पुट्टलंगाय|Attalangai Puttalangai|அட்டலங்காய் புட்டலங்காய்;தட்டலங்காய் புட்டலங்காய்|TN|10|A|WTA,TAB|S||
+अडिमुरै|Adimurai|அடிமுறை;Varma kalai|TN,KL|8|A|WTA,WEN|S|कन्याकुमारी|
+अणिल पिळ्ळै|Anil Pillai|அணில் பிள்ளை;ணிற்பிள்ளை|TN|5|A|WTA,TAB|S||गिलहरी
+अत्तळि-पुत्तळि|Athali Puthali|அத்தளி புத்தளி|TN|10|A|WTA|S||
+अंदक्कळुदै-इंदक्कळुदै|Andha Kazhuthai|அந்தக் கழுதை இந்தக் கழுதை|TN|10|A|WTA|S||यह गधा, वह गधा
+अंदिक्कडै-संदिक्कडै|Andhikkadai Sandhikkadai|அந்திக்கடை சந்திக்கடை|TN|10|A|WTA|S||
+अप्पूच्चि काट्टुदल|Appoochi Kaattudhal|அப்பூச்சி காட்டுதல்|TN|10|A|WTA|S||
+अम्मानै|Ammanai|அம்மானை;അമ്മാനക്കളി|TN,KL|10|A|WTA,WML|D||गेंद उछालते हुए गीत
+अलवन आट्टल|Alavan Aattal|அலவன் ஆட்டல்|TN|9|A|WTA,WTS|S||संगम काल: समुद्र-तट पर केकड़े के साथ
+इदेन्न मूट्टै|Idhenna Moottai|இதென்ன மூட்டை|TN|10|A|WTA,TAB|S||
+बैलगाड़ी दौड़ (रेक्ला)|Rekla Race|இரட்டை மாட்டு வண்டிப் பந்தயம்;மாட்டுப் பந்தயம்;ரேக்ளா வண்டிப் பந்தயம்;Bullock cart race;ষাঁড়ের দৌড়|TN,MH,KA|9|B|WTA,WBN|H||जानवर: केवल इतिहास
+इळवट्टक्कल|Ilavattakkal|இளவட்டக்கல்;கல் எடுத்தல்|TN|8|A|WTA|S||गोल भारी पत्थर उठाना
+ईसल पिडित्तल|Eesal Pidithal|ஈசல் பிடித்தல்|TN|10|A|WTA|S||पतंगे पकड़ना
+उंदि परत्तल|Undhi Parathal|உந்தி பறத்தல்|TN|10|A|WTA|S||
+उप्पु मूट्टै|Uppu Moottai|உப்பு மூட்டை|TN|10|A|WTA|S||पीठ पर नमक की बोरी
+उप्पु विट्रल|Uppu Vitral|உப்பு விற்றல்|TN|10|A|WTA|S||
+उयिर एळुप्पु|Uyir Ezhuppu|உயிர் எழுப்பு|TN|5|A|WTA|S||
+उरिमरम्|Urimaram|உரிமரம்|TN|9|A|WTA|S||चिकना खंभा
+ऊदल|Oothal|ஊதல்;ஊதுமுத்து|TN|10|A|WTA|S||
+ऊदामणि|Oodhamani|ஊதாமணி|TN|10|A|WTA,TAB|S||
+एट्टुक्कोडु|Ettukkodu|எட்டுக்கோடு|TN|5|A|WTA|S||आठ रेखाएँ
+एरिपंदु|Eripandhu|எறிபந்து;ഏറു പന്ത്|TN,KL|6|A|WTA,WML|S||
+एरुगोळ|Erukol|ஏறுகோள் (ஆயர் விளையாட்டு);ஏறுதழுவல்|TN|9|A|WTA,WTS|H|मुल्लै क्षेत्र|जल्लीकट्टू का संगम रूप; केवल इतिहास
+जल्लीकट्टू|Jallikattu|ಜಲ್ಲಿಕಟ್ಟು;জাল্লিকাট্টু;ଜାଳିକାଟୁ;Manju virattu|TN|9|A|WEN,WKN|H|अलंगानल्लूर, मदुरै|जानवर: केवल इतिहास
+वंगा-नरी जल्लीकट्टू|Vanga Nari Jallikattu|வங்கா நரி ஜல்லிகட்டு|TN|9|A|WTA|H|सेलम|लोमड़ी; केवल इतिहास
+ऐंदु पंदु|Aindhu Pandhu|ஐந்து பந்து|TN|6|A|WTA|S||पाँच गेंद
+ऐयन कोंबु|Aiyan Kombu|ஐயன் கொம்பு|TN|10|A|WTA|S||
+ओण्णांगिळि-रेंडांगिळि|Onnangili Rendangili|ஒண்ணாங்கிளி ரெண்டாங்கிளி|TN|10|A|WTA|S||
+ओरुकुडम तण्णी ऊत्ति|Orukudam Thanni|ஒருகுடம் தண்ணி ஊத்தி|TN|10|A|WTA|S||
+ओरुपत्ति-इरुपत्ति|Orupathi Irupathi|ஒருபத்தி இருபத்தி (விளையாட்டு)|TN|10|A|WTA|S||
+ओ... सिय्यान|O Siyyan|ஓ… சிய்யான்;ஓ சிய்யான்|TN|10|A|WTA|S||
+ओट्टम (अनुष्ठान)|Ottam|ஓட்டம் (சடங்கு விளையாட்டு)|TN|9|A|WTA|H||
+ओडियाडल|Odiyadal|ஓடியாடல்|TN|5|B|WTA,WTS|S||संगम काल की दौड़
+ओडु कुंजु|Odu Kunju|ஓடுகுஞ்சு;ஓடு குஞ்சு;குஞ்சு விளையாட்டு|TN|5|A|WTA,TAB|S||भाग चूज़े
+ओडुसिक्कु|Odu Sikku|ஓடுசிக்கு;ஓடு சிக்கு|TN|5|A|WTA|S||
+ओणप्पंदु|Onapandhu|ஓணப்பந்து விளையாட்டு|TN,KL|6|A|WTA|S||
+ओरै|Orai|ஓரை (விளையாட்டு)|TN|10|B|WTA,WTS|H||संगम काल: लड़कियों का रेत-खेल
+कट्ट विळैयाट्टु|Katta Vilaiyattu|கட்ட விளையாட்டு|TN|1|A|WTA|D||खानों वाला
+कट्टु (शकुन)|Kattu|கட்டு (குறிவிளையாட்டு)|TN|10|B|WTA,WTS|H||
+कत्ति आट्टम|Kathi Aattam|கத்தி ஆட்டம்|TN|8|A|WTA|H||छुरी; केवल इतिहास
+करकर वंडि|Karakara Vandi|கரகர வண்டி|TN|10|A|WTA|S||
+करणप्पंदु|Karanapandhu|கரணப்பந்து|TN|6|A|WTA|S||
+कल पिडित्तल|Kal Pidithal|கல் பிடித்தல்;கல்லுக் கொடுத்தான் கல்லே வா|TN|10|A|WTA|S||पत्थर किसके पास?
+कल्लुक्कुच्चि|Kallukkuchi|கல்லுக்குச்சி;குச்சிக்கல்|TN|6|A|WTA|S||
+कळंगु (वेलन)|Kazhangu (Velan)|கழங்கு (வேலன் விளையாட்டு)|TN|10|B|WTS|H||संगम काल का शकुन-खेल
+कळियल|Kazhiyal|கழியல்;கழியல்நடை ஆட்டம்|TN|8|A|WTA|S|कन्याकुमारी|डंडा-नृत्य खेल
+कळवुक्काय|Kalavukkai|களவுக்காய்|TN|10|B|WTA,WTS|S||
+काक्का कंबु|Kakka Kambu|காக்கா கம்பு|TN|5|A|WTA|S||
+काक्का कुंजु|Kakka Kunju|காக்கா குஞ்சு (விளையாட்டு)|TN|5|A|WTA|S||
+काया-पळमा|Kaya Pazhama|காயா பழமா|TN|5|A|WTA,TAB|S||कच्चा या पका?
+कार्त्तिकै सुळुंदु|Karthigai Sulundhu|கார்த்திகைச் சுளுந்து|TN|9|A|WTA|H||कार्तिक दीप; आग वाला, केवल इतिहास
+काल तूक्किर कणक्कप्पिळ्ळै|Kaal Thookkira Kanakkapillai|கால் தூக்கிற கணக்கப்பிள்ளை|TN|10|A|WTA,TAB|S||
+किडामुट्टु|Kidamuttu|கிடாமுட்டு|TN|9|A|WTA|H|मदुरै|मेढ़ा-लड़ाई; केवल इतिहास
+किय्या-किय्या कुरुवि|Kiyya Kiyya Kuruvi|கிய்யா கிய்யா குருவி|TN|10|A|WTA|S||
+किळवि विळैयाट्टु|Kizhavi Vilaiyattu|கிழவி விளையாட்டு|TN|10|A|WTA|S||बुढ़िया
+किळ्ळाप्परण्डि|Killaparandi|கிள்ளாப் பறண்டி|TN|10|A|WTA|S||
+किळि सेत्तुप्पोच्चु|Kili Sethupochu|கிளி செத்துப்போச்சு|TN|10|A|WTA|S||तोता मर गया
+किरुकिरु मांबळम|Kirukiru Mambazham|கிறுகிறு மாம்பழம் (விளையாட்டு)|TN|10|A|WTA|S||गोल घूमना
+कुच्चु-कुच्चु रंगम्मा|Kuchu Kuchu Rangamma|குச்சு குச்சு ரங்கம்மா|TN|10|A|WTA|S||
+कुच्चु विळैयाट्टु|Kuchu Vilaiyattu|குச்சு விளையாட்டு;சீவுக்குச்சி விளையாட்டு|TN|6|A|WTA,TAB|S||
+कुत्तु विळैयाट्टु|Kuthu Vilaiyattu|குத்து விளையாட்டு;என் உலக்கை குத்துக்குத்து|TN|10|A|WTA,TAB|S||
+कुदिरैक्कल्लु|Kuthirai Kallu|குதிரைக் கல்லு|TN|6|A|WTA|S||घोड़ा-पत्थर
+कुदिरैक्कु काणम|Kuthiraikku Kaanam|குதிரைக்குக் காணம் காட்டல்|TN|10|A|WTA|S||
+कुदिरै चिल्लि|Kuthirai Chilli|குதிரைச் சில்லி|TN|5|A|WTA,TAB|S||
+कुमार-कुमार लाइट अडि|Kumar Light Adi|குமார் குமார் லைட்டடி|TN|10|A|WTA|S||
+कुरंगु विळैयाट्टु|Kurangu Vilaiyattu|குரங்கு விளையாட்டு;மந்தி ஓட்டம்;மந்திக் குஞ்சு|TN|5|A|WTA|S||बंदर
+कुळिर|Kulir|குளிர் (விளையாட்டு)|TN|10|B|WTA,WTS|H||संगम काल: खेत में पक्षी भगाना
+कुरिंजि-वंजि|Kurinji Vanji|குறிஞ்சி வஞ்சி;குறிஞ்சி (குஞ்சி)|TN|10|A|WTA,TAB|S||
+केलि|Keli|கேலி (விளையாட்டு)|TN|10|A|WTA|S||
+कैच्चिल्लि|Kaichilli|கைச்சில்லி;கச்சக்காய்ச் சில்லி;சச்சைக்காய் சில்லி|TN|6|A|WTA,TAB|S||
+कोक्कु विळैयाट्टु|Kokku Vilaiyattu|கொக்கு விளையாட்டு|TN|10|A|WTA|S||बगुला
+कोडुक्कु|Kodukku|கொடுக்கு|TN|10|A|WTA|S||
+कोप्परै-कोप्परै|Kopparai Kopparai|கொப்பரை கொப்பரை|TN|10|A|WTA|S||
+कोट्टान-कोट्टान|Kottan Kottan|கோட்டான் கோட்டான்|TN|10|A|WTA|S||उल्लू
+कोळिक्काल|Kozhikkal|கோழிக்கால் (விளையாட்டு)|TN|5|A|WTA|S||मुर्ग़ी का पैर
+कोळि-कुंजु|Kozhi Kunju|கோழிக்குஞ்சு (விளையாட்டு);தவிட்டுக் குஞ்சு|TN|5|A|WTA|S||मुर्ग़ी और चूज़े
+संगमकाल की महिला-गेंद|Sangam Women's Pandhattam|சங்ககால மகளிர் பந்தாட்டம்;Kandukakreeda|TN,AP|6|B|WTA,ADP|S||कंदुक-क्रीड़ा
+संगमकाल की पुरुष-गेंद|Sangam Men's Pandhattam|சங்ககால ஆடவர் பந்தாட்டம்|TN|6|B|WTS|S||
+संगमकाल की जल-गेंद|Sangam Water Ball|சங்ககால நீச்சல் பந்தாட்டம்|TN|9|B|WTS|S||
+शाळल|Saazhal|சாழல்|TN|10|A|WTA|S||सवाल-जवाब का गीत
+सीच्चांगल|Seechangal|சீச்சாங்கல்|TN|10|A|WTA|S||
+सीत्तडि कुंजु|Seethadi Kunju|சீத்தடி குஞ்சு|TN|5|A|WTA|S||
+सीप्पु विर्किरदु|Seeppu Virkiradhu|சீப்பு விற்கிறது|TN|10|A|WTA|S||कंघी बेचना
+सुंडुमुत्तु|Sundu Muthu|சுண்டு முத்து|TN|7|A|WTA|D||उँगली से बीज मारना
+सू विळैयाट्टु|Soo Vilaiyattu|சூ விளையாட்டு;‘சூ’ விளையாட்டு|TN|5|A|WTA,TAB|S||
+तट्टान पिडित्तल|Thattan Pidithal|தட்டான் பிடித்தல்;தும்பி விளையாட்டு|TN|10|A|WTA|S||ड्रैगनफ़्लाई
+तट्टै|Thattai|தட்டை|TN|10|B|WTA|H||
+तंदि पोगुदु|Thanthi Poguthu|தந்தி போவுது தபால் போவுது|TN|10|A|WTA|S||तार जा रहा है
+तवळै विळैयाट्टु|Thavalai Vilaiyattu|தவளை விளையாட்டு|TN|10|A|WTA|S||मेंढक
+तळल|Thazhal|தழல்|TN|10|B|WTA,WTS|H||संगम काल
+तिरिकुत्तु|Thirikuthu|திரிகுத்து|TN|10|A|WTA|S||
+तुरुंबु|Thurumbu|துரும்பு (விளையாட்டு)|TN|10|A|WTA|S||
+तेल्लु एरिदल|Thellu Eridhal|தெல்லு எறிதல்;தெல்லுக்காய்;தெல்லுருட்டான் விளையாட்டு|TN|6|A|WTA|D||बीज फेंकना
+तेन्नैमरम|Thennaimaram|தென்னைமரம் விளையாட்டு|TN|10|A|WTA|S||
+तै-तक्का-तै|Thai Thakka Thai|தை தக்கா தை|TN|10|A|WTA|S||
+तै-नीराडल|Thai Neeradal|தைநீராடல்;தைப்பாவை|TN|9|B|WTA|H||संगम काल का स्नान-व्रत
+तोट्टम|Thottam|தோட்டம் (விளையாட்டு);அரசனுந் தோட்டமும்|TN|10|A|WTA,TAB|S||राजा और बग़ीचा
+नट्चत्तिर विळैयाट्टु|Natchathira Vilaiyattu|நட்சத்திர விளையாட்டு|TN|10|A|WTA|S||
+नडिप्पु विळैयाट्टु|Nadippu Vilaiyattu|நடிப்பு விளையாட்டு|TN|10|A|WTA|S||अभिनय
+नडैवंडि|Nadaivandi|நடைவண்டி ஓட்டம்;நடைவண்டி|TN|10|B|WTA,WTS|S||
+मेरा पाला कुत्ता (नान वळर्त्त नाय्क्कुट्टि)|Naan Valartha Naaikutti|நான் வளர்த்த நாய்க்குட்டி|TN|10|A|WTA|S||
+निलाक्कुप्पल|Nila Kuppal|நிலாக் குப்பல்|TN|10|A|WTA,TAB|S||चाँदनी रात
+निलाप्पूच्चि|Nilappoochi|நிலாப்பூச்சி|TN|5|A|WTA|S||
+वेन्नेल गुड्लु|Vennela Gudlu|వెన్నెటి గుడ్లు|AP|5|A|WTE|S||चाँदनी में
+जल-क्रीड़ा|Jala Krida|நீர் விளையாட்டு;நீரில் தொடல்;நீரில் விழுதல்;புனலாடல்;மூழ்கல்;Secana;ಜಲ ಯುದ್ದ|TN,KA,IN|9|B|WTA,WKN,MAN|S||पानी के खेल
+नेल्लिक्काय|Nellikkai|நெல்லிக்காய் (பாடித் தொடுதல்)|TN|5|A|WTA|S||आँवला
+पंजु वेट्टुम कंबडा|Panju Vettum Kambada|பஞ்சு வெட்டும் கம்போடா;பஞ்சுவெட்டுங் கம்படோ|TN|10|A|WTA,TAB|S||
+परणि-परणि|Barani Barani|பரணி பரணி|TN|10|A|WTA|S||
+परुप्पु कडै|Paruppu Kadai|பருப்பு கடை (விளையாட்டு)|TN|10|A|WTA|S||
+परुप्पु चट्टि|Paruppu Chatti|பருப்பு சட்டி (விளையாட்டு);பருப்புச்சட்டி|TN|5|A|WTA,TAB|S||
+पन्नीर्क्कुळम|Panneerkulam|பன்னீர்க்குளம் (விளையாட்டு);பன்னீர்க் குளத்தில் முழுகுதல்|TN|10|A|WTA,TAB|S||
+पाक्कुवेट्टियै काणोमे|Paakkuvettiyai Kaanome|பாக்குவெட்டியைக் காணோமே|TN|10|A|WTA|S||सरौता कहाँ?
+पारि वेट्टै|Paari Vettai|பாரி வேட்டை;பாரிவேட்டை|TN|9|A|WTA|H||उत्सव का शिकार; केवल इतिहास
+पारिक्कोडु|Paarikkodu|பாரிக்கோடு|TN|5|A|WTA,TAB|S||
+पिळ्ळैयार पंदु|Pillaiyar Pandhu|பிள்ளையார் பந்து|TN|6|A|WTA|S||
+पुगैयिलै-कट्टै|Pugaiyilai Kattai|புகையிலைக் கட்டை உருட்டுதல்;புகையிலைக் கட்டையுருட்டல்|TN|10|A|WTA,TAB|S||
+पुणै विळैयाट्टु|Punai Vilaiyattu|புணை விளையாட்டு|TN|9|B|WTA|S||संगम काल: बेड़ा तैराना
+पूक्कुदिरै|Pookuthirai|பூக்குதிரை|TN|10|A|WTA,TAB|S||
+पूच्चोल्लि|Poocholli|பூச்சொல்லி|TN|10|A|WTA|S||फूल का नाम
+पूप्परिक्क वरुगिरोम|Poopparikka Varugirom|பூப்பறிக்க வருகிறோம்;பூப்பறி விளையாட்டு|TN|10|A|WTA,TAB|S||फूल तोड़ने आए हैं
+पूप्पू पुळियंपू|Pooppoo Puliyampoo|பூப்பூ புளியம்பூ|TN|10|A|WTA|S||
+पेणिप्पंदु|Penippandhu|பேணிப்பந்து|TN|6|C|WTA|S||श्रीलंका के तमिलों में भी
+पेय्पंदु|Peipandhu|பேய் பந்து;பேய்ப்பந்து|TN|6|A|WTA|S||भूत-गेंद
+पोम्मै-चीट्टु|Bommai Cheettu|பொம்மைச்சீட்டு|TN|4|A|WTA|D||चित्र-ताश
+पोय्दल|Poidhal|பொய்தல் விளையாட்டு|TN|10|B|WTA|H||संगम काल
+पोर-तेंगाय|Por Thengai|போர்த்தேங்காய்|TN|9|C|WTA|S||नारियल-लड़ाई; श्रीलंका के तमिलों में भी
+मच्चिले यारु|Machile Yaaru|மச்சிலே யாரு|TN|10|A|WTA|S||अटारी पर कौन?
+मंजल नीर|Manjal Neer|மஞ்சள் நீர் விளையாட்டு|TN|9|A|WTA|H||हल्दी-पानी का उत्सव
+मत्ताडु|Mathaadu|மத்தாடு|TN|10|A|WTA|S||
+मदिलोट्टि|Madhilotti|மதிலொட்டி|TN|10|A|WTA|S||
+मरंगोत्ति|Marangothi|மரங்கொத்தி (விளையாட்டு)|TN|10|A|WTA|S||कठफोड़वा
+मलैयिले तीप्पिडिक्किदु|Malaiyile Theepidikkidhu|மலையிலே தீப்பிடிக்குது|TN|10|A|WTA|S||पहाड़ पर आग
+मांगोळुक्कट्टै|Mankozhukkattai|மாங்கொழுக்கட்டை|TN|10|A|WTA|S||
+माट्टुक्काल तांडल|Maattukkal Thaandal|மாட்டுக்கால் தாண்டல்|TN|10|A|WTA|S||
+मादु-मादु|Maadhu Maadhu|மாது மாது|TN|10|A|WTA|S||
+मुक्कुळियाट्टम|Mukkuzhiyattam|முக்குழியாட்டம்|TN|7|A|WTA|D||तीन गड्ढे
+मूक्कुप्पिडि|Mookkuppidi|மூக்குப்பிடி|TN|10|A|WTA|S||नाक पकड़
+मूणुकट्टै|Moonukattai|மூணுகட்டை|TN|6|A|WTA|S||
+मेळुगु-तिरुट्टु|Mezhugu Thiruttu|மெழுகுத்திருட்டு (விளையாட்டு)|TN|10|A|WTA|S||
+मोळि विळैयाट्टु|Mozhi Vilaiyattu|மொழி விளையாட்டு|TN|10|A|WTA|S||भाषा का खेल
+मोडि विळैयाट्टु|Modi Vilaiyattu|மோடி விளையாட்டு|TN|10|A|WTA|H||जादू-मुक़ाबला
+मोरु विळैयाट्टु|Moru Vilaiyattu|மோரு விளையாட்டு|TN|10|A|WTA|S||
+राना-मूना तंडट्टि|Rana Moona Thandatti|ரானா மூனா தண்டட்டி|TN|10|A|WTA|S||
+पहिया चलाना|Pahiya (Wheel Rolling)|வண்டி உருட்டல்;Vandi Vruttuthal;టైరు ఆట|IN,TN,AP|10|C|IKS,WTA,WTE|S||टायर या छल्ला
+वण्णान ताळि|Vannan Thaazhi|வண்ணான் தாழி;வண்ணான் பொதி|TN|10|A|WTA,TAB|S||
+विळैयाट्टुप् पानै|Vilaiyattu Paanai|விளையாட்டுப் பானை|TN|10|A|WTA|S||
+वेडिक्कै विळैयाट्टु|Vedikkai Vilaiyattu|வேடிக்கை விளையாட்டு|TN|10|A|WTA|S||
+अक्कुळुत्तल|Akkuluthal|அக்குளுத்தல்|TN|10|B|WTS|S||गुदगुदी
+अन्बुप्पोर|Anbuppor|அன்புப்போர்|TN|8|B|WTS|H||संगम काल
+उळलै|Uzhalai|உழலை|TN|10|B|WTS|H||संगम काल
+ऊन्रि तांडल|Oondri Thandal|ஊன்றித் தாண்டல் (சங்ககால விளையாட்டு)|TN|10|B|WTS|S||बाँस टेककर कूदना
+एण्णल विळैयाट्टु|Ennal Vilaiyattu|எண்ணல் விளையாட்டு|TN|10|B|WTS|S||गिनती: संगम काल
+एळिल विळैयाट्टु|Ezhil Vilaiyattu|எழில் விளையாட்டு|TN|10|B|WTS|H||
+काय्मरै विळैयाट्टु|Kaaimarai Vilaiyattu|காய்மறை விளையாட்டு|TN|10|B|WTS|S||
+कुरुंबूळ-चंडै|Kurumpoozh Sandai|குறும்பூழ்ச்சண்டை|TN|9|B|WTS|H||बटेर-लड़ाई; केवल इतिहास
+कैयेरि विळैयाट्टु|Kaiyeri Vilaiyattu|கையெறி விளையாட்டு|TN|6|B|WTS|S||
+तळै|Thazhai|தழை|TN|10|B|WTS|H||संगम काल
+तेळ्विळि|Thelvili|தெள்விளி;வீளை|TN|10|B|WTS|H||सीटी: संगम काल
+पण्णै|Pannai|பண்ணை (விளையாட்டு)|TN|10|B|WTS|H||संगम काल
+यूपम|Yoobam|யூபம் (தூண்);பிணையூபம்|TN|8|B|WTS|H||संगम काल
+सिलंबम्|Silambam|சிலம்பம்;Silambam;ಕೋಲುವರಿಸೆ|TN,KL,KA,PY|8|A|WEN,WTA,WKN|S||
+कुत्तु-वरिसै|Kuttu Varisai|Kattu varisai|TN|8|A|IKS|S||
+अल्लि-मल्लि-तामरै|Alli Malli Thamarai|அல்லி மல்லி தாமரை|TN|10|A|WTL|S||
+आडु-वीडु|Aadu Veedu|ஆடு வீடு|TN|5|A|WTL|Q||
+एल्ले-एल्ले|Elle Elle|எல்லே எல்லே|TN|6|C|WTL|Q||श्रीलंका का "एल्ले" भी देखें
+ओप्पु|Oppu|ஒப்பு|TN|10|A|WTL|Q||
+पुळिच्चल|Pulichal|புளிச்சல் (விளையாட்டு);புளியடி புளியடி|TN|10|A|WTL|Q||
+पाट्टि-पेत्ति|Paatti Pethi|பாட்டி பேத்தி|TN|10|A|WTL|S||दादी-पोती
+पूच्चि विळैयाट्टु|Poochi Vilaiyattu|பூச்சி விளையாட்டு;பூச்சி|TN|10|A|WTL,TAB|S||
+पोळैयडि|Polaiyadi|போளையடி|TN|7|C|WTL|Q||
+तेर-कट्टि|Ther Katti|தேர்கட்டி விளையாட்டு|TN|10|A|WTL|S||रथ बनाना
+तट्टामालै|Thattamalai|தட்டா மாலை|TN|10|A|WTL|S||गोल घूमना
+कंब विळैयाट्टु|Kamba Vilaiyattu|கம்ப விளையாட்டு|TN|10|A|TAB|S||
+कुम्मी|Kummi|கும்மி;കുമ്മി|TN,KL|10|A|TAB,WML|S||ताली-नृत्य खेल
+तण्णीर सेंदुगिरदु|Thanneer Sendhugiradhu|தண்ணீர் சேந்துகிறது|TN|10|A|TAB|S||पानी खींचना
+अम तिन्नल|Am Thinnal Kali|അം തിന്നൽ കളി|KL|10|A|WML|S||
+अंडिच्चोट्टु|Andichottu|അണ്ടിച്ചൊട്ട്|KL|7|A|WML|S||काजू-बीज से
+अत्तल-पित्तल तवळाच्चि|Athala Pithala Thavalachi|അത്തള പിത്തള തവളാച്ചി;അരിപ്പോ തിരിപ്പോ|KL|10|A|WML|D||
+आट्टकळि|Aattakali|ആട്ടകളി|KL|5|A|WML|S||
+आट्टक्कळम|Attakkalam|ആട്ടക്കളം;ആട്ടക്കളം കുത്തൽ|KL|5|A|WML|S||ओणम
+आरुडे कय्यिल मोदिरम|Aarude Kayyil Mothiram|ആരുടെ കയ്യിൽ മോതിരം|KL|10|A|WML|S||अँगूठी किसके हाथ?
+आलवट्टम कळि|Alavattam Kali|ആലവട്ടം കളി|KL|10|A|WML|S||
+इट्टूलि-पात्तूलि|Ittooli Paathooli|ഇട്ടൂലി പാത്തൂലി;ഇട്ടൂലി|KL|10|A|WML|S||
+इडु|Idu|ഇഡു|KL|6|A|WML|Q||
+ईर्क्किल कळि|Eerkkil Kali|ഈർക്കിൽ കളി;നൂറാം കോൽ;Noothan guchi;Pick-up sticks|KL,IN|10|B|WML,IKS|D||तीलियाँ बिना हिलाए उठाना
+उंडच्चेंडा|Undachenda|ഉണ്ടച്ചെണ്ട|KL|6|A|WML|Q||
+एट्टुम-पोडियुम|Ettum Podiyum|എട്ടും പൊടിയും|KL|10|A|WML|S||
+ओणम-तुळ्ळल|Onam Thullal|ഓണംതുള്ളൽ|KL|10|A|WML|H||
+ओणत्तल्लु|Onathallu|ഓണത്തല്ല്‌;ഓണത്തല്ല്;കയ്യാങ്കളി|KL|8|A|WML|S|पल्लशेना, पालक्काड|
+ओलप्पंदु|Olappanthu|ഓലപ്പന്ത്;തലപ്പന്തുകളി;ഡപ്പകളി|KL|6|A|WML|S||ताड़-पत्ते की गेंद
+कच्चिकळि|Kachikali|കച്ചികളി|KL|7|A|WML|S||
+कळित्तट्टु|Kalithattel Kali|കളിത്തട്ടേൽ കളി|KL|5|A|WML|S||
+काडिकळि|Kaadikali|കാടികളി|KL|10|A|WML|Q||
+कीच्चि-कीच्चि|Keechi Keechi|കീച്ചി കീച്ചി|KL|10|A|WML|S||
+कुळम-करा|Kulam Kara|കുളം കര|KL,IN|10|A|WML|D||तालाब-किनारा
+कुळिप्पंदु|Kuzhippanthu|കുഴിപ്പന്തുകളി;കുഴിപ്പന്ത്|KL|6|A|WML|S||गड्ढा-गेंद
+कूवा-कूवा|Koova Koova|കൂവാ കൂവാ|KL|10|A|WML|S||
+कैकुत्तिक्कळि|Kaikuthikkali|കൈകുത്തിക്കളി|KL|10|A|WML|S||
+कोट्टियुम-पूळुम|Kottiyum Poolum|കൊട്ടിയും പൂളും|KL|6|A|WML|S||
+कोट्टक्कुत्तु|Kottakkuthu|കോട്ടക്കുത്ത്;കോട്ട കളി|KL|5|A|WML|S||
+कोलक्कळि|Kolkali|കോൽക്കളി|KL,LD|8|A|WML|S|मलबार|डंडा-नृत्य
+चक्कमरो-चविणिमरो|Chakkamaro Chavinimaro|ചക്കമരോ ചവിണിമരോ|KL|10|A|WML|S||
+चक्कोट्टम|Chakkottam|ചക്കോട്ടം|KL|5|A|WML|S||
+चट्टिक्कळि|Chattikkali|ചട്ടിക്കളി;ചട്ടിയടിക്കളി|KL|6|A|WML|S||
+चांपकळि|Champakali|ചാമ്പകളി|KL|10|A|WML|S||
+ट्रंक कळि|Trunk Kali|ട്രങ്ക് കളി|KL|5|A|WML|S||
+तलयिल तोडील|Thalayil Thodeel|തലയിൽ തൊടീൽ;തലയിൽത്തൊടീൽ|KL|5|A|WML|S||
+तिरुवातिरकळि|Thiruvathirakali|തിരുവാതിരകളി;കൈകൊട്ടിക്കളി|KL|10|A|WML|H||नृत्य-खेल
+तोप्पिक्कळि|Thoppikkali|തൊപ്പിക്കളി;ಟೋಪಿ ಬೇಕಾ ಆಟ|KL,KA|10|A|WML,WKN|S||टोपी
+नाडन पंदुकळि|Nadan Panthukali|നാടൻ പന്തുകളി;Nadan panthu kali|KL|6|A|WML,WEN|S|कोट्टयम|देसी गेंद
+नारंगप्पालु|Narangappalu|നാരങ്ങപ്പാല്|KL|10|A|WML|S||
+पडकळि|Padakali|പടകളി|KL|8|A|WML|Q||
+पुंचकळि|Punchakali|പുഞ്ചകളി|KL|10|A|WML|Q||
+पुरंपोक्कु|Purampokku|പുറം‌പോക്ക് കളി|KL|5|A|WML|S||
+पुलिक्कळि|Pulikali|പുലിക്കളി|KL|9|A|WML|H|त्रिशूर|बाघ-वेश; लोक-कला
+पूरक्कळि|Poorakkali|പൂരക്കളി|KL|8|A|WML|H|कण्णूर, कासरगोड|
+मारत्तुकळि|Marathukali|മറത്തുകളി|KL|10|A|WML|H||
+मरमडि|Maramadi|മരമടി|KL|9|A|WML,WEN|H||बैल-दौड़; केवल इतिहास
+माणिक्य-चेंबळुक्का|Manikyachempazhukka|മാണിക്യച്ചെമ്പഴുക്ക;ചെമ്പഴുക്ക കളി|KL|10|A|WML|S||सुपारी छिपाना
+मार्गंकळि|Margamkali|മാർഗ്ഗംകളി|KL|10|A|WML|H||ईसाई समुदाय का नृत्य-खेल
+मुच्चांतट्टु|Muchanthattu|മുച്ചാന്തട്ട്|KL|6|A|WML|S||
+लति कळि|Lathi Kali|ലതി കളി|KL|10|A|WML|Q||
+वरीक्कुत्तु|Vareekkuthu|വരീക്കുത്ത്|KL|10|A|WML|Q||
+वळ्ळंकळि|Vallam Kali|വള്ളംകളി;বল্লমকলি;Vallam kali;Snake boat race|KL|9|A|WML,WEN|S|आलप्पुळा@9.50,76.34|साँप-नाव दौड़
+सुंदरी को बिंदी|Sundarikku Pottukuthu|സുന്ദരിക്ക് പൊട്ടു കുത്ത്|KL,IN|10|C|WML|D||आँख बाँधकर बिंदी लगाना
+अंबे-रसक|Ambe Rasaka|അംബേ റസക|KL|10|A|WML|Q||
+अल्लि-मुल्लि-चम्मंति|Alli Mulli Chammanthi|അല്ലി മുല്ലി ചമ്മന്തി|KL|10|A|WML|Q||
+ओडिप्रांति|Odipranthi|ഓടിപ്രാന്തി|KL|5|A|WML|Q||
+काक्कापीलि|Kakkappeeli|കാക്കാപ്പീലി|KL|10|A|WML|Q||
+कारकळि|Karakali|കാരകളി|KL|6|A|WML|Q||
+कोट्टेलकुत्तु|Kottelkuthu|കൊട്ടേൽകുത്ത് കളി|KL|10|A|WML|Q||
+कोंबाल-मूर्खन|Kombala Moorkhan|കൊമ്പാല മൂർഖൻ|KL|5|A|WML|Q||
+चाण|Chaan|ചാൺ|KL|6|A|WML|Q||
+चेम्मीन कळि|Chemmeen Kali|ചെമ്മീൻ കളി|KL|10|A|WML|Q||झींगा
+तूप्पु|Thooppu|തൂപ്പ്|KL|10|A|WML|Q||
+भारक्कळि|Bharakkali|ഭാരക്കളി|KL|10|A|WML|Q||
+वाडकळि|Vaadakali|വാട കളി|KL|10|A|WML|Q||
+शोडिकळि|Shodikali|ഷോഡികളി|KL|10|A|WML|Q||
+इरिक्कन-कुत्तु|Irikkan Kuthu|ഇരിക്കൻകുത്ത് 96 കുണ്ടീകീരി|KL|10|A|WML|Q||
+कलरिपयट्टु|Kalaripayattu|Kalaripattu;Kalaripayattu|KL|8|A|IKS,WEN|S||
+गट्टा-गुस्ती|Gatta Gusthi|Gatta gusthi|KL|8|A|WEN|S||
+कंबला|Kambala|ಕಂಬಳ;కంబళ|KA|9|A|WEN,WKN,WTE|H|दक्षिण कन्नड़, उडुपी|जानवर: केवल इतिहास
+होरी हब्बा|Hori Habba|হোরি হাব্বা|KA|9|A|WEN|H|हावेरी|जानवर: केवल इतिहास
+कल्लु-गुंडु|Kallu Gundu|ಕಲ್ಲು ಗುಂಡು|KA|8|A|WKN|S||गोल पत्थर उठाना
+उप्पारपेटे आटा|Upparapete Ata|ಉಪ್ಯಾರಪೇಟೆ ಆಟ|KA|10|A|WKN|Q||
+ओबुडि आटा|Obudi Ata|ಓಬುಡಿ ಆಟ|KA|10|A|WKN|Q||
+देशगळाट|Deshagalata|ದೇಶಗಳಾಟ|KA|5|A|WKN|S||देशों का खेल
+डोन|Don|ಡೋನ್|KA|10|A|WKN|Q||
+बेच्चु आटा|Bechhu Aata||AP,TG|5|A|WEN|S||
+वीरि-वीरि गुम्मडि पंडु|Veeri Veeri Gummadi Pandu||AP,TG|10|A|WEN|S||
+चेंदाट / लिंगोशा|Chendata|Lingosha|AP,TG|6|A|WEN|S||
+चुक-चुक पुल्ला|Chuk Chuk Pulla||AP,TG|10|A|WEN|S||
+गुडु-गुडु गुंजम|Gudu Gudu Gunjam|గుడుగుడు గుంజం ఆట;gudigudi-gunjainbulaata;likegudigudigunjamu|AP,TG|10|A|WEN,WTE,ADP|S||
+बोम्मा-बोरुसु|Bomma Borusa||AP,TG|10|A|WEN|D||चित-पट
+बच्चाल आट|Bachaala Aata||AP|6|A|WEN|S||
+किरिकि|Kiriki||AP|10|A|WEN|Q||
+नालुगु राळ्ळु आट|Nalugu Rallu Aata|Nalugu Rallu;నాలుగు రాళ్ళ ఆట|AP,TG|5|A|IKS,WTE|S||चार पत्थर
+कप्प-तल्लि आटलु|Kappa Thalli Aatalu|కప్ప తల్లి ఆటలు;Kappa talli aatalu|AP,TG|9|A|WTE|H||मेंढक-माता: वर्षा का अनुष्ठान
+पंटलु|Pantalu|పంటలు (ఆటలు)|AP,TG|10|A|WTE|D||पारी चुनना
+वान-वान वल्लप्पा|Vaana Vaana Vallappa|వాన వాన వల్లప్ప|AP,TG|10|A|WTE|S||बारिश
+रैलु आट|Railu Aata|రైలు ఆట;આગગાડી|IN,AP,TG,GJ|10|C|WTE,GJV|S||रेल
+बाणालु आट|Baanaalu Aata|బాణాలు ఆట|AP|6|A|WTE|S||
+चिट्लपोट्लाट|Chitlapotlata|citlapaatlaata;citlapotlaata|AP|10|B|ADP|Q||मध्यकालीन आंध्र
+कुंडेना|Kundena|kundena|AP|10|B|ADP|Q||मध्यकालीन आंध्र
+गोरंतलाट|Gorantalata|gorantalaata|AP|10|B|ADP|R||मध्यकालीन; नियम खो चुके
+सेरबोंतलाट|Cherabontalata|cerabonlalayaata|AP|10|B|ADP|R||मध्यकालीन; नियम खो चुके
+अप्पाल-विंदुलु|Appala Vindulu|aplavindulayaata|AP|10|B|ADP|R||मध्यकालीन; नियम खो चुके
+रागुंजु-पोगुंजु|Raagunju Pogunju|Raagunjaupeyaunjaulaata|AP|10|B|ADP|R||मध्यकालीन; नियम खो चुके
+सरिगुंजुलाट|Sarigunjulata|sarigunjulaata|AP|3|B|ADP|R||मध्यकालीन; नियम खो चुके
+चप्पट्लु|Chappatlu|cappatlupettuta|AP|10|B|ADP|S||ताली
+कच्चा नींबू|Kachcha Limbu|कच्चे लिंबू|MH|10|A|WMR|S||
+राडीचा डाव|Radicha Daav|रडीचा डाव|MH|10|A|WMR|Q||
+मर्दानी खेळ|Mardani Khel|Mardani khel|MH|8|A|WEN|S|कोल्हापुर|
+वज्र-मुष्टि|Vajra Mushti|বজ্র-মুষ্টি;Musti-yuddha|KA,GJ,UP|8|A|WEN|H|मैसूर|घातक; केवल इतिहास
+रेट्टू|Rettu||IN|6|C|IKS|S||लकड़ी की गेंद और चपटी पट्टी; गिल्ली-डंडे जैसा
+ताड़-गेंद: बॉल बैडमिंटन|Ball Badminton|বল ব্যাডমিন্টন;बॉल बॅडमिंटन|TN,IN|6|A|WEN,WMR|S|तंजावुर|
+टेनिकॉइट (रिंग)|Tennikoit|টেনিকয়েট|TN,IN|6|C|WEN|S||मूल विवादित
+रोल बॉल|Roll Ball|Roll Ball|MH|6|A|WEN|S|पुणे|आधुनिक भारतीय खेल
+पूना / बैडमिंटन|Poona (Badminton)|Badminton|MH|6|B|WEN,WMR|S|पुणे|मूल विवादित: भारत और इंग्लैंड दोनों
+स्नूकर|Snooker|Snooker|MP|6|A|WEN|D|जबलपुर@23.18,79.95|औपनिवेशिक काल में जन्म
+शगोल-कांगजै से पोलो|Modern Polo|Polo|AS,MN|9|B|WEN|S|सिलचर|मणिपुर से दुनिया में फैला

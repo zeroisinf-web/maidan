@@ -1,0 +1,72 @@
+# दूसरी जाँच में मिले नाम, जो पहले मसौदे से छूट गए थे
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+मंगल खेल|Mongol Khel|মঙ্গল খেল|AS|1|A|WAS|D||तीन परतों वाली बिसात; तीन-तीन गोटी, 9 पूरी करने वाला जीते
+घाई पकोवा|Ghai Pokuwa Khel|ঘাই পকোৱা খেল|AS|10|A|WAS|D||गुटी किसकी मुट्ठी में? दो दल
+होइ खेल|Hoi Khel|হৈ খেল|AS|5|A|WAS|S||घेरे से निकल भागना
+गरखीया एचारि|Gorokhiya Esari|গৰখীয়া এচাৰি খেল|AS|6|A|WAS|S||ग्वालों का लाठी फेंकना
+टोपा खेल|Topa Khel|টোপা খেল|AS|6|A|WAS|D||धनुष से बाँस के निशाने पर
+कुकुर खेल (मैदानी)|Kukur Khel|কুকুৰ খেল|AS|5|A|WAS|S||घास की पोटली लाने वाले पर निशाना
+शक्ति-परीक्षा|Xokti Porikkha|মানুহৰ শক্তি পৰীক্ষা খেল|AS|8|A|WAS|S||बिहू पर बल-आज़माइश
+दरीया बंधा|Doriya Bondha|দৰীয়া বন্ধা খেল|AS|5|A|WAS|S||खानों में बँटा, खो-खो जैसा
+आदा खेल|Ada Khel|আদা খেল|AS|10|A|WAS|S||अदरक बेचने का अभिनय-खेल
+टोकर मरा|Tokor Mora Khel|টোকৰ মৰা খেল|AS|10|A|WAS|S||आँख बंद, थपकी किसने दी?
+तीर मरा|Teer Mora Khel|তীৰ মৰা খেল|AS|6|A|WAS|D||पहले तीर को निशाना बनाना
+आलि चिगा|Ali Siga Khel|আলি চিগা খেল|AS|5|A|WAS|S||गीत बोलते हुए मेड़ पार करना
+तिरोतार चरिया|Tirutar Soriya Khel|তিৰোতাৰ চৰিয়া খেল|AS|10|A|WAS|S||लड़कियाँ बैठकर चक्कर बनाती हैं
+चतुर्विंशति-कोष्ठकात्मिका क्रीड़ा|Caturvimsatikosthakatmiki Krida|Caturvimsatikosthakatmiki Krida|MH|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|24 खानों की बिसात
+संतिका|Santika||BR,IN|10|B|PLI|D|प्राचीन मगध|ढेर से गोटी निकालना, ढेर हिले नहीं
+अक्ख (गेंद)|Akkha||BR,IN|6|B|PLI|H|प्राचीन मगध|गेंद का खेल; ब्योरा नहीं मिलता
+पत्ताळ्हक|Pattalhaka||BR,IN|10|B|PLI|H|प्राचीन मगध|ताड़-पत्ते की खिलौना-नाप
+रथक|Rathaka||BR,IN|10|B|PLI|S|प्राचीन मगध|खिलौना-रथ
+धनुक|Dhanuka||BR,IN|6|B|PLI|D|प्राचीन मगध|खिलौना-धनुष
+यथावज्ज|Yathavajja||BR,IN|10|B|PLI|H|प्राचीन मगध|नक़ल उतारना; आज अनुचित, केवल इतिहास
+डोंकी-डोंकी|Donkey Donkey|Donkey Donkey|IN|6|C|WEN|S||बीच वाले से गेंद बचाना
+मुक्कु गिल्ले आट|Mukku Gille Aata|ముక్కు గిల్లే ఆట|AP,TG|10|A|WTE|S||नाक की चुटकी
+जालि / चेति मीदि चुक्क|Jaali|జాలి/చేతి మీది చుక్క ఆట|AP,TG|10|A|WTE|Q||
+रायिकि रंगम-पेडलो बर्रे|Raayiki Rangam|రాయికి రంగం-పేడలో బర్రి|AP,TG|10|A|WTE|Q||
+कैटरपिलर / एटल बर्रे|Etala Barri|కాటర్ పిల్లర్/ఏటల బర్రి|AP,TG|10|A|WTE|Q||
+कोडि पुंजुलाट|Kodi Punjulata|కోడి పుంజులాట|AP,TG|8|A|WTE|Q||
+भुं-भुं शकलक|Bhum Bhum Shakalaka|భుం భుం షకలక|AP,TG|10|A|WTE|Q||
+कुळै एडु|Kuzhai Edu|குழை எடு|TN|10|C|WTA|S||पत्ता लाओ; श्रीलंका के तमिलों में भी
+वंडिच्चवारि|Vandi Savari|வண்டிச்சவாரி|TN|9|C|WTA|H||बैलगाड़ी-दौड़; श्रीलंका के तमिलों में भी
+वेळ्ळमडित्तल|Vellam Adithal|வெள்ளமடித்தல்|TN|9|C|WTA|Q||
+तणैयडि|Thanaiyadi|தணையடி அடி|TN|10|C|WTA|Q||
+तोप्प विळैयाट्टु|Thoppa Vilaiyattu|தொப்ப விளையாட்டு|TN|10|C|WTA|Q||
+सोळक्कदिर|Solakathir|சோளக்கதிர்|TN|10|C|WTA|Q||
+मूंड्रु-कल आट्टम|Moondru Kal Aattam|மூன்றுகல் ஆட்டம்|TN|1|A|WTA|D||तीन गोटी एक सीध में
+सेप्पु-सामान|Cheppu Saaman|செப்புசாமான்|TN|10|A|WTA|S||खिलौना-बर्तन
+तत्तैक्का|Thathaikka|தத்தைக்கா|TN|10|A|WTA|S||नन्हे बच्चों का पहला क़दम
+संगु-चक्करम|Sangu Chakkaram|சங்கு சக்கரம்|TN|10|A|WTA|S||
+परुप्पुक्कडैदल|Paruppu Kadaidhal|பருப்புக் கடைதல்;பருப்புக்கட|TN|10|A|WTA|S||नन्हे बच्चे की हथेली पर दाल घोटना
+विना-विडै संगिलि|Vina Vidai Sangili|வினா விடைச் சங்கிலி|TN|10|A|WTA|D||सवाल-जवाब की कड़ी
+असदियाडल|Asathiyaadal|அசதியாடல்|TN|10|B|WTA|S||एक-दूसरे से ठिठोली
+करंगु|Karangu|கறங்கு|TN|10|B|WTA|S||ताड़-पत्ते की फिरकी
+कुरवै|Kuravai|குரவை|TN|10|B|WTA|H||घेरे में गीत-नृत्य
+वट्टु|Vattu|வட்டு|TN|2|B|WTA|R||लुढ़काकर खेलना; नियम अधूरे
+वळ्ळै|Vallai|வள்ளை|TN|10|B|WTA|H||ओखली का गीत-खेल
+सदवि|Sadhavi|சதவி|TN|7|B|WTA|R||पतंग जैसा; नियम अधूरे
+आनमानत्तिरि|Aanamaana Thiri|ஆனமானத் திரி|TN|10|A|WTA|S||
+पिस्साले पर|Pissale Para|பிஸ்ஸாலே பற|TN|10|A|WTA|Q||
+राट्टु पूट्टु|Raattu Poottu|ராட்டு பூட்டு|TN|10|A|WTA|Q||
+उरुंडै-तिरंडै|Urundai Thirandai|உருண்டை திரண்டை|TN|10|A|WTA|Q||
+उयिर कोडुत्तु|Uyir Koduthu|உயிர் கொடுத்து|TN|5|A|WTA|S||
+नाडु पिरित्तु|Naadu Pirithu|நாடு பிரித்து|TN|5|A|WTA|S||देश बाँटना
+पिडिपंदु|Pidipandhu|பிடிபந்து|TN|6|A|WTA|S||
+कोक्कळिक्कट्टै|Kokkazhi Kattai|கோக்கழிக் கட்டை|TN|10|A|WTA|S||ऊँचे डंडों पर चलना
+कळैक्कूत्तु|Kazhaikoothu|கழைக்கூத்து|TN|10|A|WTA|H||बाँस पर नट-कला
+दहला पकड़|Dehla Pakad||IN,UP,DL|4|C|PAG|D||मेंढीकोट का रिश्तेदार
+बादाम सत्ती (सात-आठ)|Badam Satti|Sevens|IN,MH|4|C|WEN|D||
+नुनता / कुतकुते|Nuntaa|Kutkute|WB|5|A|WEN|S||घेरे से निकलकर पकड़ना
+फान सोह्लाइमुंग|Phan Sohlaimung||TR|8|A|WEN|S||बग़ल में बाँस दबाकर रेखा पार धकेलना
+बटेरबाज़ी|Bater Bazi|bater bazi|PB,UP|9|B|WEN|H||जानवर: केवल इतिहास
+चकोरबाज़ी|Chakor Bazi|chakore bazi|PB|9|B|WEN|H||जानवर: केवल इतिहास
+शीन-रकेन्ह|Sheen Rakeinh|SheenRakeinh|JK|9|A|KGK|S||बर्फ़ पर फिसलना
+पंजा (बाँह-कुश्ती)|Panja|Panja|IN|8|C|WEN|S||
+गली क्रिकेट|Gully Cricket|Gully cricket;Galli Cricket|IN|6|C|WEN|S||आधुनिक; देसी नियम
+बुक क्रिकेट|Book Cricket|Book cricket|IN|10|C|MOD|D||आधुनिक स्कूली खेल; मूल सिद्ध नहीं
+हैंड क्रिकेट|Hand Cricket|Hand cricket|IN|10|C|MOD|D||आधुनिक स्कूली खेल; मूल सिद्ध नहीं
+पेन फ़ाइट|Pen Fight|Pen Fight|IN,MH|10|C|MOD|D||आधुनिक स्कूली खेल
+लकड़ी काटना (नागा)|Naga Log Cutting||NL|8|A|NLH|S||हॉर्नबिल उत्सव
+नागा लकड़ी-गाड़ी|Naga Tribal Go-cart||NL|9|A|NLH|S||
+नागा रस्साकशी|Naga Tug of War||NL|8|A|NLH|S||
+चार पैरों की रस्साकशी|Four-legged Tug of War||AR|8|A|WEB|S||

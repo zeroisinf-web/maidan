@@ -1,0 +1,127 @@
+# name_hi|name_en|aliases|states|cat|conf|src|play|place|note
+धोप खेल|Dhop Khel|Dhopkhel;ঢোপ খেল;ঢোপখেল|AS|5|A|IKS,WEN,WAS|S|शिवसागर|
+हाउ खेल|Hau Khel|হাউখেল|AS|5|A|WAS|S||
+गंध हाउ|Gandha Hau|গন্ধ হাউ|AS|5|A|WAS|Q||
+गछ-कबड्डी|Gachh Kabaddi|গছ কবাদি;গছকপটি;থাটিকপটি|AS|5|A|WAS|Q||
+घिला खेल|Ghila Khel|ঘিলাখেল;ঘিলা|AS|6|A|WAS|D||घिला बीज से निशाना
+कणी जुँझ|Koni Juj|কণী যুঁজ|AS|9|A|WAS|D||रंगाली बिहू पर अंडा-लड़ाई
+टेकेली भंगा|Tekeli Bhonga|টেকেলী ভঙা;Mitdel Khuangvuak|AS,MZ|9|A|IKS,WAS|S||आँख बाँधकर मटकी फोड़ना
+कुकुर-मेकुरी|Kukur Mekuri|Kur Kur mekori|AS|5|A|IKS|S||कुत्ता-बिल्ली
+खुपोली / गोला छुट|Khupoli|Gola chhut|AS|5|A|IKS|S||
+धेमना अना|Dhemna Ana|ধেমনা অনা খেল|AS|5|A|WAS|Q||
+लाली|Lali|লালী|AS|5|A|WAS|Q||
+फुर्ती (गोल्ला)|Phurti|ফুৰ্টি, (গোল্লা)|AS|5|A|WAS|Q||
+हाफ़ला|Hafla|হাফলা;হাফোলা|AS|10|A|WAS|Q||
+कधरा-टना|Kadhara Tona|কধৰা টনা|AS|8|A|WAS|Q||
+मुठि-भटा|Muthi Bhota|মুঠিভটা|AS|6|A|WAS|Q||
+मंगल-पठा|Mongol Potha|মংগলপঠা|AS|10|A|WAS|Q||
+हाथ-बॉल|Hat Bol|হাতবল|AS|6|A|WAS|S||
+बैठा बॉल|Boitha Bol|বৈঠা বল|AS|6|A|WAS|S||
+फुल-फुलती|Phul Phuloti|ফুলফুলতি|AS|10|A|WAS|Q||
+सोल|Sol|সোল|AS|10|A|WAS|Q||
+ठुकुचा|Thukusa|ঠুকুচা|AS|10|A|WAS|Q||
+लेटेकु|Leteku|লেটেকু|AS|10|A|WAS|Q||
+चिलनी-चिलनी|Siloni Siloni|চিলনী-চিলনী|AS|5|A|WAS|S||चील और चूज़े
+हचिन-बिचनी|Hosin Bisoni|হচিন-বিচনী|AS|10|A|WAS|Q||
+लेचेकच|Lesekos|লেচেকচ|AS|10|A|WAS|Q||
+साँतोर-चिलनी|Hator Siloni|সাঁতোৰ-চিলনী|AS|9|A|WAS|S||तैरकर पकड़
+कानिमुनि|Kanimuni|কানিমুনি|AS|10|A|WAS|Q||
+हाठा-बठा|Hatha Botha|হাঠাবঠা বা দাণ্ডা বটা|AS|6|A|WAS|Q||
+ढुलनि|Dhuloni|ঢুলনি|AS|10|A|WAS|S||
+चौबीस बकुल-गुटी|Soubista Bokul Guti|ছৌবিশটা বকুল গুটি|AS|3|A|WAS|D||24 बीज वाला खेल
+तेल-बाँस चढ़ना|Greased Bamboo Climbing|Oiled bamboo climbing;তেল দিয়া বাঁহ;வழுக்கு மரம் ஏறல்;Seene Chaksunam|AS,NL,AR,TN,MZ|9|A|WAS,WTA,WEB|S||
+नाव-खेल|Nao Khel|নাওখেল|AS|9|A|WAS|S||
+हाँचियाइ|Hasiyai|হাঁচিয়াই|AS|10|A|WAS|Q||
+चंडाली|Sondali|চণ্ডালী|AS|10|A|WAS|Q||
+कुकुर-पोवाली|Kukur Powali|কুকুৰ পোৱালি|AS|10|A|WAS|Q||
+खुली-खेल|Khuli Khel|খুলিখেল;খলিগুটি|AS|10|A|WAS|Q||
+कुकुर-ठेंगिया|Kukur Thengia|কুকুৰঠেঙীয়া|AS|10|A|WAS|Q||
+इरिकटि-मिरिकटि|Irikoti Mirikoti|ইৰিকটি-মিৰিকটি|AS|10|A|WAS|D||उँगलियों की गिनती
+ओकुलि-मुकुलि|Okuli Mukuli|ওকুলি-মুকুলি খেল|AS|10|A|WAS|S||
+कोमोरा खेल|Komora Khel|কোমোৰা খেল;பூசனிக்காய் விளையாட்டு|AS,TN|10|A|WAS,WTA|S||पेठा/कद्दू बनकर खींचना
+चेंगुटी|Senguti|চেংগুটি খেল;চেংগুটি|AS|10|A|WAS|D||पत्थर उछालना
+चौ खेल|Sou Khel|চৌ খেল|AS|2|A|WAS|Q||
+पेंगलाखुटि|Penglakhuti|পেঙলাখুটি খেল|AS|10|A|WAS|Q||
+रजा-राणी|Roja Rani|ৰজা ৰাণী খেল|AS|10|A|WAS|S||
+फुटकलि|Phutkoli|ফুটকলি বা বাঁহৰ খজা বন্দুক|AS|6|A|WAS|S||बाँस की खिलौना-बंदूक
+बुलबुली जुँझ|Bulbuli Juj|বুলবুলি চৰাই যুঁজ;বুলবুলি চৰাইৰ যুঁজ|AS|9|A|WAS|H|हाजो|जानवर: केवल इतिहास
+भैंसा जुँझ|Moh Juj|ম'হ যুঁজ;Buffalo fight|AS|9|A|WAS|H|आहतगुरी|जानवर: केवल इतिहास
+शेन जुँझ|Hen Juj|শেন যুঁজ;শেন মেলা|AS|9|A|WAS|H||बाज़; केवल इतिहास
+हाथी जुँझ|Hati Juj|হাতী যুঁজ;বাঘ-ভালুক যুঁজ;ঘঁৰিয়াল যুঁজ|AS|9|A|WAS|H|रंगघर, शिवसागर|आहोम काल; केवल इतिहास
+घोड़ा-दौड़|Ghora Dour|ঘোঁৰা দৌৰ;ઘોડદોડ (રમત)|AS,GJ|9|C|WAS,GJV|H||केवल इतिहास
+बलिट ज़िलगुटी (पान ढूँढो)|Vigopitayashty Anveshana|Balit Xilguti;Kichu Kichu Tambulam;கிச்சுக் கிச்சுத் தம்பலம்|AS,TN|10|A|IKS,WTA|D||रेत में छिपी चीज़ ढूँढना
+रिमिन निहलाइबा|Rimin Nihlaiba||AS|10|A|WEB|Q||दिमासा
+लोंगखाइडु शिगबा|Longkhaidu Shigba||AS|6|A|WEB|Q||दिमासा
+सगोल काङजै|Sagol Kangjei|ꯁꯒꯣꯜ ꯀꯥꯡꯖꯩ|MN|9|A|IKS,WEN,WMT|S|इंफाल|आधुनिक पोलो की जड़
+मुकना काङजै|Mukna Kangjei|Khong Kangjei|MN|6|A|IKS,WMT|S||कुश्ती और हॉकी साथ
+मुकना|Mukna|মুকনা|MN|8|A|WEN,WMT|S||
+युबी लाकपी|Yubi Lakpi|যুবি লাকপি|MN|5|A|IKS,WEN,WMT|S|इंफाल|नारियल छीनना
+काङ|Kang|Kang Shanaba;Kaang|MN|6|A|IKS,WEN,WMT|D||
+हियाङ तान्नबा|Hiyang Tannaba|Hiyang tanaba|MN|9|A|WEN,WMT,MLC|S|कांगला|
+अरम्बाई हुन्बा|Arambai Hunba|Arambai Hunba;ਅਰੰਬਾਈ ਹੁਨਬਾ|MN|6|A|WEN,WMT|S||घोड़े से बाण फेंकना
+वू लाओबी|Woo Laobi|Woo Laobi|MN|5|A|WEN,WMT|S||"वू" बोलते हुए छूना; कबड्डी जैसा
+थांग-ता|Thang-Ta|Thang Ta;Cheibi|MN|8|A|WEN|S||
+सरित-सरक|Sarit Sarak|Sarit Sarak|MN|8|A|WEN|S||
+चैतेक कोत्पी|Cheitek Kotpi||MN|6|A|WEN|S||बाँस की छड़ी से धूल उछालकर निशाना
+काङखिन|Kaangkhin||MN|10|A|WEN|S||पैर पर बीज रखकर लंगड़ी चाल
+खुल्लोकपी|Khullokpi||MN|10|A|WEN|D||कंकड़ हाथ की पीठ से उछालकर लपकना
+मरुम कोनबी|Marum Konbi||MN|10|A|WEN|S||अंडे सेने का अभिनय
+फिबुल हाबी|Phibul Haabi||MN|5|A|WEN|S||घोड़ा और सवार, घेरे में
+सेबोती|Seboti||MN|8|A|WEN|S||उकड़ूँ बैठकर पैर चलाना
+येन काओनबी|Yen Kaonabi||MN|8|A|WEN|S||एक टाँग पर मुर्गा-भिड़ंत
+इन्सुकनौर|Insuknawr|ইনচুকনর|MZ|8|A|WEN,TIT,MLC|S||डंडे से धकेलना
+इनबुआन|Inbuan|Inbuan|MZ|8|A|WEN|S||मिज़ो कुश्ती
+इनकाविबाह|Inkawibah|Inkabiwah|MZ|6|A|IKS,WEN|D||कावी बीज से निशाना
+आ चे चे सिह ह्लौक आह|A Che Che Sih Hlawk Ah||MZ|10|A|IKS|S||
+इन-उइलेन|In-uilen||MZ|5|A|WEN|Q||
+साकेई लेम चन|Sakei Lem Chan||MZ|5|A|WEN|S||बाघ बनने का खेल
+तिरा मेई काइआह|Tira Mei Kaiah||MZ|10|A|WEN|Q||
+इन-अरपा सुअल|In-arpa Sual||MZ|8|A|WEN|S||मुर्गा-भिड़ंत
+इन-ह्लोवौम|In-hlovawm||MZ|10|A|WEN|Q||
+इन-ह्मौलह्तेपिर|In-hmawlhtepir||MZ|8|A|WEN|Q||
+इन-कुकदेह|In-kukdeh||MZ|10|A|WEN|Q||
+इन-हौङबी|In-hawngbi||MZ|10|A|WEN|Q||
+इन-साइहरुइ पौह|In-saihrui Pawh||MZ|8|A|WEN|Q||
+बिंगते साई रौकाह|Bingte Sai Rawkah||MZ|10|A|WEN|Q||
+अकी किती|Aki Kiti|aki kiti|NL|8|A|IKS,WEN,MLC|S|ज़ुन्हेबोटो|सुमी; केवल पैर के तलवे से
+केने (नागा कुश्ती)|Kene|Naga wrestling|NL|8|A|WEN,WEB|S|कोहिमा|
+प्चेदा|Pcheda||NL|6|A|WEN|S||तय दूरी से बाँस की पतली छड़ी फेंकना
+नागा भाला-फेंक|Naga Spear Throw|Tribal Spear Throw|NL|6|A|NLD|S|कोहिमा|
+दांछू खुलिएघेवा|Danchu Khulieghewa|Danchü Khulieghewa|NL|10|A|WEB|Q||रेंगमा
+त्सुंगरो होनो|Tsungro Hono||NL|5|A|WEB|S||लोथा: जंगली बिल्ली और मुर्ग़ियाँ
+सीए मालुहोई|Sie Maluhoi||NL|5|A|WEB|Q||पोचुरी
+मॉपोइन|Mawpoin|mawpoin|ML|6|A|WEN,WEB|S|पूर्वी खासी पहाड़ियाँ|सात पत्थर का खासी रूप
+मॉ किंटिंग|Mawkynting|mawkynting|ML|10|A|WEN,MLC|D||
+खासी तीरंदाज़ी|Khasi Archery|jingsiat khnam;Teer|ML|6|A|WEN,MLC|D|शिलांग|सट्टे के बिना
+खलाई स्बाई|Khalai Sbai|siat sbai;Kawang Kot|ML|6|A|IKS,MLC|D||कौड़ियों पर निशाना
+रंडोस|Randos||ML|6|A|IKS|S||पत्थर, बल्ला और गेंद
+सोह्किमतोई / श्यिएंग|Sohkymtoi|Shyieng;Dal Ubu|ML,AR|6|A|IKS|D||बीज पर निशाना
+वापोंग सिका|Wa'pong Sika|Wapong Sika|ML|8|A|WEB|S|गारो पहाड़ियाँ|बाँस धकेलना
+राह मू ख्राह|Rah Moo Khrah|Rah Mukhrah|ML|8|A|WEB|S|जयंतिया पहाड़ियाँ|भारी पत्थर उठाकर दौड़ना
+रूंग देआ|Roong Dea|Roong Dea|ML|8|A|WEB|S|गारो पहाड़ियाँ|वानगाला उत्सव में भार उठाने का मुक़ाबला
+दिएंग-इया-पेह|Dieng-ia-peh|dieng-ia-peh|ML|10|A|MLC|Q||
+मॉ-इया-बिर|Mawiabir|mawiabir|ML|10|A|MLC|Q||
+मॉडॉन-मॉकाइत|Mawdon Mawkait|mawdon- mawkait|ML|10|A|MLC|Q||
+सोह-तिनकोह|Sohtynkoh|sohtynkoh|ML|10|A|MLC|Q||
+हाइ इउ|Hai Iu|hai iu|ML|10|A|MLC|Q||
+होले तासो दुकनरम|Hole Taso Dukanaram|Hole Taso Dukanaram|AR|5|A|TIT,INZ|S|ज़ीरो|आपातानी, गालो
+हिनम तुरनम|Hinam Turnam|Hinam Turnam|AR|5|A|INZ|S||शिकारी और शिकार
+पोरोक-पामिन सिनम|Porok-Pamin Sinam|porok-panin sinam|AR|8|A|INZ,MLC|S||मुर्गा-भिड़ंत
+हिगा अपका हिनम|Higa Apka Hinam||AR|6|A|WEB|Q||आदि
+उपुक अपका सुनम|Upuk Apka Sunam||AR|6|A|WEB|D||न्यिशी तीरंदाज़ी
+अप्पू अल्यी एकासीनिंग|Appoo Alyii Ekasiining||AR|10|A|WEB|Q|ज़ीरो|आपातानी
+दापो (मिशमी कुश्ती)|Dapo||AR|8|A|WEB|S||मिशमी
+सिकपी (बाँस-युद्ध)|Sikpi||AR|8|A|WEB|Q||
+निरामिन सुदो|Niramin Sudo||AR|8|A|WEB|S||न्यिशी डंडा-कुश्ती
+बोबो / बोहा-बेनी|Bobo (Boha-Beni)||AR|9|A|WEB|S||बाँस का कौशल
+अरुणाचल तीरंदाज़ी|Arunachal Archery||AR|6|A|WEB,INZ|D||
+अचुग्वी फान सोह्लाइमुंग|Achugwi Phan Sohlaimung||TR|8|A|WEN|S||बैठकर, पैरों के बीच बाँस, डंडा खींचना
+बुमनिकोटोर|Bumanikotor||TR|5|A|WEN|S||दो दलों की लुका-छिपी
+ड्वख्वी सोतोनमुंग|Dwkhwi Sotonmung||TR|8|A|WEN|S||रस्साकशी
+कालडोंग / काडोंग|Kaldong|Kadong|TR|9|A|WEN|S||बाँस पर चलना
+मुफुक सग्वनांग|Muphuk Sagwnang||TR|8|A|WEN|S||सीने से बच्चा चिपकाकर रस्सी के ख़िलाफ़ आगे बढ़ना
+मुस्ता सेकलाइओ|Musta Seklaio||TR|8|A|WEN|S||बाँस पर पकड़ की ताक़त
+सोह्लाइमुंग|Sohlaimmung||TR|8|A|WEN|S||खुले हाथ की कुश्ती
+सिक्किमी तीरंदाज़ी|Sikkimese Archery||SK|6|A|WEB|D||ब्लॉग-स्तर के स्रोत; पुष्टि बाक़ी
+कुंगो|Kungo||SK|5|A|WEB|Q|ज़ोंगू|लेप्चा; पुष्टि बाक़ी
+थोप-थोप|Thop Thop||SK|10|A|WEB|Q|ज़ोंगू|लेप्चा; पुष्टि बाक़ी
