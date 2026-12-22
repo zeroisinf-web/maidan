@@ -192,7 +192,7 @@ for k,s in states.items():
         if nm not in seen: sys.exit(f'{k}: मशहूर खेल सूची में नहीं {nm}')
     s['f']=seen[s.pop('famous')]; s['also']=[seen[x] for x in s['also']]
     m=M[k]; s.update(d=m['d'],b=m['b'],c=m['c'],**view[k])
-json.dump(dict(w=W,h=round(H,1),states=states),open(f'{OUT}/map.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(w=W,h=round(H,1),rip=json.load(open('tools/geo/ripples.json')),states=states),open(f'{OUT}/map.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 json.dump(dict(games=games,src=srcs,date=SEARCH_DATE,excluded=[r[:2] for r in rows('data/excluded.txt')]),open(f'{OUT}/games.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 
 # ---------- रिपोर्ट ----------

@@ -1,18 +1,20 @@
 import {h,$,L,D,LANG,setLang,load,find,item,nm,sn,toast,bySlug,cat,CAT,marble,nf} from './core.js';
 import home from './home.js';
 import {openSuggest,suggestions} from './suggest.js';
+import {wear} from './cloth.js';
 const main=$('#main'); let off,lastHash='',seq=0,ready=false;
 function chrome(){document.documentElement.lang=LANG.v; $('#lang').textContent=L('EN','हिं'); $('#lang').setAttribute('aria-label',L('Switch to English','हिंदी में बदलें')); $('#suggest .tx').textContent=L('खेल सुझाएँ','Suggest game'); $('#q').placeholder=L('खेल खोजें: किसी भी भाषा में','Search games in any language'); $('.logo b').textContent=L('मैदान','Maidan')}
 async function route(){
   if(!ready)return; // डेटा आने से पहले कुछ नहीं खुलता; आते ही मौजूदा पन्ना खुलेगा
   const p=decodeURIComponent(location.hash.slice(2)).split('/'); if(typeof off==='function')off(); off=null; const my=++seq,live=()=>my===seq; const same=location.hash===lastHash; lastHash=location.hash;
   if(p[0]!=='all'&&!same&&$('#q').value)$('#q').value='';
-  let t='';
+  let t='';if(!['s','g','quilt',''].includes(p[0]))wear('IN');
   if(p[0]==='s'&&D.st[p[1]]){t=sn(p[1]);off=home(main,p[1])}
   else if(p[0]==='g'&&bySlug.has(p[1])){const g=bySlug.get(p[1]);t=nm(g);const m=await import('./game.js');if(!live())return;if(p[2]==='play'){const x=await m.play(main,g,live);if(!live())return void x?.();off=x}else if(p[2]==='kit')off=m.kit(main,g);else m.history(main,g).catch(fail)}
   else if(p[0]==='all'){t=L('सारे खेल','All games');all(p[1]||'')}
   else if(p[0]==='coverage'){t=L('कवरेज','Coverage');const m=await import('./pages.js');if(!live())return;m.coverage(main,p[1],p[2])}
   else if(p[0]==='about'){t=L('स्रोत','Sources');const m=await import('./pages.js');if(!live())return;m.about(main)}
+  else if(p[0]==='quilt'){t=L('मेरी गुदड़ी','My quilt');const m=await import('./quilt.js');if(!live())return;m.page(main)}
   else if(p[0]==='suggestions'){t=L('सबके सुझाव','Suggestions');suggestions(main)}
   else off=home(main,null);
   document.title=(t?t+' · ':'')+L('मैदान: भारत के खेल','Maidan: games of India');
