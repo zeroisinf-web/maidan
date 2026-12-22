@@ -275,7 +275,7 @@
 मर्दानी खेळ|Mardani Khel|Mardani khel|MH|8|A|WEN|S|कोल्हापुर|
 वज्र-मुष्टि|Vajra Mushti|বজ্র-মুষ্টি;Musti-yuddha|KA,GJ,UP|8|A|WEN|H|मैसूर|घातक; केवल इतिहास
 रेट्टू|Rettu||IN|6|C|IKS|S||लकड़ी की गेंद और चपटी पट्टी; गिल्ली-डंडे जैसा
-ताड़-गेंद: बॉल बैडमिंटन|Ball Badminton|বল ব্যাডমিন্টন;बॉल बॅडमिंटन|TN,IN|6|A|WEN,WMR|S|तंजावुर|
+ताड़-गेंद: बॉल बैडमिंटन|Ball Badminton|বল ব্যাডমিন্টন;बॉल बॅडमिंटन|TN,AP,IN|6|A|WEN,WMR|S|तंजावुर|
 टेनिकॉइट (रिंग)|Tennikoit|টেনিকয়েট|TN,IN|6|C|WEN|S||मूल विवादित
 रोल बॉल|Roll Ball|Roll Ball|MH|6|A|WEN|S|पुणे|आधुनिक भारतीय खेल
 पूना / बैडमिंटन|Poona (Badminton)|Badminton|MH|6|B|WEN,WMR|S|पुणे|मूल विवादित: भारत और इंग्लैंड दोनों

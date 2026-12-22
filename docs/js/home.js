@@ -1,24 +1,24 @@
 import {h,s,L,D,CAT,cat,marble,nm,sn,short,item,nf,calm,LANG,stat} from './core.js';
 // लेबल की जगह: जहाँ राज्य छोटा है वहाँ रेखा खींचकर बाहर
-const OFF={DL:[95,-26],CH:[-120,-8],GA:[-62,22],DN:[-80,18],PY:[62,6],LD:[58,34],SK:[-14,-44],TR:[-34,56],MZ:[36,58],MN:[84,22],NL:[88,4],ML:[-52,42],AN:[-66,0],KL:[-66,-6],HR:[-92,20],PB:[-98,2],UK:[92,-12],HP:[98,-24],JK:[-68,-10],AS:[22,-58],WB:[56,44]};
+const OFF={DL:[118,-46],CH:[-150,-44],GA:[-74,30],DN:[-92,22],PY:[74,8],LD:[40,42],SK:[-26,-56],TR:[-52,74],MZ:[26,84],MN:[108,28],NL:[108,2],ML:[-58,62],AN:[-84,0],KL:[-84,-6],HR:[-134,34],PB:[-138,-4],UK:[100,-14],HP:[112,-28],JK:[-96,6],AS:[-52,-62],WB:[74,58],AR:[-30,-62]};
 const FILL=['var(--clay)','var(--clay2)','var(--clay3)','var(--clay4)'];
 const TONE={JK:0,LA:3,HP:2,PB:3,CH:1,HR:1,DL:0,UK:0,UP:3,RJ:2,GJ:3,MP:1,BR:0,JH:2,WB:1,SK:3,AS:2,AR:0,NL:3,MN:1,MZ:3,TR:0,ML:3,OD:3,CG:0,MH:0,GA:1,KA:3,TG:2,AP:1,TN:2,KL:0,PY:3,LD:0,AN:2,DN:1};
 export default function home(root,k,q){
   const {map}=D, st=map.states, W=map.w, H=map.h; let sel=null, zoom=!!k, flt=0, only=false, box, pins=[], raf;
-  const svg=s('svg',{class:'map',role:'group','aria-label':L('भारत का नक्शा','Map of India'),preserveAspectRatio:'xMidYMid meet'});
+  const svg=s('svg',{class:'map',role:'group','aria-label':L('भारत का नक्शा','Map of India'),preserveAspectRatio:zoom||innerWidth<=900?'xMidYMid meet':'xMaxYMid meet'});
   const defs=s('defs'); CAT.forEach((c,i)=>c&&defs.append(s('radialGradient',{id:'m'+i,cx:.34,cy:.28,r:.85},s('stop',{offset:0,'stop-color':'#fff'}),s('stop',{offset:.24,'stop-color':c[2]}),s('stop',{offset:1,'stop-color':c[2]})))); svg.append(defs);
   const gS=s('g'),gL=s('g'),gP=s('g'); svg.append(gS,gL,gP); const el={};
   for(const c in st){const p=s('path',{class:'st',d:st[c].d,fill:FILL[TONE[c]],tabindex:zoom?-1:0,role:'button','aria-label':sn(c),'data-k':c}); p.append(s('title',null,sn(c)+': '+nm(D.games[st[c].f]))); el[c]=p; gS.append(p)}
   if(!zoom) for(const c in st){const o=OFF[c],[x,y]=st[c].c,g=D.games[st[c].f];
-    if(['CH','DL','DN','PY','LD','GA','SK','TR'].includes(c)) gL.append(s('circle',{cx:x,cy:y,r:4.5,fill:`url(#m${g.c})`,stroke:'#fffaf0','stroke-width':1,'pointer-events':'none'}));
+    gL.append(s('circle',{class:'mk'+(['CH','DL','DN','PY','LD','GA','SK','TR'].includes(c)?'':' sm'),cx:x,cy:y,r:7,fill:`url(#m${g.c})`,stroke:'#fffaf0','stroke-width':1.6,'pointer-events':'none'}));
     const t=short(nm(g)), lx=x+(o?o[0]:0), ly=y+(o?o[1]:0);
-    if(o)gL.append(s('path',{class:'ld lb s',style:'stroke:var(--chalk);stroke-width:1.2',d:`M${x},${y}L${lx},${ly-5}`}));
-    gL.append(s('text',{class:'lb s',x:lx,y:ly+(o?4:5),'font-size':t.length>14?12.5:14.5},t))}
+    if(o)gL.append(s('path',{class:'ld lb s',style:'stroke:var(--chalk);stroke-width:1.2',d:`M${x},${y}L${lx},${ly-6}`}));
+    gL.append(s('text',{class:'lb s',x:lx,y:ly+(o?4:5),'font-size':t.length>13?16.5:19},t))}
   const field=h('div',{class:'field'+(zoom?' zoomed':'')}), side=h('aside',{class:'side','aria-label':L('राज्य और खेल','States and games')});
   const head=h('div',{class:'head'}); field.append(svg,head); const wrap=h('div',{class:'home'},field,side); root.replaceChildren(wrap);
   const playN=D.games.filter(g=>g.g).length;
   // ---- दृश्य-खिड़की
-  const full=()=>{const r=field.clientWidth/field.clientHeight; return innerWidth>900&&!zoom?[-70,-60,W+130,H+80]:[-14,-34,W+28,H+48]};
+  const full=()=>{const r=field.clientWidth/field.clientHeight; return innerWidth>900&&!zoom?[-90,-40,W+185,H+60]:[-10,-14,W+20,H+24]};
   const fit=c=>{const [a,b,d,e]=st[c].b,p=Math.max(d-a,e-b)*.09+.4;return[a-p,b-p*1.6,d-a+2*p,e-b+2.6*p]};
   const setBox=b=>{box=b;svg.setAttribute('viewBox',b.map(v=>+v.toFixed(3)).join(' '))};
   function go(b,ms=520){cancelAnimationFrame(raf); if(!box||calm.matches||!ms)return setBox(b); const a=box,t0=performance.now();

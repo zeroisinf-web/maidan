@@ -104,7 +104,7 @@
 अरसु-प्रधानी|Arasu Pradhani|ಅರಸು ಪ್ರದಾನಿ;ಅರಸು ಪ್ರಧಾನಿ|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
 मूले कट्टु|Moole Kattu|ಮೂಲೆ ಕಟ್ಟು;ಮೂಲೆ ಕಟ್ಟ್|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
 कोप्पळ कट्टु|Koppala Kattu|ಕೊಪ್ಪಳ ಕಟ್ಟು;ಕೊಪ್ಪಳ ಕಟ್ಟ್|KA|3|A|WKN|D|तुळुनाडु|चेन्नेमणे का रूप
-सीते आटा (एकल)|Seethe Ata|ಸೀತೆ ಆಟ|KA|3|A|WKN|D|तुळुनाडु|अकेले खेलने वाला
+सीते आटा (एकल)|Seethe Ata|ಸೀತೆ ಆಟ|KA|3|A|WKN|Q|तुळुनाडु|अकेले खेलने वाला
 वामन गुंटलु|Vamana Guntalu|Vamanaguntalu;వామన గుంటలు;Omangunta Peeta;Wana Gunta|AP,TG|3|A|WEN,LUD,WTE,ADP|D||
 सात-गोल|Sat Gol||MP|3|A|LUD|D|कटनी@23.40,80.06|गोल घेरे में गड्ढे
 पचगढ़वा|Pachgarhwa||UP,MP|3|A|LUD|D|चित्रकूट@25.21,80.92|

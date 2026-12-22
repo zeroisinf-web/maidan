@@ -28,7 +28,7 @@
 कानिमुनि|Kanimuni|কানিমুনি|AS|10|A|WAS|Q||
 हाठा-बठा|Hatha Botha|হাঠাবঠা বা দাণ্ডা বটা|AS|6|A|WAS|Q||
 ढुलनि|Dhuloni|ঢুলনি|AS|10|A|WAS|S||
-चौबीस बकुल-गुटी|Soubista Bokul Guti|ছৌবিশটা বকুল গুটি|AS|3|A|WAS|D||24 बीज वाला खेल
+चौबीस बकुल-गुटी|Soubista Bokul Guti|ছৌবিশটা বকুল গুটি|AS|3|A|WAS|Q||24 बीज वाला खेल
 तेल-बाँस चढ़ना|Greased Bamboo Climbing|Oiled bamboo climbing;তেল দিয়া বাঁহ;வழுக்கு மரம் ஏறல்;Seene Chaksunam|AS,NL,AR,TN,MZ,ML|9|A|WAS,WTA,GUR|S||
 नाव-खेल|Nao Khel|নাওখেল|AS|9|A|WAS|S||
 हाँचियाइ|Hasiyai|হাঁচিয়াই|AS|10|A|WAS|Q||

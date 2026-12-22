@@ -276,7 +276,7 @@
 महामंडल कर्साना|Mahamandal Karsana|Nun-nurial Karsana;Chik-dondi Karsana;Luka-Puka (chain)|CG|10|A|ELM|S|Kondagaon@19.59,81.66|साँप की तरह चलती कतार जो खुद में गुँथ जाती है (मुरिया)
 वातिया कर्साना|Watia Karsana||CG|5|A|ELM|S|Kondagaon@19.59,81.66|घेरे के पीछे चुपके से कपड़ा रखना (मुरिया)
 गिरी गिरी|Giri Giri Karsana||CG|5|A|ELM|S|Kondagaon@19.59,81.66|पीठ पर थाप के बाद घेरे के चारों ओर पीछा (मुरिया)
-गांडा कर्साना|Muria Chase Game (Ganda)||CG|5|A|ELM|S|Kondagaon@19.59,81.66|उठते समय जिसका घुटना बजे वही पकड़े (मुरिया); नाम जातिसूचक है, साइट पर बदला जाएगा
+मुरिया पकड़म-पकड़ाई|Muria Chase Game||CG|5|A|ELM|S|Kondagaon@19.59,81.66|उठते समय जिसका घुटना बजे वही पकड़े (मुरिया); पुराना नाम जातिसूचक था, इसलिए यहाँ नहीं लिखा
 रेपेइपोक वीपाइरी|Reipeiok Vipairi Karsana|Usta Gundur|CG|5|A|ELM|S|Kondagaon@19.59,81.66|बैठे घेरे के 'दरवाज़ों' से कूदकर भीतर जाना (मुरिया)
 पुरार कर्साना|Purar Karsana|Kinaring Karsana|CG|10|A|ELM|S|Kondagaon@19.59,81.66|दो घेरे एक-दूसरे के ऊपर से गुज़रते हैं (मुरिया)
 नाना दरबेना|Nana Darbena Karsana||CG|10|A|ELM|S|Kondagaon@19.59,81.66|गोत्र पूछने का ताली-कूद गीत (मुरिया)
