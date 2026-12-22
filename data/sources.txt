@@ -109,3 +109,13 @@ RCL|आम जानकारी से जोड़ा गया; लिखि�
 IMT|Imphal Times: Indigenous games of Meitei|2023|news|https://www.imphaltimes.com/articles/indigenous-games-of-meitei/
 OMM|ommeodinodi: कर्नाटक के जानपद खेल (कन्नड)|2015|web|https://ommeodinodi.wordpress.com/2015/01/14/
 MAY|मायबोली: लहानपणीचे खेळ (मराठी पाठकों की यादें)|2009|web|https://www.maayboli.com/node/8235
+TRB|The Tribune: मंडी में सैर पर अखरोट (खोज-परिणामों से पढ़ा)||news|https://www.tribuneindia.com/news/himachal/walnuts-galore-in-mandi-for-sair
+UNH|UNI: कांगड़ा का सैर उत्सव (खोज-परिणामों से पढ़ा)|2026|news|https://www.uniindia.com/north-india/culture-himachal-sair-festival/181120
+AMK|अमर उजाला: उझी घाटी की दियाली (खोज-परिणामों से पढ़ा)||news|https://www.amarujala.com/video/himachal-pradesh/kullu/video-diwali-festival-celebrated-in-ujhi-valley-it-rained-walnuts
+DWP|Dweep Malayali: लक्षद्वीप में नाडन कळि (खोज-परिणामों से पढ़ा)|2026|news|https://dweepmalayali.com/lakshadweep/20260210/3520.html
+TRD|The Tribune: दादरा-नगर हवेली और दमन-दीव में मल्लखंभ (खोज-परिणामों से पढ़ा)|2026|news|https://www.tribuneindia.com/news/sports/how-mallakhamb-is-transforming-children-of-dadra-and-nagar-haveli-and-daman-and-diu/
+UTD|उत्सव पोर्टल: दादरा-नगर हवेली और दमन-दीव मानसून महोत्सव||govt|https://utsav.gov.in/view-event/dnh-dd-monsoon-festival
+INL|Indus Dispatch: नुब्रा कॉलेज का खेल-उत्सव (खोज-परिणामों से पढ़ा)|2023|news|https://indusdispatch.in/days-long-sports-festival-ends-with-promoting-traditional-games-in-leh/
+HTF|Hotelier India: लाहौल-स्पीति का हिमाचल जनजातीय उत्सव (खोज-परिणामों से पढ़ा)|2025|news|https://www.hotelierindia.com/operations/himachal-tribal-festival-2025-marks-historic-milestone-in-lahaul-spiti
+ITR|ITRHD: Rural Sports & Games of India (खोज-परिणामों से पढ़ा)|2018|web|https://www.itrhd.com/magazine/Rural%20Sports%20&%20Games%20of%20India%20June%202018.pdf
+KRD|KreedOn: भारत के पारंपरिक खेल (खोज-परिणामों से पढ़ा)||web|https://www.kreedon.com/traditional-indian-games

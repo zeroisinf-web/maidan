@@ -167,3 +167,5 @@ Adilabad|आदिलाबाद (राज गोंड क्षेत्र)
 हावेरी||Haveri|14.79|75.40|e
 हो आदिवासी क्षेत्र||Ho region, West Singhbhum|22.55|85.80|r
 गंगासलाण (पौड़ी)||Ganga Salan, Pauri|29.95|78.60|r
+मंडी (हिमाचल)||Mandi, Himachal|31.71|76.93|e
+उझी घाटी (कुल्लू)||Ujhi valley, Kullu|32.15|77.15|r

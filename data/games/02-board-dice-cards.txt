@@ -83,7 +83,7 @@
 नव-कंकरी|Navkankari|Navakankari;Daadi;దాడి ఆట;Sujjua;Nine men's morris;નવ કૂકા;നിര കളി;नव गोठिया;चर-भर;नर-छारी;Char Bhar|IN,AP,TG,RJ,GJ,UP,CG,KL,MP|1|C|IKS,LUD,WTE,RJH,GJV,CGH,WML|D|चित्रकूट@25.21,80.92|राजस्थान में "चर-भर"
 तीन गोटी (टुक टाक)|Tuk Tak|Tant Fant;तिरी चौंक;काना-दुआ|WB,CG,MP|1|A|LUD,CGH,BUN|D|बीरभूम@23.69,86.97|
 पचीसी|Pachisi|Pachesi;Pachisi;పచ్చిసి;pachisi;पच्चीसा|IN,UP,BR,CG|2|B|LUD,WEN,WTE,SAH,CGK|D|फ़तेहपुर सीकरी|लूडो का पूर्वज
-चौपड़|Chaupar|Chaupad;ਚੌਪੜ;सारीपाट;ಪಗಡೆ;સોગઠાંબાજી;പകിട കളി;சொக்கட்டான்;Sokkattan;Pagade;चौपड़ / कौड़ी|IN,PB,MH,KA,GJ,KL,TN,RJ,UK|2|B|IKS,LUD,WMR,WKN,WPM,GJV,WML,KUK|D|मथुरा|
+चौपड़|Chaupar|Chaupad;ਚੌਪੜ;सारीपाट;ಪಗಡೆ;સોગઠાંબાજી;പകിട കളി;சொக்கட்டான்;Sokkattan;Pagade;चौपड़ / कौड़ी|IN,PB,MH,KA,GJ,KL,TN,RJ,UK,HR|2|B|IKS,LUD,WMR,WKN,WPM,GJV,WML,KUK,KRD|D|मथुरा|
 चौकाबारा / अष्टा-चम्मा|Chowka Bara / Ashta Chamma|Ashta Kashte;Ashta-kashte;ಚೌಕಾಬಾರ;అష్టా చెమ్మ;అష్ట చమ్మా;Katte mane;चंगा पौ;Champul;Koli kaDam;अष्टा-चंगा|KA,AP,TG,RJ,MP,MH,UP|2|C|IKS,LUD,WKN,WTE,WEN,RJH|D||कौड़ियों वाली दौड़
 तायम|Thayam|Thaayam;தாயம்;சூது தாயம்;தாயக் கட்டை;தாயக்கட்டை;തായം കളി;ദായക്കളി;Gavalata;കമ്പിത്തായം;ദായംപാര;Tayam Sonalu|TN,KL,PY|2|A|LUD,WTA,WML|D||
 चोनपा|Chonpa||UP,MP|2|A|LUD|D|चित्रकूट@25.21,80.92|

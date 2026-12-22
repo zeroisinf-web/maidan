@@ -194,7 +194,7 @@
 कळित्तट्टु|Kalithattel Kali|കളിത്തട്ടേൽ കളി|KL|5|A|WML|S||
 काडिकळि|Kaadikali|കാടികളി|KL|10|A|WML|Q||
 कीच्चि-कीच्चि|Keechi Keechi|കീച്ചി കീച്ചി|KL|10|A|WML|S||
-कुळम-करा|Kulam Kara|കുളം കര|KL,IN|10|A|WML|D||तालाब-किनारा
+कुळम-करा|Kulam Kara|കുളം കര|KL,IN,LD|10|A|WML,DWP|D||तालाब-किनारा
 कुळिप्पंदु|Kuzhippanthu|കുഴിപ്പന്തുകളി;കുഴിപ്പന്ത്|KL|6|A|WML|S||गड्ढा-गेंद
 कूवा-कूवा|Koova Koova|കൂവാ കൂവാ|KL|10|A|WML|S||
 कैकुत्तिक्कळि|Kaikuthikkali|കൈകുത്തിക്കളി|KL|10|A|WML|S||
