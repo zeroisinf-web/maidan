@@ -28,7 +28,7 @@
 बादामी की बिसात|Badami Game||KA|1|A|LUD|R|बादामी@15.92,75.68|पत्थर पर खुदी
 भुवनेश्वर की बिसात|Bhubaneswar Game||OD|1|A|LUD|R|भुवनेश्वर@20.24,85.84|मंदिर पर खुदी
 विजयनगर की बिसात|Vijayanagara Game||KA|1|A|LUD|R|हम्पी@15.32,76.47|पत्थर पर खुदी
-बाघ-बकरी|Bagh-Bakri|Bagh Bukree;Bagh Chagol;Bagha Chheli;Bagh-Cheli;Sher Bakr;Sher-bakar;வாக்;বাঘবোল;Bagh chal;Baghchal|IN,GA,RJ,MH,OD,AS,SK,UK,PB,CG|1|C|LUD,WEN,WAS,ODP|D||परिवार का सामान्य नाम
+बाघ-बकरी|Bagh-Bakri|Bagh Bukree;Bagh Chagol;Bagha Chheli;Bagh-Cheli;Sher Bakr;Sher-bakar;வாக்;বাঘবোল;Bagh chal;Baghchal;Bagha Cheli;Bagchhel|IN,GA,RJ,MH,OD,AS,SK,UK,PB,CG|1|C|LUD,WEN,WAS,ODP,TRI|D||परिवार का सामान्य नाम
 आडु-पुलि आट्टम|Aadu Puli Attam|Adu Puli Attam;ஆடு புலி ஆட்டம்|TN|1|A|IKS,WTA|D||
 पुलिजूदम|Puli Joodam|Pulijudamu;పులిజూదం;పులి మేక (పులిజూదం);Puli-mekalu;Pulijudamu (Three Tigers);Pulijudamu (Four Tigers)|AP,TG,KA|1|A|LUD,WTE,WEN,ADP|D|विजयनगर क्षेत्र@15.32,76.47|
 हुलि-मने आटा|Huli-Mane Ata||KA|1|A|LUD|D|हम्पी@15.32,76.47|
@@ -48,8 +48,8 @@
 कुलाओचल|Kulaochal||JH|1|A|LUD|D|हो आदिवासी क्षेत्र|
 मुद्रुंगगम|Mudrunggum||TG,KA,MH|1|B|LUD|D|दक्कन|
 कौआ (काऊआ)|Kaooa||MP|1|A|LUD,WEN|D|कटनी क्षेत्र@23.40,80.06|पाँच कोने वाले तारे पर
-माओ नागा बाघ खेल|Mao Naga Tiger Game||MN|1|A|LUD|D|माओ क्षेत्र|
-सुमी नागा बाघ खेल|Sumi Naga Game (Hunt)||NL|1|A|LUD|D|ज़ुन्हेबोटो क्षेत्र|
+माओ नागा बाघ खेल|Mao Naga Tiger Game||MN|1|A|LUD,HOD|D|माओ क्षेत्र|
+सुमी नागा बाघ खेल|Sumi Naga Game (Hunt)||NL|1|A|LUD,HUS|D|ज़ुन्हेबोटो क्षेत्र|4 बाघ और 20 बकरियाँ, 25 बिंदुओं की बिसात
 रोंगमेई नागा बाघ खेल|Rongmei Naga Hunt Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
 मुग़ल-पठान (सोलह गोटी)|Mughal Pathan|Mogul Putt'han;Sholo Guti;Shulo Guti;सोलह गोटी;ਬਾਰਾਂ ਟਾਹਣੀ;ਬਾਰਾਂ ਟਹਿਣੀ;Barah tahni;ষোল্ল গুটি;কচুগুটি খেল|IN,WB,MP,PB,AS,UP|1|C|LUD,WEN,BUN,WPM,WAS|D|बीरभूम-बर्धमान@23.69,86.97|
 लाउ काटा काटी|Lau Kata Kati||WB,UP|1|A|LUD,WEN|D|बर्धमान@23.23,87.86|
@@ -71,14 +71,14 @@
 रत्ती-चित्ती-बकरी|Ratti-Chitti-Bakri||PB|1|B|LUD|D||अविभाजित पंजाब
 पड़ैवेट्टु|Padaivettu|പടവെട്ട് കളി|TN,KL|1|A|LUD,WML|D||
 तबलन|Tablan||KA|1|A|LUD|D|मैसूर@12.30,76.64|
-टाब्ला फळे|Tabulfale|Tablam;Tabul Phale|GA|2|A|WEB|Q|साल्सेत|पुनर्जीवन की ख़बरें; नियम जुटाने बाक़ी
-टिकटेम|Tiktem|Ticktem|GA|1|A|WEB|D||तीन गोटी एक सीध में
+टाब्ला फळे|Tabulfale|Tablam;Tabul Phale|GA|2|A|HRG2,GMT|S|साल्सेत|लकड़ी के रंगीन डिब्बे पर लूडो जैसी दौड़; पूरे नियम जुटाने बाक़ी
+टिकटेम|Tiktem|Ticktem|GA|1|A|GMT|D||तीन गोटी एक सीध में
 श्मशान-द्यूत|Smasandyutakankarikrida|Smasandyutakankarikrida (Allahabad);Smasandyutakankarikrida (Large Triangles)|MH,UP|1|B|LUD|D|औरंगाबाद क्षेत्र@19.86,75.34|घर में खेलना मना था
 मणिपुर नागा मार-खेल|Manipur Capturing Game||MN|1|A|LUD|D||
 रोंगमेई नागा सीध-खेल|Rongmei Naga Alignment Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
 रोंगमेई नागा मार-खेल|Rongmei Naga Capturing Game||MN|1|A|LUD|D|तामेंगलोंग क्षेत्र|
-सुमी नागा युद्ध-खेल|Sumi Naga Game (War)||NL|1|A|LUD|D|ज़ुन्हेबोटो क्षेत्र|
-तेरह्यूचू|Terhuchu|Terhüchü;Terhuchu (Small)|NL|1|A|LUD,WEN|D|कोहिमा|अंगामी नागा
+सुमी नागा युद्ध-खेल|Sumi Naga Game (War)||NL|1|A|LUD,HUS|D|ज़ुन्हेबोटो क्षेत्र|दोनों ओर 11-11 गोटियाँ
+तेरह्यूचू|Terhuchu|Terhüchü;Terhuchu (Small)|NL|1|A|LUD,WEN,HUT|D|कोहिमा|अंगामी नागा; 16 खानों की बिसात, दोनों ओर तिकोने अड्डे, कूदकर गोटी मारना
 मावरिंगक्नेंग एकल-खेल|Mawryngkneng Solitaire Game||ML|1|A|LUD|D|मावरिंगक्नेंग@25.56,92.06|
 नव-कंकरी|Navkankari|Navakankari;Daadi;దాడి ఆట;Sujjua;Nine men's morris;નવ કૂકા;നിര കളി;नव गोठिया;चर-भर;नर-छारी;Char Bhar|IN,AP,TG,RJ,GJ,UP,CG,KL,MP|1|C|IKS,LUD,WTE,RJH,GJV,CGH,WML|D|चित्रकूट@25.21,80.92|राजस्थान में "चर-भर"
 तीन गोटी (टुक टाक)|Tuk Tak|Tant Fant;तिरी चौंक;काना-दुआ|WB,CG,MP|1|A|LUD,CGH,BUN|D|बीरभूम@23.69,86.97|
@@ -110,7 +110,7 @@
 पचगढ़वा|Pachgarhwa||UP,MP|3|A|LUD|D|चित्रकूट@25.21,80.92|
 कांजी गुटी|Kanji Guti|କାଞ୍ଜି ଗାତ;Kanjipata|OD|3|A|LUD,WOR,ODP|D||
 मावकर कातिया|Mawkar Katiya|maw-kor-ka-tia|ML|3|A|LUD,MLC|D|खासी पहाड़ियाँ|
-वाइ लुंग थ्लान|Vai Lung Thlan||MZ|3|A|LUD,WEN|D||
+वाइ लुंग थ्लान|Vai Lung Thlan||MZ|3|A|LUD,WEN,SHK|D||6 गड्ढे × 2 कतार, हर गड्ढे में 5 पत्थर
 लॉनोगोई चोकमुंग|Longoi Chokmung||TR|10|A|WEN|S||पेड़ से बाँधे झूले पर गीत के साथ
 कुळित्तप्पि|Kuzhithappi|കുഴിത്തപ്പി|KL|3|A|WML|Q||
 पांडी (कौड़ी-गड्ढा) ਖੱਡਾ|Khadda|ਖੱਡਾ;Gaji Chara;ਚੀਰਾ|PB|3|A|WPM|D||

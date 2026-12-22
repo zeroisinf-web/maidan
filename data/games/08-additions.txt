@@ -68,5 +68,5 @@
 पेन फ़ाइट|Pen Fight|Pen Fight|IN,MH|10|C|MOD|D||आधुनिक स्कूली खेल
 लकड़ी काटना (नागा)|Naga Log Cutting||NL|8|A|NLH|S||हॉर्नबिल उत्सव
 नागा लकड़ी-गाड़ी|Naga Tribal Go-cart||NL|9|A|NLH|S||
-नागा रस्साकशी|Naga Tug of War||NL|8|A|NLH|S||
-चार पैरों की रस्साकशी|Four-legged Tug of War||AR|8|A|WEB|S||
+नागा रस्साकशी|Naga Tug of War||NL|8|A|NLH,AON,MLR|S||
+चार पैरों की रस्साकशी|Four-legged Tug of War||AR|8|A|WAR|S||

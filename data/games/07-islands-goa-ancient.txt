@@ -1,26 +1,26 @@
 # name_hi|name_en|aliases|states|cat|conf|src|play|place|note
-भियाणिम|Bhianim||GA|10|A|WEB|Q||
-दोर्चेनिम|Dorchenim||GA|10|A|WEB|Q||रस्सी वाला
-कोयंड्या-बाल|Koindya-baal|Koindya-baal|GA|6|A|WEB|S||गिल्ली-डंडे का गोअन रूप
-खंब्यानी|Khambyani|Khaambyaani|GA|5|A|WEB|S||खंभे
-बड्यानी|Badyani|Badyaani|GA|6|A|WEB|Q||डंडे
-वोड्यानी|Vodyani|Vodyaani|GA|10|A|WEB|Q||
-नळ्यानी|Nalyani|Naallaani|GA|10|A|WEB|Q||
-फ़ात्रानी (गुंड्यानी)|Fatrani|Faatraani;Gundyaani;Jhirkyo|GA|10|A|WEB|D||पत्थर उछालना
-विराणी|Virani|Vhiraani|GA|10|A|WEB|Q||
-बियानी|Biyani|Biyaani|GA|10|A|WEB|Q||बीज
-वाघानी|Vaghani|Waagaani|GA|1|A|WEB|Q||बाघ-बकरी जैसा
-रिंगानी|Ringani|Ringaani|GA|6|A|WEB|D||मेलों में छल्ला फेंकना
-गुड फळे|Gud Fale|Gud Fale / Gajre|GA|10|A|WEB|Q||
-मीठा खेळ|Mitha Khel|Mithaa Khel / Mith Fale|GA|5|A|WEB|S||नमक वाला मैदानी खेल
-नाळ फोडनी|Naal Fodni||GA|9|A|WEB|S||नारियल फोड़ना
-चिखल कालो|Chikhal Kalo||GA|9|A|WEB|S|माशेल|कीचड़ में देवकी-कृष्ण का उत्सव
-असोल आप|Asol Aap|'Asol Aap'|AN|9|A|WEB|S|कार निकोबार|डोंगी दौड़
-किरिप|Kirip|Kirip|AN|8|A|WEB|S|कार निकोबार|पीछे से पकड़ वाली कुश्ती
-सालडू|Saldu|Saldu|AN|8|A|WEB|S|कार निकोबार|
-के नांग हौन|Ke Nang Haun|pig fight|AN|9|A|WEB|H|कार निकोबार|सूअर; केवल इतिहास
-जहाधोनी दौड़|Jahadhoni Race|Jahadhoni|LD|9|A|WEB|S|मिनिकॉय@8.28,73.05|
-लक्षद्वीप रस्साकशी|Inter-island Tug of War||LD|8|A|WEB|S|मिनिकॉय@8.28,73.05|
+भियाणिम|Bhianim||GA|10|A|GMT|Q||
+दोर्चेनिम|Dorchenim||GA|10|A|WGA|Q||रस्सी वाला
+कोयंड्या-बाल|Koindya-baal|Koindya-baal;Koinde Baal|GA|6|A|GMT|S||गिल्ली-डंडे का गोअन रूप
+खंब्यानी|Khambyani|Khaambyaani|GA|5|A|GMT|S||खंभे
+बड्यानी|Badyani|Badyaani|GA|6|A|GMT|Q||डंडे
+वोड्यानी|Vodyani|Vodyaani|GA|10|A|WGA|Q||
+नळ्यानी|Nalyani|Naallaani|GA|10|A|WGA|Q||
+फ़ात्रानी (गुंड्यानी)|Fatrani|Faatraani;Gundyaani;Jhirkyo|GA|10|A|GMT|D||पत्थर उछालना
+विराणी|Virani|Vhiraani|GA|10|A|GMT|Q||
+बियानी|Biyani|Biyaani|GA|10|A|WGA|Q||बीज
+वाघानी|Vaghani|Waagaani|GA|1|A|GMT|Q||बाघ-बकरी जैसा
+रिंगानी|Ringani|Ringaani|GA|6|A|GMT|D||मेलों में छल्ला फेंकना
+गुड फळे|Gud Fale|Gud Fale / Gajre;Gajre|GA|10|A|GMT|Q||
+मीठा खेळ|Mitha Khel|Mithaa Khel / Mith Fale;Mith Fale|GA|5|A|GMT|S||नमक वाला मैदानी खेल
+नाळ फोडनी|Naal Fodni||GA|9|A|WGA|S||नारियल फोड़ना
+चिखल कालो|Chikhal Kalo||GA|9|A|WGA|S|माशेल|कीचड़ में देवकी-कृष्ण का उत्सव
+असोल आप|Asol Aap|'Asol Aap'|AN|9|A|WAN|S|कार निकोबार|डोंगी दौड़
+किरिप|Kirip|Kirip|AN|8|A|WAN|S|कार निकोबार|पीछे से पकड़ वाली कुश्ती
+सालडू|Saldu|Saldu|AN|8|A|WAN|S|कार निकोबार|
+के नांग हौन|Ke Nang Haun|pig fight|AN|9|A|WAN|H|कार निकोबार|सूअर; केवल इतिहास
+जहाधोनी दौड़|Jahadhoni Race|Jahadhoni|LD|9|A|WLD|S|मिनिकॉय@8.28,73.05|
+लक्षद्वीप रस्साकशी|Inter-island Tug of War||LD|8|A|WLD|S|मिनिकॉय@8.28,73.05|
 परिहार-पथम|Pariharapatham|Pariharapatha|BR,IN|5|B|PLI|S|प्राचीन मगध|ज़मीन की रेखाओं से बचकर चलना
 खलिका|Khalika||BR,IN|2|B|PLI|R|प्राचीन मगध|पासा; नियम खो चुके
 घटिका|Ghatika||BR,IN|6|B|PLI|S|प्राचीन मगध|छोटी लकड़ी को बड़ी से मारना
@@ -33,4 +33,4 @@
 चिंगुलिक|Chingulika||BR,IN|10|B|PLI|S|प्राचीन मगध|ताड़-पत्ते की फिरकी
 भूधर-क्रीड़ा|Bhudhara Krida||KA|10|B|MAN|H|कल्याण (चालुक्य राजधानी)|राजसी विनोद
 वन-क्रीड़ा|Vana Krida||KA|10|B|MAN|H|कल्याण (चालुक्य राजधानी)|राजसी विनोद
-गोलक-क्रीड़ा|Golaka Krida||KA|2|B|WEB|R|कल्याण (चालुक्य राजधानी)|नियम स्पष्ट नहीं
+गोलक-क्रीड़ा|Golaka Krida||KA|2|B|MNS|R|कल्याण (चालुक्य राजधानी)|नियम स्पष्ट नहीं
