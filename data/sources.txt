@@ -1,0 +1,108 @@
+# code|title|year|kind|url
+IKS|भारतीय खेल – शिक्षा मंत्रालय के 75 पारंपरिक खेल|2022|govt|https://bharatiyakhel.in/
+LUD|Ludii Games Database (Digital Ludeme Project), MIT लाइसेंस||data|https://ludii.games/
+WEN|विकिपीडिया (अंग्रेज़ी) – Traditional games of India||wiki|https://en.wikipedia.org/wiki/Traditional_games_of_India
+WTA|विकिपीडिया (तमिल) – तमिळर विळैयाट्टुकळ||wiki|https://ta.wikipedia.org/
+WTS|विकिपीडिया (तमिल) – संगम काल के खेल||wiki|https://ta.wikipedia.org/
+WTL|विकिपीडिया (तमिल) – खेल-सूचियाँ||wiki|https://ta.wikipedia.org/
+WML|विकिपीडिया (मलयालम) – नाटन कळिकळ||wiki|https://ml.wikipedia.org/
+WTE|विकिपीडिया (तेलुगु) – ग्रामीण खेल||wiki|https://te.wikipedia.org/
+WKN|विकिपीडिया (कन्नड़) – जानपद खेल||wiki|https://kn.wikipedia.org/
+WPA|विकिपीडिया (पंजाबी) – लोक खेल||wiki|https://pa.wikipedia.org/
+WPM|विकिपीडिया (पंजाबी) – खेल-सूचियाँ||wiki|https://pa.wikipedia.org/
+WOR|विकिपीडिया (ओड़िया)||wiki|https://or.wikipedia.org/
+WAS|विकिपीडिया (असमिया) – असम के लोक खेल||wiki|https://as.wikipedia.org/
+WBN|विकिपीडिया (बांग्ला)||wiki|https://bn.wikipedia.org/
+WMR|विकिपीडिया (मराठी)||wiki|https://mr.wikipedia.org/
+WHI|विकिपीडिया (हिंदी)||wiki|https://hi.wikipedia.org/
+WMT|विकिपीडिया (मैतेई)||wiki|https://mni.wikipedia.org/
+TRI|Report on Indigenous and Tribal Games (जनजातीय खेल रिपोर्ट)||govt|https://archive.org/details/in.gov.tribals.73920
+GJV|गुजराती विश्वकोश||encyclopedia|https://gujarativishwakosh.org/
+CGK|Sahapedia – छत्तीसगढ़ के खेल||web|https://www.sahapedia.org/
+CGG|Sahapedia – छत्तीसगढ़ के बच्चों के गीत-खेल||web|https://www.sahapedia.org/
+CGH|दक्षिण कोसल टुडे||web|https://dakshinkosaltoday.com/
+TAB|तमिल खेलों की किताब (तमिल विकिस्रोत)|1962|book|https://ta.wikisource.org/
+ELM|Verrier Elwin, The Muria and their Ghotul|1947|book|https://archive.org/details/dli.ministry.26435
+ELB|Verrier Elwin, The Baiga|1939|book|https://archive.org/details/in.ernet.dli.2015.81375
+ELO|Verrier Elwin, Bondo Highlander|1950|book|https://archive.org/details/vere.bondohighlander0000verr
+KRB|कार्बी जनजाति के पारंपरिक खेल (IJCRT शोध-पत्र)|2020|paper|https://ijcrt.org/papers/IJCRT2009112.pdf
+BDO|बोडो लोगों के पारंपरिक खेल (लेख)||paper|https://psvmkendra.com/
+GAR|गारो पारंपरिक खेल (Hub Network)||news|https://hubnetwork.in/
+PLF|A. Playfair, The Garos|1909|book|https://archive.org/details/dli.csl.5842
+GUR|P. R. T. Gurdon, The Khasis|1907|book|https://archive.org/details/khasis032728mbp
+MLC|MLCU – मेघालय के पारंपरिक खेल||web|https://mlcuniv.in/
+TRM|त्रिपुरा के जनजातीय खेल (Adivasi Lives Matter)||web|https://adivasilivesmatter.com/
+MAN85|E. H. Man, On the Aboriginal Inhabitants of the Andaman Islands|1885|book|https://archive.org/details/b24764413
+WHT|निकोबार द्वीप पर पुरानी किताब (archive.org)||book|https://archive.org/details/aclcpl00000324a875
+MZN|मिज़ो लोक-खेल (New Literaria)|2022|paper|https://newliteraria.com/
+MZF|मिज़ो खेलों पर समाचार (EastMojo आदि)||news|https://www.eastmojo.com/
+SHK|J. Shakespear, The Lushei Kuki Clans|1912|book|https://archive.org/details/in.ernet.dli.2015.175202
+PRY|N. E. Parry, The Lakhers|1932|book|https://archive.org/details/lakhers032949mbp
+HUT|J. H. Hutton, The Angami Nagas|1921|book|https://archive.org/details/in.ernet.dli.2015.81454
+HUS|J. H. Hutton, The Sema Nagas|1921|book|https://archive.org/details/semanaga00hutt
+MLL|J. P. Mills, The Lhota Nagas|1922|book|https://archive.org/details/lhotanagas00mill
+AON|J. P. Mills, The Ao Nagas|1926|book|https://archive.org/details/in.ernet.dli.2015.127260
+MLR|J. P. Mills, The Rengma Nagas|1937|book|https://archive.org/details/in.ernet.dli.2015.215415
+NGA|नागा देसी खेलों पर शोध (archive.org)||paper|https://archive.org/details/171.-educational-implications-of-naga-indigenous-games
+NLD|नागालैंड सरकार, सूचना विभाग||govt|https://ipr.nagaland.gov.in/
+NLH|नागालैंड सरकार – हॉर्नबिल उत्सव के खेल||govt|https://ipr.nagaland.gov.in/
+HOD|T. C. Hodson, The Meitheis / The Naga Tribes of Manipur|1908|book|https://archive.org/details/dli.csl.4056
+ROM|S. C. Roy, The Mundas and their Country|1912|book|https://archive.org/details/dli.csl.5314
+ROB|S. C. Roy, The Birhors|1925|book|https://archive.org/details/dli.csl.5299
+ROH|S. C. Roy, The Hill Bhuiyas of Orissa|1935|book|https://archive.org/details/in.ernet.dli.2015.216681
+NAK|T. B. Naik, The Bhils: A Study|1956|book|https://archive.org/details/dli.ernet.51866
+RIV|W. H. R. Rivers, The Todas|1906|book|https://archive.org/details/bwb_S0-BQW-357
+EHR|U. R. Ehrenfels, Kadar of Cochin|1952|book|https://archive.org/details/dli.ernet.53787
+HAI|C. von Fürer-Haimendorf, The Chenchus|1943|book|https://archive.org/details/dli.csl.5006
+HAG|C. von Fürer-Haimendorf, The Raj Gonds of Adilabad|1948|book|https://archive.org/details/dli.ernet.237957
+SAH|भोजपुरी क्षेत्र के लोक खेल (Folklore, खंड 54)|2013|paper|https://www.folklore.ee/folklore/vol54/sahay.pdf
+KGK|Greater Kashmir||news|https://www.greaterkashmir.com/
+KKL|Kashmir Life||news|https://kashmirlife.net/
+RJA|अंजस – राजस्थानी खेल||web|https://www.anjas.org/
+RJH|Rajasthan History||web|https://rajasthanhistory.com/
+ADP|आंध्र पोर्टल||web|https://www.andhraportal.org/
+ODP|Daily Pioneer – ओडिशा के लोक खेल||news|https://www.dailypioneer.com/
+BUN|बुंदेली झलक||web|https://bundeliijhalak.com/
+BAI|बालाघाट ज़िला (मध्यप्रदेश सरकार) – बैगा ओलंपिक||govt|https://balaghat.nic.in/
+INZ|IndiaNetzone||web|https://www.indianetzone.com/
+TIT|The Indian Tribal||news|https://www.theindiantribal.com/
+GMT|Gomantak Times – गोवा के भूले हुए खेल||news|https://www.gomantaktimes.com/my-goa/art-culture/traditional-games-that-you-never-knew-goa-had
+PAG|Pagat – भारत के ताश के खेल||web|https://www.pagat.com/national/india.html
+MOD|स्कूली खेल: ESPNcricinfo और USC Folklore Archive||web|https://www.espncricinfo.com/story/the-forgotten-handbook-of-school-cricket-games-619166
+PLI|पालि ग्रंथ (दीघनिकाय) की खेल-सूची||ancient|https://en.wikipedia.org/wiki/List_of_games_that_Buddha_would_not_play
+MAN|मानसोल्लास (12वीं सदी, सोमेश्वर तृतीय)||ancient|https://en.wikipedia.org/wiki/Manasollasa
+MNS|मानसोल्लास की क्रीड़ाएँ – sreenivasaraos.com||ancient|https://sreenivasaraos.com/tag/vimsathi/
+KUK|भीष्म कुकरेती, Folk Games of Uttarakhand (खोज-परिणामों से पढ़ा)|2014|web|https://www.merapahadforum.com/culture-of-uttarakhand/folk-games-of-uttarakhand/50/
+UKP|उत्तराखंड खेल महाकुंभ के समाचार||news|https://www.etvbharat.com/
+DEX|Daily Excelsior||news|https://www.dailyexcelsior.com/
+LDG|लद्दाख प्रशासन – Indus Dispatch||govt|https://ladakh.gov.in/indusdispatch
+HRG|हरियाणा के लोक खेल (सामान्य ज्ञान की सूचियाँ)||web|https://allgk.in/haryana-sports-gk-in-hindi/
+HRG2|Herald Goa||news|https://www.heraldgoa.in/
+PYK|कराईकल ज़िला (पुदुच्चेरी) – कार्निवल 2023|2023|govt|https://karaikal.gov.in/carnival-2023/
+WGA|वेब खोज-समूह: गोवा||web|https://www.gomantaktimes.com/
+WHR|वेब खोज-समूह: हरियाणा||web|https://allgk.in/haryana-sports-gk-in-hindi/
+WRJ|वेब खोज-समूह: राजस्थान||web|https://edurev.in/t/447401
+WJK|वेब खोज-समूह: जम्मू-कश्मीर||web|https://freepresskashmir.news/
+WLA|वेब खोज-समूह: लद्दाख||web|https://www.indianetzone.com/traditional_sports_ladakh
+WHP|वेब खोज-समूह: हिमाचल||web|https://www.tribuneindia.com/2006/20060702/spectrum/main2.htm
+WUK|वेब खोज-समूह: उत्तराखंड||web|https://pauri.nic.in/
+WCG|वेब खोज-समूह: छत्तीसगढ़||web|https://www.sahapedia.org/
+WMP|वेब खोज-समूह: मध्यप्रदेश||web|https://balaghat.nic.in/en/baiga-olympics/
+WJH|वेब खोज-समूह: झारखंड||web|https://www.encyclopedia.com/
+WOD|वेब खोज-समूह: ओडिशा||web|https://www.orissapost.com/
+WAS2|वेब खोज-समूह: असम (दिमासा आदि)||web|https://www.academia.edu/129267907
+WNL|वेब खोज-समूह: नागालैंड||web|https://ipr.nagaland.gov.in/
+WMG|वेब खोज-समूह: मेघालय||web|https://northeastlivetv.com/
+WAR|वेब खोज-समूह: अरुणाचल (कमज़ोर स्रोत)||web|https://www.indianetzone.com/traditional_sports_arunachal_pradesh
+WSK|वेब खोज-समूह: सिक्किम (ब्लॉग, कमज़ोर स्रोत)||web|https://sikkimtourism.org/games-of-sikkim/
+WAN|वेब खोज-समूह: अंडमान-निकोबार||web|https://theprint.in/
+WLD|वेब खोज-समूह: लक्षद्वीप||govt|https://utsav.gov.in/view-event/national-minicoy-fest
+MGR|मंगळागौर के खेल: विकिपीडिया (मराठी), लोकमत सखी||wiki|https://mr.wikipedia.org/wiki/मंगळागौर
+MHB|मराठी बचपन के खेल: मायबोली चर्चा, उपक्रम शब्दसंग्रह (खोज-परिणामों से)||web|https://www.maayboli.com/node/8235
+MNP|मैतेई देसी खेल: Imphal Times और विकिपीडिया (खोज-परिणामों से)||news|https://www.imphaltimes.com/articles/indigenous-games-of-meitei/
+AKH|अखाड़े की कसरतें: विकिपीडिया (Pehlwani), The Federal||web|https://thefederal.com/category/the-eighth-column/how-varanasi-akhadas-hook-religion-with-wrestling-98929
+AIN|आईन-ए-अकबरी पर लेख (मुग़ल काल के खेल)|1590|ancient|https://www.dawn.com/news/616197
+PRT|प्रतापगढ़ (उ.प्र.) के पारंपरिक खेल (खोज-परिणामों से)||web|https://www.pratapgarhup.in/p/traditional-sports-pratapgarh.html
+KAR|कर्नाटक के लोक-खेल: जानपद परिषद, होनलु, Karnataka.com (खोज-परिणामों से)||web|https://www.karnataka.com/profile/traditional-games/
+MYS|श्रीतत्त्वनिधि (कौतुकनिधि): Deccan Herald का लेख||ancient|https://deccanherald.com/spectrum/spectrum-top-stories/art-play-676569.html
+RCL|आम जानकारी से जोड़ा गया; लिखित स्रोत अभी जोड़ना बाक़ी||recall|

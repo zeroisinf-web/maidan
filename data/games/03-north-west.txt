@@ -31,7 +31,7 @@
 चूँढी-मुक्का|Chundhi Mukka|ਚੂੰਢੀ-ਮੁੱਕਾ|PB|10|A|WPA|Q||
 ऊठक-बैठक|Uthak Baithak|ਊਠਕ ਬੈਠਕ|PB|10|A|WPA,WPM|Q||
 दो मंज़ली|Do Manzli|ਦੋ ਮੰਜ਼ਲੀ|PB|5|A|WPA|Q||
-नदी-किनारा|Nadi Kinara|ਨਦੀ ਕਿਨਾਰਾ|PB,IN|10|C|WPA,WPM|S||
+नदी-किनारा|Nadi Kinara|ਨਦੀ ਕਿਨਾਰਾ;Kere Dada;ಕೆರೆ ದಡ;नदी-दड|PB,IN,KA|10|C|WPA,WPM,KAR|S||
 चिड़ी उड़, काँ उड़|Chidiya Ud|ਚਿੜੀ ੳੱਡ ਕਾਂ ਉੱਡ;ਚਿੜੀ ਓੱਡ;ચકલી ઊડે|IN,PB,GJ|10|C|WPA,GJV|D||
 लंगड़ा शेर|Langra Sher|ਲੰਗੜਾ ਸ਼ੇਰ|PB|5|A|WPA|Q||
 भड़प्पा-सोटी|Bharappa Soti|ਭੜੱਪਾ ਸੋਟੀ|PB|6|A|WPA|Q||
@@ -39,7 +39,7 @@
 लीडर ढूँढना|Leader Labhna|ਲੀਡਰ ਲੱਭਣਾ|PB|10|A|WPA|S||
 डूमणा मखियाल|Dumna Makhial|ਡੁਮਣਾ ਮਖਿਆਲ;ਡੂਮਣਾ ਮਖ਼ਿਆਲ|PB|5|A|WPA,WPM|S||मधुमक्खी का छत्ता
 राजे दे नौकर|Raje de Naukar|ਰਾਜੇ ਦੇ ਨੌਕਰ;ਰਾਜਾ ਤੇ ਨੌਕਰ|PB|10|A|WPA,WPM|Q||
-धैं गोली|Dhain Goli|ਧੈਂ ਗੋਲੀ;Maran Pitti;Maram pitti;వీపు సాపులు/జొరు బాల్|PB,AP,TG|6|A|WPM|S||गेंद से मारना
+धैं गोली|Dhain Goli|ਧੈਂ ਗੋਲੀ;Maran Pitti;Maram pitti;వీపు సాపులు/జొరు బాల్;धप्पाकुट्टी;Dhappakutti;आबाधुबी;Abadhubi|PB,AP,TG,MH|6|A|WPM,MHB|S||गेंद से मारना
 घुग्गू / आका-बाका|Ghuggu|ਘੁੱਗੂ ਜਾਂ ਆਕਾ ਬਾਕਾ|PB|10|A|WPM|S||गीली मिट्टी के खिलौने
 मोरा-मोरा तूँ की पींदा|Mora Mora|ਮੋਰਾ ਮੋਰਾ ਤੂੰ ਕੀ ਪੀਂਦਾ|PB|10|A|WPM|Q||
 राजा माँगे बकरी|Raja Mange Bakri|ਰਾਜਾ ਮੰਗੇ ਬੱਕਰੀ|PB|10|A|WPM|S||

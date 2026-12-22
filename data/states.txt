@@ -1,0 +1,37 @@
+# code|hi|en|famous game (name_en)|also famous (name_en;...)|why_hi
+AP|आंध्र प्रदेश|Andhra Pradesh|Puli Joodam|Ball Badminton|गाँव के चबूतरों और मंदिरों के फ़र्श पर खुदी बाघ-बकरी की बिसात
+AR|अरुणाचल प्रदेश|Arunachal Pradesh|Arunachal Archery|Hinam Turnam|बाँस के धनुष की परंपरा
+AS|असम|Assam|Dhop Khel|Nao Khel;Koni Juj|अहोम काल का गेंद-खेल, बिहू पर खेला जाता है
+BR|बिहार|Bihar|Kabaddi|Chikka|गाँव-गाँव का दल-खेल
+CG|छत्तीसगढ़|Chhattisgarh|Gedi|Khuduwa|हरेली पर्व पर बाँस की गेड़ी
+GA|गोवा|Goa|Tiktem|Naal Fodni|तीन गोटियों का घरेलू बोर्ड-खेल
+GJ|गुजरात|Gujarat|Patangbazi (Kite Fighting)|Gedi Dado|उत्तरायण का पेंच-युद्ध
+HR|हरियाणा|Haryana|Kushti (Pehlwani)|Circle Kabaddi|अखाड़ों की धरती
+HP|हिमाचल प्रदेश|Himachal Pradesh|Thoda|Chhinj|बैसाखी मेलों का तीर-नृत्य-युद्ध
+JH|झारखंड|Jharkhand|Sekkor|Phodi|हो और मुंडा गाँवों का लट्टू-युद्ध
+KA|कर्नाटक|Karnataka|Aliguli Mane / Chenne Mane|Kambala|गड्ढे-बीज का पुराना खेल
+KL|केरल|Kerala|Vallam Kali|Kalaripayattu|ओणम की साँप-नाव दौड़
+MP|मध्यप्रदेश|Madhya Pradesh|Mallakhamb||राज्य का राजकीय खेल
+MH|महाराष्ट्र|Maharashtra|Kho-Kho|Mallakhamb;Lezim|आधुनिक नियम यहीं बने
+MN|मणिपुर|Manipur|Yubi Lakpi|Sagol Kangjei;Kang;Thang-Ta|तेल लगे नारियल की छीना-झपटी; आधुनिक पोलो की जड़ सगोल कांगजेई भी यहीं
+ML|मेघालय|Meghalaya|Khasi Archery|Wa'pong Sika|खासी पहाड़ियों का तीर-खेल
+MZ|मिज़ोरम|Mizoram|Insuknawr|Inbuan;Vai Lung Thlan|डंडे से धकेलने का ज़ोर
+NL|नागालैंड|Nagaland|Aki Kiti|Kene|सिर्फ़ पैर के तलवे से लड़ा जाने वाला सुमी खेल
+OD|ओडिशा|Odisha|Ganjapa|Paika Akhada|हाथ से रँगे गोल ताश
+PB|पंजाब|Punjab|Circle Kabaddi|Gatka;Khiddo Khundi|गोल मैदान की कबड्डी
+RJ|राजस्थान|Rajasthan|Lagori / Pitthu|Camel Race;Utar Bhikha Mhari Bari|यहाँ "सितोलिया"
+SK|सिक्किम|Sikkim|Sikkimese Archery|Chungi|त्योहारों की तीरंदाज़ी
+TN|तमिलनाडु|Tamil Nadu|Pallanguzhi|Jallikattu;Silambam|चौदह गड्ढों का बीज-खेल; जल्लीकट्टु भी यहीं का
+TG|तेलंगाना|Telangana|Chowka Bara / Ashta Chamma|Puli Joodam|कौड़ियों की दौड़ "अष्टा चम्मा"
+TR|त्रिपुरा|Tripura|Gollachut|Achugwi Phan Sohlaimung|घेरे से दौड़कर रेखा पार करने का खेल
+UP|उत्तर प्रदेश|Uttar Pradesh|Pachisi|Chaturanga;Kushti (Pehlwani)|फ़तेहपुर सीकरी के आँगन की बिसात
+UK|उत्तराखंड|Uttarakhand|Gindi|Bagh Batti|मकर संक्रांति का गेंद-मेला
+WB|पश्चिम बंगाल|West Bengal|Bagh Bandi|Lau Kata Kati;Chikka|दो बाघ, बत्तीस बकरियाँ
+AN|अंडमान और निकोबार|Andaman and Nicobar Islands|Asol Aap|Saldu;Kirip|निकोबारी डोंगियों की दौड़
+CH|चंडीगढ़|Chandigarh|Khiddo Khundi|Kikli|देसी हॉकी
+DN|दादरा-नगर हवेली और दमन-दीव|Dadra and Nagar Haveli and Daman and Diu|Bhukhyo Sinh||भूखा शेर: लुप्त होता आदिवासी खेल
+JK|जम्मू-कश्मीर|Jammu and Kashmir|Sqay|Tulai Langun|तलवार-ढाल की कश्मीरी कला
+LA|लद्दाख|Ladakh|Ladakhi Archery|Ladakhi Polo;Sho|संगीत के साथ तीरंदाज़ी
+LD|लक्षद्वीप|Lakshadweep|Jahadhoni Race|Kolkali|मिनिकॉय की लंबी नावें
+PY|पुदुच्चेरी|Puducherry|Silambam|Thayam|लाठी की तमिल कला
+DL|दिल्ली|Delhi|Kanche (Marbles)|Patangbazi (Kite Fighting);Cheel Jhapatta|गलियों के काँच के कंचे

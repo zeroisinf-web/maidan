@@ -1,0 +1,213 @@
+# engine:variant?params = name_en ; name_en ...
+# --- बाघ-बकरी (शिकार) ---
+hunt:aadupuli = Aadu Puli Attam ; Puli Joodam ; Pathinanchu Nayum Puliyum
+hunt:28nayum = 28 Nayum Puliyum
+hunt:baghbandi = Bagh Bandi
+hunt:baghbatti = Bagh Batti
+hunt:baghguti = Bagha Guti
+hunt:baghbakri = Bagh-Bakri
+hunt:kulaochal = Kulaochal
+hunt:khla = Bam Blang Beh Khla
+hunt:hulimane = Huli-Mane Ata
+hunt:kaooa = Kaooa
+hunt:mao = Mao Naga Tiger Game
+hunt:mudrunggum = Mudrunggum
+hunt:mysore1 = Mysore Tiger Game
+hunt:mysore2 = Mysore Tiger Game (Two Tigers)
+hunt:mysore3 = Mysore Tiger Game (Three Tigers)
+hunt:orissa1 = Orissa Tiger Game (One Tiger)
+hunt:orissa4 = Orissa Tiger Game (Four Tigers)
+hunt:rongmei = Rongmei Naga Hunt Game
+hunt:sumi = Sumi Naga Game (Hunt)
+# --- कूदकर गोटी मारना ---
+war:tri18 = Ahtarah Guti ; Lam Pusri
+war:mughal16 = Mughal Pathan
+war:smashan = Smasandyutakankarikrida
+war:barahguti = Bara Guti
+war:bisgutiya = Bis Gutiya
+war:challis = Challis Ghutia
+war:ramtir = Ram Tir
+war:ratti = Ratti-Chitti-Bakri
+war:dash = Dash Guti
+war:egara = Egara Guti
+war:lau = Lau Kata Kati
+war:kaua = Kaua Dorki
+war:pampait = Pam Pait
+war:padai = Padaivettu
+war:manipur = Manipur Capturing Game
+war:rongmeiwar = Rongmei Naga Capturing Game
+war:sumiwar = Sumi Naga Game (War)
+war:terhuchu = Terhuchu
+war:pretwa = Pretwa
+war:golekuish = Gol Ekuish
+war:cat24 = Caturvimsatikosthakatmiki Krida
+# --- सीध मिलाना ---
+align:nine = Navkankari
+align:tiktem = Tiktem
+align:mongol = Mongol Khel
+align:tuktak = Tuk Tak ; Moondru Kal Aattam ; Kattam Kuttai ; Katta Vilaiyattu
+align:tule = Tule Paid
+align:rongmei = Rongmei Naga Alignment Game ; Kabui Three-in-line
+# --- गड्ढे-बीज ---
+sow:pallanguzhi = Pallanguzhi ; Khadda
+sow:aliguli = Aliguli Mane / Chenne Mane ; Arasu Pradhani ; Bule Perge ; Eduru Perge ; Koppala Kattu ; Moole Kattu
+sow:vamana = Vamana Guntalu
+sow:kanji = Kanji Guti
+sow:mawkar = Mawkar Katiya
+sow:pachgarhwa = Pachgarhwa
+sow:satgol = Sat Gol
+sow:vailung = Vai Lung Thlan
+sow:longbeu = Longbeu-a-cha ; Harmu Kepathu
+sow:bokul = Soubista Bokul Guti
+sow:solo = Seethe Ata
+# --- पासा-दौड़ ---
+race:pachisi = Pachisi
+race:chaupar = Chaupar
+race:chonpa = Chonpa
+race:ludo = Ludo
+race:ashta = Chowka Bara / Ashta Chamma ; Kaudi (Cowrie game)
+race:thayam = Thayam
+race:panchi = Panchi
+race:pancha = Pancha (Mahabalipuram)
+race:aasha = Aasha
+race:udat = Udat Pagada
+race:vimanam = Vimanam
+race:sho = Sho
+race:chollo = Chollo
+race:bheri = Bheri Bakhri
+race:tablan = Tablan
+race:pagade16 = Pagade Kayi Ata (Sixteen-handed)
+race:phanjika = Phanjika
+race:pasaka = Pasakakrida
+snakes:gyan = Gyan Chaupar (Moksha Patam)
+aksha:rig = Akshadyuta
+# --- शतरंज परिवार ---
+chess:chaturanga = Chaturanga
+chess:chaturaji = Chaturaji
+chess:hindustani = Hindustani Chess
+chess:parsi = Parsi Chess
+chess:kautuka = Chaturanga (Kridakausalya) ; Chaturanga (Payagunda)
+chess:buddhibala = Krida Buddhibalasrita
+chess:rumi = Rumi Shatranj
+chess:mad = Cittabhramanrpasya Khelanam ; Shatranj Diwana Shah
+chess:sarva = Sarvatobhadra
+chess:padan = Shatr ikh Padan
+chess:shirbakri = Shatranj Shir Bakri
+chess:ten = Shataranja ; Qatranj
+chess:twelve = Chaturanga (12x12) ; Shatranj (12x12)
+chess:fourteen = Chaturanga (Kridakausalya 14x14) ; Shatranj (14x14) ; Chaturanga (14x14)
+# --- अकेले की पहेलियाँ ---
+solo:star9 = Nao Gutiya Baithaneka
+solo:starpeg = Lam Turki
+solo:swap = Mawryngkneng Solitaire Game
+solo:knight = Knight's Tour
+carrom:std = Carrom
+# --- ताश ---
+cards:court = Court Piece ; Rang Milanti ; Vazhushal ; Hamrang
+cards:mendi = Mendikot ; Dehla Pakad
+cards:teendopanch = 3-2-5 (Teen Do Paanch)
+cards:seveneight = 7-8 (Seven Eight)
+cards:callbreak = Call Break
+cards:kachu = Kachufool ; Seven Hands
+cards:ganjifa = Ganjifa ; Ganjapa ; Dashavatara Cards
+cards:satti = Badam Satti
+cards:match = Theeppetti Padam Kali ; Bommai Cheettu
+cards:bhabhi = Bhabhi
+cards:teenpatti = Teen Patti
+cards:naqsh = Naqsh
+cards:rummy = Indian Rummy ; Open Rummy (Rajasthan) ; Fish (Bengal Rummy) ; Marriage (Card game)
+cards:bid28 = Twenty-eight (28) ; Twenty-nine (29) ; 304 (Three nought four) ; Fifty-six (56)
+# --- छूना-पकड़ना ---
+chase:tag = Pakdam-Pakdai (Tag) ; Surr ; Champo ; Chor-Sipahi ; Dongal Ata ; Hau Khel ; Lakkar Kath ; Bichhu Katta ; Amrit Brichh ; Bechhu Aata ; Chalak Chalanu ; Duka Dukaual ; Jhabar ; Odiyadal ; Tar Lotoknga ; Chhampa Daud ; Muria Chase Game (Ganda) ; Altanal Samti ; Hinam Turnam ; Urli Burli ; Hole Taso Dukanaram ; Ao Cow Catching ; Purampokku ; Kaya Pazhama
+chase:safe?s=stones = Nadi-Parvat ; Nalugu Rallu Aata ; Jethol-kala ; Mankada Kumbhira
+chase:safe?s=pillars = Char Khamb (Four Pillars) ; Khambyani ; Naku Kallu Aata
+chase:safe?s=trees = Aati-Paati (Tree Tag) ; Jhad Bendra ; Chilhor ; Dal ma Chadhan-Utaran
+chase:safe?s=shade = Chhayan Chhakdi
+chase:freeze = Vish-Amrit ; Statue ; Uyir Koduthu ; Uyir Ezhuppu
+chase:chain = Jod Saakali
+chase:hop = Langdi ; Khodiya ; Dandi Pauha ; Kozhikkal
+chase:water = Hator Siloni ; Holdug ; Pani mein Chhuachhui ; Dhukdhukdiyan ; Pani Dubki ; Bhil Fist Tower Tag ; Jala Krida
+chase:raid = Kabaddi ; Khuduwa ; Goongi Kabaddi ; Sanjeevani Kabaddi ; Gaminee Kabaddi ; Amar Kabaddi ; Woo Laobi ; Wiwi ; Bagri Khel ; Aleer Gudugudu
+chase:raid?round=1 = Circle Kabaddi ; Lambi Kabaddi
+chase:kho = Kho-Kho ; Doriya Bondha ; Gol Kho-Kho
+chase:lanes = Atya-Patya ; Noon (Salt game) ; Gollachut ; Bouchi ; Khupoli ; Mitha Khel ; Noon Miani ; Hoi Khel ; Ettukkodu ; Ali Siga Khel ; Nuntaa ; Sur Kel
+chase:snatch = Cheel Jhapatta ; Sune aani Haad ; Pencil Lathi ; Bohuchori (Odisha) ; Kukur Khel
+chase:break = Bachhawpa ; Mao Karsana ; Chhi Chhattar ; Kukur-bilai ; Kukur Mekuri ; Chuha Billi ; Vagh Bakri (Tag) ; Tuyu Merom ; Tuyu Orosim ; Pusi Pusi ; Tsungro Hono ; Muria Gaur Hunt Game ; Ayanga Ayanga ; Bhukhyo Sinh ; Reipeiok Vipairi Karsana ; Bhalumaten ; Bhil Hare and Dogs
+chase:hen = Kozhi Kunju ; Kakka Kunju ; Didi Inu ; Siloni Siloni ; Sim Sim ; Odu Kunju ; Kukri Chu ; Seethadi Kunju
+chase:ring = Kokla Chhapaki ; Marak Bele ; Thoe Thoe ; Watia Karsana ; Giri Giri Karsana
+chase:guard = Bandar Killa ; Khapara Dian ; Alliye Pattaliye ; Kanda Khel ; Gumman Kat Ata ; Hirka Karsana ; Dumna Makhial ; Kantara Kantara ; Bhil Banana Thief ; Kahna Kahna
+chase:hide = Luka-Chhipi (Hide and Seek) ; Ab Atanga ; Anti Fanti ; Uthang Tudang ; Dahi no Ghodo ; Daiyan Duhkre ; Bumanikotor ; Daba Aispais ; Nilappoochi ; Rengma Deer Tracking
+chase:blind = Aankh Micholi (Blind Man's Buff) ; Iji Tapa-linga
+chase:call?w=talyat = Talyat Malyat ; Nadi Kinara
+chase:follow = Sudarshan Chakra
+# --- कूदना ---
+hop:stapoo = Stapoo / Nondi ; Pariharapatham
+hop:leap = Ghodi Kood (Leapfrog) ; Paarikkodu ; Koktar Tidoatinga ; Utar Bhikha Mhari Bari ; Shakkar Bhijji ; Oondri Thandal ; Maattukkal Thaandal
+hop:rope = Rassi-Kood ; Daudi Dian
+hop:high = Naga Jumps (Kitse, Kem) ; Lanzu-Kapru ; Ke'chon ; Toda Hill-view Jump ; Choa-nshu ; Mhamesu ; Mabeh ; Piveh ; Pili
+hop:long = Kathi Khela ; Mangjong ; Gahma Diaan ; Khyndat Mala Shito ; Kuddi Maran
+# --- गिल्ली, गेंद, निशाना ---
+bat:gilli = Gilli-Danda ; Koindya-baal ; Kottiyum Poolum ; Ghatika ; Gidigada ; Kelibadi ; Kati
+bat:cricket = Gully Cricket ; Rettu ; Randos
+bat:keepup = Chungi ; Poona (Badminton) ; Ball Badminton ; Sangam Women's Pandhattam ; Thaal ; Ammanai ; Muchanthattu
+goal:hockey = Khiddo Khundi ; Hulli ; Phodi ; Gir ; Gedi Dado ; Chaki Badi ; Mukna Kangjei
+goal:ball = Dhop Khel ; Gindi ; Yubi Lakpi ; Nadan Panthukali ; Sangam Men's Pandhattam ; Olappanthu
+dodge:ball = Dhain Goli ; Mardadi ; Rabb di Khutti ; Armu Kepathu ; Dajji Ball ; Donkey Donkey ; Eripandhu ; Peipandhu ; Cheitek Kotpi ; Sheen Jung ; Gochi Snowball Game ; Pillaiyar Pandhu
+aim:stack = Lagori / Pitthu ; Mawpoin
+aim:archery = Arunachal Archery ; Khasi Archery ; Ladakhi Archery ; Sikkimese Archery ; Baiga Dhanushban ; Teer Dhanush ; Dhanuka ; Bhejabindha ; Upuk Apka Sunam ; Teer Mora Khel ; Topa Khel ; Thoda
+aim:roll = Andaman Rolling Target
+aim:sling = Gulel (Slingshot) ; Baptheli Ke'ap ; Goncha-Tukki ; Phutkoli
+aim:spear = Bhalafenk ; Naga Spear Throw ; Chor Kejor ; Pcheda ; Gorokhiya Esari ; Valari
+aim:seeds = Kang ; Ghila Khel ; Inkawibah ; Inkawihnawk ; Koi (Lushei) ; Seuleucha ; Sue Goa ; Ashitsuksar ; Angami Bean Game ; Khungyung ; Khurocho ; Khurocho (Yimpang) ; Shiangtsu ; Tsoshu Khejong ; Sohkymtoi ; Khalai Sbai ; Thellu Eridhal ; Alau
+aim:ring = Ringani ; Nicobarese Quoits ; Valay Dand
+aim:circle = Kanche (Marbles) ; Billa ; Charnat ; Hadbati Khel ; Gironti ; Hankush ; Sundu Muthu ; Tripura Arrow Marbles ; Andichottu ; Kachikali
+aim:hole = Kidi Marbles (Bhil) ; Mukkuzhiyattam ; Ten-hole Marbles (Tripura) ; Kuzhippanthu
+aim:stick = Khila Gadhi ; Gaigodani
+aim:far = Chholawngtheupa ; Kechi Piye ; Nadia Finga ; Tutemo ; Stone Skimming
+aim:pot = Matki Phod ; Tekeli Bhonga
+# --- लट्टू, पतंग ---
+tops:fight = Lattu (Spinning Top) ; Sekkor ; Kuki Whip Top ; Zilazungti
+kite:fight = Patangbazi (Kite Fighting) ; Langariya
+wheel:roll = Pahiya (Wheel Rolling) ; Naga Tribal Go-cart ; Rathaka
+# --- ज़ोर-आज़माइश ---
+power:tug = Rassakashi (Tug of War) ; Naga Tug of War ; Dwkhwi Sotonmung ; Four-legged Tug of War ; Thingreira Khangakhun ; Inter-island Tug of War ; Pulu ; Komora Khel ; Humo Bauli ; Muphuk Sagwnang
+power:wrestle = Kushti (Pehlwani) ; Mukna ; Kene ; Inbuan ; Gatta Gusthi ; Apiapa ; Gogripa ; Bajni ; Ad Lemga ; Nicobarese Wrestling ; Kirip ; Sohlaimmung ; Chhinj ; Onathallu ; Saldu ; Chikka
+power:stick = Insuknawr ; Wa'pong Sika ; Sansuri Kachedoi ; Achugwi Phan Sohlaimung ; Phan Sohlaimung ; Musta Seklaio ; An'ding Oka ; Khutighicha ; Niramin Sudo ; Khasi Finger-lock Push ; Tulai Langun ; Ia Tur Masi
+power:arm = Panja ; Tippri
+power:cock = Murga Jhapat ; Yen Kaonabi ; Porok-Pamin Sinam ; In-arpa Sual ; Khanchhuak Atanga Invuak Thlak ; Seboti
+power:lift = Kallu Gundu ; Ilavattakkal ; Tukitthkars ; Roong Dea ; Naal Uthana ; Jori (Mudgar) ; Gada Swinging ; Bhara Tangen ; Rah Moo Khrah
+duel:stick = Silambam ; Gatka ; Lathi Khela ; Kalaripayattu ; Sqay ; Thang-Ta ; Mardani Khel ; Sarit Sarak ; Kuttu Varisai ; Adimurai ; Nicobarese Stick Fencing ; Paika Akhada ; Gauda Badi ; Baneti ; Pari-Khanda ; Dandpatta ; Karra Samu ; Kathi Samu ; Kuluke
+duel:kick = Aki Kiti ; Dapo
+# --- दौड़ ---
+rush:boat = Vallam Kali ; Nao Khel ; Nouka Baich ; Hiyang Tannaba ; Asol Aap ; Ar Tirlanga ; Jahadhoni Race ; Punai Vilaiyattu
+rush:swim = Sansrinai ; Ba Katan ; Meh Tengtom Langvek
+rush:stilts = Gedi ; Kaldong ; Kalchhet Kal ; Coconut Shell Stilts ; Kokkazhi Kattai ; Dak-Dal ; Bobo (Boha-Beni)
+rush:run = Lamjel ; Village race games ; Dongge ; Langthe Pen Kekat
+rush:climb = Greased Bamboo Climbing ; Urimaram ; Mallakhamb
+# --- ताल और गीत ---
+rhythm:clap = Hukus Bukus ; Chappatlu ; Kummi ; Zimma ; Karvanti Zimma ; Athali Puthali ; Tapori ; Merom Bhet ; Badhana Padam ; Buchi Karsana ; Pinga ; Kis Bai Kis ; Nach Ga Ghuma ; Agota Pagota ; Latya Bai Latya ; Thai Thakka Thai ; Chemma Chekka ; Oppula Kuppa ; Thumbi Thullal ; Tarweling Karsana ; Nana Darbena Karsana ; Wanjing Karsana
+rhythm:sticks = Kolkali ; Kolattam ; Tipari ; Kazhiyal ; Goph ; Lezim
+rhythm:spin = Kikli ; Fugdi ; Hikat ; Bas Fugdi ; Tava Fugdi ; Vakdi Fugdi ; Fingri Fugdi ; Vatvaghul Fugdi ; Chain Main ; Kirukiru Mambazham ; Thattamalai ; Tirutar Soriya Khel ; Panghura ; Puchi
+rhythm:swing = Jhoola (Swing) ; Ig Lelanga ; Pipu Uai ; Raja Doli ; Longoi Chokmung ; Kadar Merry-go-round ; Rehechi Khel
+# --- बूझना, याद, हाथ की सफ़ाई ---
+toss:five = Gutte (Five Stones) ; Khullokpi ; Harra Toss ; Dhapa ; Senguti ; Fatrani ; Sarongkol
+toss:snatch = Feska ; Santika ; Eerkkil Kali
+guess:hand = Kali Jota ; Ghai Pokuwa Khel ; Mundi Karsana (Guessing) ; Aarude Kayyil Mothiram ; Kal Pidithal ; Manikyachempazhukka ; Mudi Lucha ; Churi Lukaul ; Dasko Musko ; Horotase ; Chango Khel
+guess:circle = Nawan Goti ; Bhil Broken Stick
+guess:bury = Vigopitayashty Anveshana ; Nuhnuhi ; Kin Min Kani Kon Kinian ; Tibbla Tibbli ; Pari (Punjab) ; Rengma Leaf Grab
+guess:who = Dundu Khel ; Kor Karsana (Cock) ; Golap Tagar ; Tokor Mora Khel ; Chirmi Thola ; Kaprel-Narvel ; Min Karsana ; In Hming Hriat
+guess:raja = Raja Mantri Chor Sipahi
+guess:coin = Bomma Borusa ; Pantalu ; Manesika
+guess:egg = Koni Juj ; Por Thengai ; Kayi Kuttuvudu
+guess:bindi = Sundarikku Pottukuthu
+guess:draw = Akkharika ; Salaka-hattha
+react:fly = Chidiya Ud
+react:colour = Colour Colour
+react:pool = Kulam Kara
+react:fingers = Akkad Bakkad ; Athala Pithala Thavalachi ; Irikoti Mirikoti ; Posham Pa
+words:antakshari = Antakshari
+words:riddle = Paheli (Riddles) ; Mawkynting ; Vina Vidai Sangili ; Saazhal
+words:npat = Name Place Animal Thing
+school:book = Book Cricket
+school:hand = Hand Cricket
+school:pen = Pen Fight

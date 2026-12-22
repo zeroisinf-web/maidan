@@ -1,0 +1,168 @@
+# नाम (सूची में)|hi|en|lat|lon|level (e=ठीक जगह, r=इलाका, s=राज्य-स्तर)
+Odisha|||||s
+Jharkhand|||||s
+Tripura|||||s
+Tamil Nadu|||||s
+Kerala|||||s
+Haryana|||||s
+India|||||s
+Kondagaon|कोंडागाँव (मुरिया क्षेत्र)|Kondagaon|||r
+Karbi Anglong|कार्बी आंगलोंग|Karbi Anglong|||r
+Western Odisha|पश्चिमी ओडिशा|Western Odisha|||r
+Great Andaman|ग्रेट अंडमान|Great Andaman|||r
+Mandla|मंडला (बैगा क्षेत्र)|Mandla|||r
+Garo Hills|गारो पहाड़ियाँ|Garo Hills|||r
+Sundargarh|सुंदरगढ़|Sundargarh|||e
+Zunheboto|ज़ुन्हेबोटो (सुमी क्षेत्र)|Zunheboto|||r
+Kohima|कोहिमा (अंगामी क्षेत्र)|Kohima|||r
+गढ़वाल||Garhwal|||r
+औरंगाबाद क्षेत्र||Aurangabad region|||r
+Kochugaon, Kokrajhar|कोचुगाँव, कोकराझार|Kochugaon, Kokrajhar|||e
+Kalyan (Basavakalyan)|कल्याण (बसवकल्याण)|Kalyan (Basavakalyan)|||e
+मैसूर||Mysuru|||e
+पटियाला||Patiala|30.34|76.38|e
+Siaha|सियाहा (मारा क्षेत्र)|Siaha|||r
+Nallamala|नल्लमला वन (चेंचू क्षेत्र)|Nallamala|||r
+Mokokchung|मोकोकचुंग (आओ क्षेत्र)|Mokokchung|||r
+Dumka|दुमका (संथाल परगना)|Dumka|||r
+Dediapada|देडियापाड़ा (भील क्षेत्र)|Dediapada|||r
+Aizawl|आइज़ॉल|Aizawl|||r
+Khunti|खूँटी (मुंडा क्षेत्र)|Khunti|||r
+चित्रकूट||Chitrakoot|||e
+Ukhrul|उखरुल (तांगखुल क्षेत्र)|Ukhrul|||r
+Tseminyu|त्सेमिन्यू (रेंगमा क्षेत्र)|Tseminyu|||r
+पटना||Patna|||e
+जयंतिया पहाड़ियाँ||Jaintia Hills|25.45|92.21|r
+कटनी||Katni|||e
+Wokha|वोखा (लोथा क्षेत्र)|Wokha|||r
+Udhagamandalam|उदगमंडलम (तोदा क्षेत्र)|Udhagamandalam|||r
+Koraput|कोरापुट|Koraput|||r
+Khasi Hills|खासी पहाड़ियाँ|Khasi Hills|||r
+Keonjhar|केंदुझर (भुइयाँ क्षेत्र)|Keonjhar|||r
+Car Nicobar|कार निकोबार|Car Nicobar|||e
+हम्पी||Hampi|||e
+वाराणसी||Varanasi|||e
+मिनिकॉय||Minicoy|||e
+Parambikulam|परंबिकुलम (कादर क्षेत्र)|Parambikulam|||r
+Narayanpur|नारायणपुर|Narayanpur|||r
+Leh|लेह|Leh|||e
+Kolkata|कोलकाता|Kolkata|||e
+Hazaribagh|हज़ारीबाग़ (बिरहोर क्षेत्र)|Hazaribagh|||r
+Gangtok|गंगटोक|Gangtok|||r
+Gajapati|गजपति (सौरा क्षेत्र)|Gajapati|||r
+सुंदरबन क्षेत्र||Sundarbans region|||r
+शिमला क्षेत्र||Shimla region|||r
+विजयनगर क्षेत्र||Vijayanagara region|||r
+लोथल||Lothal|||e
+लाहौल||Lahaul|||r
+मुंबई||Mumbai|||e
+मावरिंगक्नेंग||Mawryngkneng|||e
+महाबलिपुरम||Mahabalipuram|||e
+भुवनेश्वर||Bhubaneswar|||e
+बीरभूम||Birbhum|||r
+बीरभूम-बर्धमान||Birbhum-Bardhaman|||r
+बादामी||Badami|||e
+बर्धमान||Bardhaman|||e
+प्रयागराज||Prayagraj|||e
+पाली पछाऊँ, कुमाऊँ||Pali Pachhaun, Kumaon|||r
+नासिक क्षेत्र||Nashik region|||r
+नागार्जुनकोंडा||Nagarjunakonda|||e
+नागपुर||Nagpur region|||r
+देवीधुरा, चंपावत||Devidhura, Champawat|||e
+जबलपुर||Jabalpur|||e
+कोलकाता||Kolkata|||e
+कोच्चि||Kochi|||e
+कटनी क्षेत्र||Katni region|||r
+कटक||Cuttack|||e
+आलप्पुळा||Alappuzha|||e
+Yimpang, Wokha|यिमपांग, वोखा|Yimpang, Wokha|||e
+Tamenglong|तामेंगलोंग (काबुई/रोंगमेई क्षेत्र)|Tamenglong|||r
+Simdega|सिमडेगा|Simdega|||r
+Salcete|साल्सेत|Salcete|||r
+Pithoragarh|पिथौरागढ़|Pithoragarh|||e
+Panaji|पणजी|Panaji|||e
+Pakhalkudr, Nilgiris|पखलकुद्र, नीलगिरि|Pakhalkudr, Nilgiris|||e
+Mayurbhanj|मयूरभंज|Mayurbhanj|||r
+Malkangiri|मलकानगिरि (बोंडा क्षेत्र)|Malkangiri|||r
+Lunglei|लुंगलेई|Lunglei|||r
+Jammu|जम्मू|Jammu|||e
+Jaipur|जयपुर|Jaipur|||e
+Jagdalpur|जगदलपुर|Jagdalpur|||e
+Churachandpur|चूड़ाचाँदपुर (कुकी क्षेत्र)|Churachandpur|||r
+Bengaluru|बेंगलुरु|Bengaluru|||e
+Adilabad|आदिलाबाद (राज गोंड क्षेत्र)|Adilabad|||r
+इंफाल||Imphal|24.81|93.94|e
+आगरा||Agra|||e
+प्रतापगढ़||Pratapgarh|||r
+बुंदेलखंड||Bundelkhand|25.45|78.57|r
+विजयनगरम||Vizianagaram|||e
+त्रिशूर||Thrissur|10.52|76.21|e
+शिवगंगै||Sivaganga|||e
+अयोध्या||Ayodhya|26.80|82.20|e
+अलंगानल्लूर, मदुरै||Alanganallur, Madurai|10.05|78.09|e
+आहतगुरी||Ahatguri, Morigaon|26.33|92.30|e
+उत्तर भारत||North India|||s
+कण्णूर, कासरगोड||Kannur, Kasaragod|12.15|75.25|r
+कन्याकुमारी||Kanyakumari|8.20|77.45|r
+कर्नाटक|||||s
+कल्याण (चालुक्य राजधानी)||Kalyani (Chalukya capital)|17.87|76.95|e
+कांगला||Kangla, Imphal|24.81|93.94|e
+कार निकोबार||Car Nicobar|9.17|92.77|e
+कुरुक्षेत्र||Kurukshetra|29.97|76.85|r
+कोट्टयम||Kottayam|9.59|76.52|e
+कोल्हान, मयूरभंज||Kolhan, Mayurbhanj|22.45|85.85|r
+कोल्हापुर||Kolhapur|16.70|74.24|e
+कोहिमा||Kohima|25.67|94.11|r
+खासी पहाड़ियाँ||Khasi Hills|25.57|91.88|r
+खुर्दा||Khordha|20.18|85.62|e
+खूँटी||Khunti|23.07|85.28|r
+खूँटी, तमाड़||Khunti, Tamar|23.05|85.50|r
+गारो पहाड़ियाँ||Garo Hills|25.51|90.22|r
+ज़ीरो||Ziro|27.55|93.83|e
+ज़ुन्हेबोटो||Zunheboto|25.97|94.52|r
+ज़ुन्हेबोटो क्षेत्र||Zunheboto region|25.97|94.52|r
+ज़ोंगू||Dzongu|27.55|88.50|r
+डाडामंडी, थलनदी (पौड़ी)||Dadamandi, Pauri|29.85|78.62|e
+तंजावुर||Thanjavur|10.79|79.14|e
+तामेंगलोंग क्षेत्र||Tamenglong region|24.98|93.50|r
+तीस्ता घाटी||Teesta valley|27.00|88.43|r
+तुळुनाडु||Tulu Nadu|12.95|75.05|r
+दक्कन|||||s
+दक्षिण कन्नड़||Dakshina Kannada|12.87|74.95|r
+दक्षिण कन्नड़, उडुपी||Dakshina Kannada, Udupi|13.10|74.90|r
+दक्षिण गुजरात||South Gujarat|20.75|73.40|r
+पल्लशेना, पालक्काड||Pallassana, Palakkad|10.64|76.65|e
+पुणे||Pune|18.52|73.86|e
+पुरानी दिल्ली, लखनऊ||Old Delhi, Lucknow|28.656|77.23|e
+पूर्वी खासी पहाड़ियाँ||East Khasi Hills|25.40|91.75|r
+प्राचीन मगध||Ancient Magadha|25.05|85.42|r
+फ़तेहपुर सीकरी||Fatehpur Sikri|27.095|77.67|e
+बिष्णुपुर||Bishnupur|23.07|87.32|e
+बीकानेर, जैसलमेर||Bikaner, Jaisalmer|28.02|73.31|e
+बैहर, बालाघाट||Baihar, Balaghat|22.10|80.55|e
+ब्रह्मपुर||Brahmapur|19.31|84.79|e
+भील अंचल||Bhil region (Jhabua)|22.77|74.59|r
+मथुरा||Mathura|27.49|77.67|r
+मदुरै||Madurai|9.92|78.12|e
+मलबार||Malabar|11.40|75.85|r
+महाराष्ट्र|||||s
+माओ क्षेत्र||Mao region|25.50|94.13|r
+मालवा, पंजाब||Malwa, Punjab|30.30|75.40|r
+माशेल||Marcel, Goa|15.52|73.96|e
+मुल्लै क्षेत्र|||||s
+रंगघर, शिवसागर||Rang Ghar, Sivasagar|26.967|94.62|e
+रघुराजपुर, पुरी||Raghurajpur, Puri|19.89|85.83|e
+लेह||Leh|34.16|77.58|e
+लेह, द्रास, चुशोत||Leh, Dras, Chushot|34.43|75.76|e
+शिमला, सिरमौर, सोलन||Shimla, Sirmaur, Solan|30.90|77.20|r
+शिलांग||Shillong|25.57|91.88|e
+शिवसागर||Sivasagar|26.98|94.63|e
+साल्सेत||Salcete|15.25|74.02|r
+सावंतवाड़ी, बिष्णुपुर, निर्मल||Sawantwadi, Bishnupur, Nirmal|15.90|73.82|e
+सिलचर||Silchar|24.83|92.78|e
+सुकिंदा (जाजपुर)||Sukinda, Jajpur|20.96|85.92|e
+सेलम||Salem|11.66|78.15|e
+हरेली पर्व|||||s
+हाजो||Hajo|26.25|91.52|e
+हावेरी||Haveri|14.79|75.40|e
+हो आदिवासी क्षेत्र||Ho region, West Singhbhum|22.55|85.80|r
