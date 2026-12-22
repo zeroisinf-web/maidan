@@ -1,10 +1,11 @@
-import {h,s,$,L,LANG,D,CAT,cat,marble,nm,sn,item,toast,stat,STAT} from './core.js';
+import {h,s,$,L,LANG,D,CAT,cat,nm,sn,item,toast,stat,STAT} from './core.js';
 import {srcLine} from './pages.js';
 import {openSuggest} from './suggest.js';
 import {HOW,CATHOW,OWN} from './how.js';
 import {wear,cloth} from './cloth.js';
 import {scene} from './folk.js';
 import {earn} from './quilt.js';
+import {snd,petals,mute} from './fun.js';
 export const own=g=>g.s[0]==='IN'?'IN':g.s[0];
 const CONF={A:['पक्का','Firm'],B:['ठीक-ठाक','Fair'],C:['कच्चा','Weak']};
 const FILE={hunt:'graph',war:'graph',tops:'spin',kite:'spin',wheel:'spin',react:'guess',school:'words',aksha:'guess'};
@@ -13,8 +14,7 @@ export const engine=e=>import(`./engines/${FILE[e]||e}.js`);
 function mini(g){
   const k=g.s.find(x=>x!=='IN'); if(!k){const c=D.map;return s('svg',{viewBox:`0 0 ${c.w} ${c.h}`,'aria-hidden':'true'},Object.values(c.states).map(x=>s('path',{d:x.d,fill:'#fffaf0',stroke:'#fffaf0','stroke-width':2})))}
   const x=D.st[k],[a,b,c,d]=x.b,p=Math.max(c-a,d-b)*.06+.3,pin=x.pins.find(q=>q[0]===g.x),W=c-a+2*p,H=d-b+2*p,u=Math.max(W/300,H/230),id='mm'+g.c;
-  return s('svg',{viewBox:`${a-p} ${b-p} ${W} ${H}`,role:'img','aria-label':sn(k)},s('defs',null,s('radialGradient',{id,cx:.34,cy:.28,r:.85},s('stop',{offset:0,'stop-color':'#fff'}),s('stop',{offset:.24,'stop-color':CAT[g.c][2]}),s('stop',{offset:1,'stop-color':CAT[g.c][2]}))),
-    s('path',{d:x.d,fill:'#fffaf0','stroke-linejoin':'round',opacity:.95}),pin?s('circle',{cx:pin[1],cy:pin[2],r:9*u,fill:`url(#${id})`,stroke:'#2a1a00','stroke-width':1.5*u}):null)}
+  return s('svg',{viewBox:`${a-p} ${b-p} ${W} ${H}`,role:'img','aria-label':sn(k)},s('path',{d:x.d,fill:'#fffaf0','stroke-linejoin':'round',opacity:pin?.4:.9}),pin?s('circle',{cx:pin[1],cy:pin[2],r:15*u,fill:'#ffc72c',stroke:'#2a1a00','stroke-width':4*u}):null)}
 export function rulesOf(g,m){ if(!g.g)return null; const{e,v,p}=parse(g.g); return m?.rules?.(v,p,e)}
 const steps=a=>h('ol',{class:'steps'},a.map(t=>h('li',null,t)));
 function first(g){
@@ -22,7 +22,7 @@ function first(g){
   if(!a)return L('इस खेल का तारीख वाला पुराना लिखित ज़िक्र हमें अभी नहीं मिला। जो पता है वह नीचे के स्रोतों से है।','We have not yet found a dated early record of this game. What we know comes from the sources below.');
   return a.k==='ancient'?L(`सबसे पुराना ज़िक्र जो हमें मिला: ${a.t}।`,`Earliest mention we found: ${a.t}.`):a.y<1985?L(`सबसे पुराना लिखित ज़िक्र जो हमें मिला, ${a.y} का है: ${a.t}।`,`The earliest written record we found is from ${a.y}: ${a.t}.`):L(`हमें इसका लिखित ज़िक्र ${a.y} के स्रोत में मिला: ${a.t}। खेल इससे पुराना हो सकता है, पर उसका सबूत अभी नहीं मिला।`,`We found it recorded in a ${a.y} source: ${a.t}. The game may well be older, but we have no proof yet.`)}
 export async function history(main,g){
-  wear(own(g)); const cl=cloth(own(g));
+  wear(own(g));
   const {e}=g.g?parse(g.g):{}, how=g.i in OWN?OWN[g.i]:(e&&(HOW[g.g.split('?')[0]]||HOW[e]))||(g.p==='S'||g.p==='D'?CATHOW[g.c]:null);
   const st=g.s.filter(x=>x!=='IN'),home=g.pl?L(g.pl[0],g.pl[1])+', '+sn(g.s[0]):st.length?sn(st[0]):null;
   const story=[]; if(g.t)story.push(...L(g.t[0],g.t[1]).split('¶').map(t=>h('p',null,t)));
@@ -33,9 +33,9 @@ export async function history(main,g){
   const near=D.games.filter(x=>x!==g&&x.c===g.c&&x.g&&x.s[0]===g.s[0]).slice(0,5);
   main.replaceChildren(h('article',{class:'page'},h('header',{class:'hero'},h('div',{class:'wrap'},h('div',{class:'ht'},
       h('a',{class:'back',href:st[0]?'#/s/'+st[0]:'#/'},'← ',st[0]?sn(st[0]):L('नक्शा','Map')),h('h1',null,nm(g)),h('p',{class:'en'},L(g.e,g.h)),
-      h('div',{class:'tags'},h('span',null,cat(g.c)),g.s.slice(0,8).map(k=>k==='IN'?h('span',null,sn(k)):h('a',{href:'#/s/'+k},sn(k))),g.s.length>8?h('span',null,'+'+(g.s.length-8)):null),
+      h('div',{class:'where'},h('div',{class:'mini'},mini(g)),h('p',null,h('b',null,home||sn('IN')),h('small',null,cat(g.c),st.length>1?[L('; ये भी: ','; also '),st.slice(1,7).map((k,i)=>[i?', ':'',h('a',{href:'#/s/'+k},sn(k))]),st.length>7?L(` और ${st.length-7}`,` and ${st.length-7} more`):'']:null))),
       h('div',{class:'playbar'},g.g?h('a',{class:'cta',href:`#/g/${g.i}/play`},L('खेल शुरू करें','Start playing')):null,kitOK?h('a',{class:g.g?'line':'cta',href:`#/g/${g.i}/kit`},L('मैदान सहायक','Field helper')):null)),
-      h('div',{class:'pic'},scene(g),h('div',{class:'cap'},h('span',null,L('कपड़ा: ','Cloth: ')+L(...cl.n)),h('div',{class:'mini'},mini(g)))))),
+      scene(g))),
     h('div',{class:'wrap cols'},h('div',null,
       h('section',null,h('h2',null,L('इतिहास','History')),story),
       g.n?h('section',null,h('h2',null,L('यह खेल क्या है','What it is')),h('p',null,g.n,LANG.v==='en'?h('small',null,' (in Hindi)'):null)):null,
@@ -54,16 +54,16 @@ function grain(){let n=11;const r=()=>(n=(n*16807)%2147483647)/2147483647,lines=
 export async function play(main,g,live=()=>true){
   if(!g.g)return void(location.hash='#/g/'+g.i); const {e,v,p}=parse(g.g),m=await engine(e); if(!live())return; wear(own(g)); let end,mode,level=1,done=0;
   const patch=()=>{if(!done){done=1;clearTimeout(tm);earn(g)}},begin=()=>{tm??=setTimeout(patch,30000)};let tm; // पहली छुअन के बाद आधा मिनट खेला, या बाज़ी जीती
-  const modes=m.modes?.(v,p,e)||['solo']; mode=modes[0]; const stage=h('div',{class:'stage',onpointerdown:begin,onkeydown:begin}),M={ai:L("कंप्यूटर से","vs computer"),two:L("दो खिलाड़ी","Two players"),four:L("चार खिलाड़ी","Four players"),solo:""},r=m.rules?.(v,p,e);
+  const modes=m.modes?.(v,p,e)||['solo']; mode=modes[0]; const stage=h('div',{class:'stage',onpointerdown:e=>{begin();if(e.target.closest('.bd,.ctl button,.stage button'))snd('tok',own(g))},onkeydown:begin}),M={ai:L("कंप्यूटर से","vs computer"),two:L("दो खिलाड़ी","Two players"),four:L("चार खिलाड़ी","Four players"),solo:""},r=m.rules?.(v,p,e);
   const start=()=>{end?.();const msg=h('p',{class:'msg',role:'status','aria-live':'polite'}),sc=h('div',{class:'score'}),body=h('div',{style:'width:100%;display:flex;flex-direction:column;align-items:center;gap:12px'}),dead={v:false};
     stage.replaceChildren(sc,msg,body,...(r?[h('details',{class:'rules',open:true},h('summary',null,L('नियम','Rules')),steps(L(...r)))]:[]));
-    const c={stage:body,v,p,g,e,mode,level,msg:(t,w)=>{if(dead.v)return;msg.textContent=t;msg.classList.toggle('win',!!w);if(w)patch()},score:a=>!dead.v&&sc.replaceChildren(...a.map(([t,x,on])=>h('span',{class:on?'on':''},t,x==null?null:h('b',null,String(x))))),restart:start};
+    const c={stage:body,v,p,g,e,mode,level,msg:(t,w,won)=>{if(dead.v)return;msg.textContent=t;msg.classList.toggle('win',!!w);if(w)patch();if(won!=null){snd(won?'win':'lose',own(g));if(won)petals(body.querySelector('.mat')||body)}else if(w)snd('good',own(g))},score:a=>!dead.v&&sc.replaceChildren(...a.map(([t,x,on])=>h('span',{class:on?'on':''},t,x==null?null:h('b',null,String(x))))),restart:start};
     const d=m.default(c); end=()=>{dead.v=true;d?.();end=null}};
   main.replaceChildren(h('div',{class:'arena'},grain(),h('div',{class:'abar'},h('a',{class:'back',href:'#/g/'+g.i,'aria-label':L('इतिहास पर लौटें','Back to history')},'← ',L('इतिहास','History')),h('h1',null,nm(g)),
     modes.length>1?h('select',{'aria-label':L('किसके साथ','Opponent'),onchange:x=>{mode=x.target.value;start()}},modes.map(x=>h('option',{value:x},M[x]))):null,
     (modes.includes('ai')&&m.levels!==false)||m.levels?h('select',{'aria-label':L('कठिनाई','Difficulty'),onchange:x=>{level=+x.target.value;start()}},[[0,L('आसान','Easy')],[1,L('मध्यम','Medium')],[2,L('कठिन','Hard')]].map(([a,b])=>h('option',{value:a,selected:a===1},b))):null,
     m.printable?.(v,e)?h('button',{class:'ghost',onclick:()=>print()},L('बोर्ड छापें','Print board')):null,
-    h('button',{class:'ghost',onclick:start},L('नया खेल','New game'))),stage)); start(); return()=>{clearTimeout(tm);end?.()}}
+    h('button',{class:'ghost',onclick:start},L('नया खेल','New game')),mute()),stage)); start(); return()=>{clearTimeout(tm);end?.()}}
 // मैदान सहायक: टीम, टॉस, घड़ी, अंक
 export function kit(main,g){
   let t=0,run=0,iv; const T=h('div',{class:'num'},'00:00'),fmt=()=>{T.textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};

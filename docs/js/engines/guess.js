@@ -22,7 +22,7 @@ const RU={
 export const rules=v=>RU[v]?.map(t=>t.split('|'));
 export const _ids=Object.keys(RU);
 export default function(c){let dead=false,T=[],raf;const X={c,wait:(f,ms)=>T.push(setTimeout(()=>!dead&&f(),ms)),box:h('div',{style:'width:100%;max-width:760px;display:flex;flex-direction:column;gap:18px;align-items:center'}),loop:f=>{let l=0;const g=t=>{if(dead)return;const dt=Math.min(.05,l?(t-l)/1000:0);l=t;if(f(dt)!==false)raf=requestAnimationFrame(g)};cancelAnimationFrame(raf);raf=requestAnimationFrame(g)},key:f=>{const k=e=>{if(!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!e.repeat)f(e)};addEventListener('keydown',k);X.off=()=>removeEventListener('keydown',k)}};
-  X.end=(m,w)=>{c.msg(m,w);X.box.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')))};c.stage.append(X.box);G[c.v](X,c);return()=>{dead=true;T.forEach(clearTimeout);cancelAnimationFrame(raf);X.off?.()}}
+  X.end=(m,w)=>{c.msg(m,w,!!w);X.box.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')))};c.stage.append(X.box);G[c.v](X,c);return()=>{dead=true;T.forEach(clearTimeout);cancelAnimationFrame(raf);X.off?.()}}
 const B=(t,f,cl='line big')=>h('button',{class:cl,style:'min-height:58px;font-size:20px',onclick:f},t),row=(...a)=>h('div',{style:'display:flex;flex-wrap:wrap;gap:10px;justify-content:center'},a);
 const svg=(w,H,...k)=>s('svg',{class:'bd',viewBox:`0 0 ${w} ${H}`,style:'width:100%;max-width:700px;background:var(--clay);border-radius:var(--r)'},...k);
 const SK=['#8a4f2b','#a8683d','#7a4426','#b97a4c','#94572f','#6e3c20'],CO=['#ffc72c','#2b6fe3','#2f9e44','#e07b00','#8a4fd0','#c23a85','#0f8f8f','#e23b2e'];

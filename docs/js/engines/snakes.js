@@ -16,6 +16,6 @@ export default function(c){const np=c.mode==='four'?4:2,p=Array(np).fill(0),u=10
   const next=m=>{if(end)return;c.msg((m?m+' ':'')+(hum()?L(nm(t)+': पासा फेंकें',nm(t)+': throw'):L('कंप्यूटर की बारी','Computer’s turn')));draw();if(!hum())tm=setTimeout(roll,calm.matches?30:800)};
   function roll(){if(busy||end||dead)return;busy=true;const r=1+Math.random()*6|0;d.textContent=r;draw();let k=r;if(p[t]+r>72)k=0;(function go(){if(dead)return;if(k-->0){p[t]++;draw();tm=setTimeout(go,calm.matches?0:150);return}
     const n=p[t],j=UP[n]||DN[n];let m='';if(j){m=UP[n]?L(`${NM[n][0]} की सीढ़ी! ${n} से ${j}.`,`The ladder of ${NM[n][1]}! ${n} to ${j}.`):L(`${NM[n][0]} का साँप! ${n} से ${j}.`,`The snake of ${NM[n][1]}! ${n} to ${j}.`);p[t]=j}busy=false;
-    if(p[t]===68){end=true;draw();return c.msg(L(`${nm(t)} वैकुंठ पहुँच गए!`,`${nm(t)} reached Vaikuntha!`),true)}if(r!==6)t=(t+1)%np;next(m)})()}
+    if(p[t]===68){end=true;draw();return c.msg(L(`${nm(t)} वैकुंठ पहुँच गए!`,`${nm(t)} reached Vaikuntha!`),true,c.mode!=='ai'||!t)}if(r!==6)t=(t+1)%np;next(m)})()}
   next();return()=>{dead=1;clearTimeout(tm)}}
 export const levels=false;

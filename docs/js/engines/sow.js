@@ -31,7 +31,7 @@ export default function(c){const G=setup(c.v),R=G.c,ai=c.mode==='ai';let S=G.S,d
       if(can)g.append(s('circle',{cx:px,cy:py,r:46,fill:'transparent',style:'cursor:pointer',tabindex:0,role:'button','aria-label':L(`गड्ढा ${i+1}, ${x} बीज`,`Pit ${i+1}, ${x} seeds`),onclick:()=>go(i),onkeydown:e=>{if(e.key==='Enter')go(i)}}))});
     c.score([0,1].map(t=>[N(t),sc[t],S.t===t&&w==null]))};
   const go=m=>{if(busy||dead)return;const log=[],T=S.t,before=S.s[T];const Nx=G.play(S,m,log);busy=true;c.msg(L('बीज बोए जा रहे हैं…','Sowing…'));let k=0;const sp=calm.matches?0:Math.max(45,Math.min(190,5200/log.length));const tick=()=>{if(dead)return;const f=log[k++];if(!f||!sp){busy=false;S=Nx;turn(Nx.s[T]-before,T);return}draw(f.b,f.s,f.at,f.cap);tm=setTimeout(tick,f.cap?sp*3:sp)};tick()};
-  const turn=(got,T)=>{const w=G.over(S);draw(S.b,w==null?S.s:G.fin,-1);if(w!=null)return c.msg(w===2?L('बराबरी','Draw'):L(`${N(w)} जीत गए! ${G.fin[w]} बीज`,`${N(w)} won with ${G.fin[w]} seeds`),true);const pre=got?L(`${N(T)}: ${got} बीज मिले। `,`${N(T)} won ${got} seeds. `):'';
+  const turn=(got,T)=>{const w=G.over(S);draw(S.b,w==null?S.s:G.fin,-1);if(w!=null)return c.msg(w===2?L('बराबरी','Draw'):L(`${N(w)} जीत गए! ${G.fin[w]} बीज`,`${N(w)} won with ${G.fin[w]} seeds`),true,w!==2&&(!ai||!w));const pre=got?L(`${N(T)}: ${got} बीज मिले। `,`${N(T)} won ${got} seeds. `):'';
     if(ai&&S.t){c.msg(pre+L('कंप्यूटर की बारी','Computer’s turn'));tm=setTimeout(()=>!dead&&go(think(G,S,c.level)),calm.matches?50:800)}else c.msg(pre+(G.moves(S).length===1&&R.forced?L('यह गड्ढा उठाना है','You must lift this pit'):L(N(S.t)+': कोई गड्ढा चुनें',N(S.t)+': choose a pit')))};
   turn(0,0);return()=>{dead=1;clearTimeout(tm)}}
 export const _ids=Object.keys(V);

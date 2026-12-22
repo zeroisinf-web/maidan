@@ -29,7 +29,7 @@ export default function(c){const G=setup(c.v),{P,lines}=G.B,ai=c.mode==='ai';let
       const hot=tgt?tgt.includes(i):mv.some(m=>m[0]===sel&&m[1]===i);if(hot)g.append(s('circle',{cx:x,cy:y,r:tgt?32:15,fill:tgt?'none':'#ffc72c',stroke:tgt?'#ffc72c':'#2a1a00','stroke-width':tgt?7:2}));if(i===sel&&sel>=0)g.append(s('circle',{cx:x,cy:y,r:32,fill:'none',stroke:'#ffc72c','stroke-width':6}));
       const can=hot||(!tgt&&mv.some(m=>m[0]===i));g.append(s('circle',{cx:x,cy:y,r:38,fill:'transparent',style:can?'cursor:pointer':'',tabindex:can?0:null,role:can?'button':null,'aria-label':can?L('बिंदु ','Point ')+(i+1):null,onclick:()=>tap(i),onkeydown:e=>{if(e.key==='Enter'){tap(i)}}}))});
     c.score([0,1].map(t=>[nm(t),[...S.b].filter(x=>x===(t?-1:1)).length+(S.h[t]?' + '+S.h[t]:''),S.t===t&&w==null]));
-    if(w!=null)return c.msg(w===2?L('बराबरी','Draw'):L(nm(w)+' की जीत!',nm(w)+' wins!'),true);
+    if(w!=null)return c.msg(w===2?L('बराबरी','Draw'):L(nm(w)+' की जीत!',nm(w)+' wins!'),true,w!==2&&(!ai||!w));
     c.msg(!hum()?L('कंप्यूटर सोच रहा है…','The computer is thinking…'):pend?L('तीन मिल गईं! विरोधी की एक गोटी उठाइए','Three in a row! Remove an enemy piece'):S.h[S.t]?L(nm(S.t)+' गोटी रखें',nm(S.t)+' places a piece'):L(nm(S.t)+' की चाल',nm(S.t)+' to move'));
     if(!hum()){clearTimeout(tm);tm=setTimeout(()=>{if(dead)return;S=G.play(S,think(G,S,c.level));draw()},calm.matches?50:350)}};
   const tap=i=>{if(!hum()||G.over(S)!=null)return;const mv=G.moves(S);if(pend){const m=mv.find(m=>m[0]===pend[0]&&m[1]===pend[1]&&m[2]===i);if(m){S=G.play(S,m);pend=null;sel=-1;draw()}return}

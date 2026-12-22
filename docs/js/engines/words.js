@@ -35,7 +35,7 @@ const RD=[['एक थाल मोती से भरा, सबके सि�
  ['एक पैर पर खड़ी, सिर पर छतरी बड़ी; बारिश में निकले।','Stands on one leg with a big umbrella on its head; comes out in the rains.',['कुकुरमुत्ता','Mushroom'],['बगुला','Heron'],['नारियल','Coconut tree'],['छाता','Umbrella'],['खाने वाला भी होता है','Some are eaten']],
  ['बिना पंख उड़ती फिरूँ, डोर से बँधी; डोर कटे तो लूटी जाऊँ।','I fly without wings, tied to a string; cut the string and people chase me.',['पतंग','Kite'],['तितली','Butterfly'],['गुब्बारा','Balloon'],['चिड़िया','Bird'],['मकर संक्रांति','Think of January']]];
 export default function(c){let dead=false,T=[],un;const wait=(f,ms)=>T.push(setTimeout(()=>!dead&&f(),ms)),box=h('div',{style:'width:100%;max-width:700px;display:flex;flex-direction:column;gap:16px;align-items:center'});if(c.v!=='pen')c.stage.append(box);
-  const X={wait,box,iv:f=>{const i=setInterval(()=>dead?clearInterval(i):f(),1000);T.push(i);return i},end:(m,w)=>{c.msg(m,w);box.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')))}};un=G[c.v](X,c);return()=>{dead=true;T.forEach(t=>{clearTimeout(t);clearInterval(t)});un?.()}}
+  const X={wait,box,iv:f=>{const i=setInterval(()=>dead?clearInterval(i):f(),1000);T.push(i);return i},end:(m,w)=>{c.msg(m,w,!!w);box.append(h('button',{class:'cta',onclick:c.restart},L('फिर से खेलें','Play again')))}};un=G[c.v](X,c);return()=>{dead=true;T.forEach(t=>{clearTimeout(t);clearInterval(t)});un?.()}}
 const inp='font:600 24px Mukta;padding:12px 16px;border-radius:14px;border:3px solid #ffc72c;background:#fffdf6;color:#1b1206;width:100%;min-width:0';
 const card=(...k)=>h('div',{style:'background:#fffdf6;color:#1b1206;border-radius:18px;padding:22px;width:100%;text-align:center'},...k);
 const G={

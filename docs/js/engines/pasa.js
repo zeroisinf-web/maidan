@@ -16,7 +16,7 @@ export default function(c){const G=setup();let S=G.S,q=[],sel=null,phase='roll',
       g.append(s('rect',{x:x-38,y:top?10:H-290,width:76,height:280,fill:'transparent',style:can?'cursor:pointer':'',tabindex:can?0:null,role:can?'button':null,'aria-label':can?L('घर ','Space ')+(k+1)+', '+n:null,onclick:()=>tap(k),onkeydown:e=>{if(e.key==='Enter')tap(k)}}))}
     [0,1].forEach(t=>{for(let j=0;j<S.bar[t];j++)g.append(s('circle',{cx:W/2,cy:t?H/2-20-j*30:H/2+20+j*30,r:22,fill:t?'#22211f':'#fffdf7',stroke:'#ffc72c','stroke-width':4}))});
     c.score([0,1].map(t=>[nm(t)+' '+L('निकलीं','off'),S.off[t]+'/15',S.t===t&&w==null]));dd.replaceChildren(...q.map(d=>h('span',{style:'font-size:22px;background:#fffdf6;color:#1b1206'},String(d))),dst.has(24)?h('button',{class:'cta',onclick:()=>tap(24)},L('बाहर निकालें','Take off')):'');btn.disabled=phase!=='roll'||!hum()||w!=null;
-    if(w!=null){phase='end';c.msg(L(nm(w)+' की जीत!',nm(w)+' won!'),true)}return w};
+    if(w!=null){phase='end';c.msg(L(nm(w)+' की जीत!',nm(w)+' won!'),true,!ai||!w)}return w};
   const tap=k=>{const mv=q.flatMap(d=>G.moves(S,d)),m=mv.find(m=>m[0]===sel&&m[1]===k);if(m)return act(m);if(mv.some(m=>m[0]===k)){sel=k;draw()}};
   const act=m=>{q.splice(q.indexOf(m[2]),1);S=G.play(S,m);sel=null;if(draw()==null)cont()};
   const cont=()=>{if(q.some(d=>G.moves(S,d).length)){phase='move';if(S.bar[S.t])sel=-1;draw();c.msg(S.bar[S.t]?L('पहले कटी गोटी उतारें','Bring in the hit piece first'):L('गोटी चुनें','Choose a piece'));return}const st=q.length;q=[];S={...S,t:1-S.t};phase='roll';sel=null;draw();turn(st?L('चाल नहीं बनी। ','No move. '):'')};

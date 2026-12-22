@@ -1,0 +1,7 @@
+// साझा करने की तस्वीर और चिह्न बनाओ: python3 -m http.server 8123 -d docs चलाकर, node tools/og.js
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),D=__dirname+'/../docs/';
+ const p=await b.newPage({viewport:{width:1200,height:630}});await p.emulateMedia({reducedMotion:'reduce'});await p.goto('http://localhost:8123/#/');await p.waitForSelector('.st');
+ await p.addStyleTag({content:`#top,.side,.names{display:none!important}.home{display:block!important;height:630px!important}.field{position:absolute!important;inset:0}.field svg.map{left:auto!important;right:20px!important;top:15px!important;width:640px!important;height:600px!important}.head{left:70px!important;top:150px!important;max-width:560px!important}.head h1{font-size:74px!important;max-width:none!important}.head p{font-size:32px!important;max-width:none!important;margin-top:22px!important}`});
+ await p.evaluate(()=>{const s=document.querySelector('svg.map');s.setAttribute('preserveAspectRatio','xMidYMid meet');document.querySelector('.head p').insertAdjacentHTML('afterend','<p style="font-weight:600;margin-top:60px!important">pigsfield.com/maidan</p>')});
+ await p.locator('[data-k=GJ]').dispatchEvent('pointerover');await p.waitForTimeout(700);await p.screenshot({path:D+'og.png'});
+ for(const n of[180,512]){const q=await b.newPage({viewport:{width:n,height:n}});await q.goto('http://localhost:8123/icon.svg');await q.screenshot({path:D+`icon-${n}.png`})}await b.close()})()

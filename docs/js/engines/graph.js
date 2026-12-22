@@ -130,7 +130,7 @@ export default function(c){
   function tap(i){if(!human(S.turn)||G.over(S)!=null)return;const mv=G.moves(S,S.turn),m=mv.find(m=>(m[0]===sel||m[0]===-1)&&m[1]===i);if(m)return act(m);if(mv.some(m=>m[0]===i)){sel=sel===i&&S.cont<0?-1:i;draw()}}
   function step(){if(dead)return;const w=G.over(S);draw();pass.remove();undo.disabled=!hist.length;let a=0,d=0;S.b.forEach(x=>x>0?a+=x:x<0&&d++);
     c.score(hunt?[[L('बकरी','Goats'),a+S.hand,S.turn===0&&w==null],S.hand?[L('हाथ में','In hand'),S.hand]:null,[L('खाई गईं','Eaten'),S.cap+'/'+G.c.need,S.turn===1&&w==null]].filter(Boolean):[[name(0),a,S.turn===0&&w==null],[name(1),d,S.turn===1&&w==null]]);
-    if(w!=null)return c.msg(w===2?L('बराबरी: दोनों थक गए','Draw: neither side can break through'):hunt?(w?L('बाघ जीते!','The tigers win!'):L('बकरियों ने घेर लिया! बकरी जीती','Surrounded! The goats win')):L(name(w)+' की जीत!',name(w)+' wins!'),true);
+    if(w!=null)return c.msg(w===2?L('बराबरी: दोनों थक गए','Draw: neither side can break through'):hunt?(w?L('बाघ जीते!','The tigers win!'):L('बकरियों ने घेर लिया! बकरी जीती','Surrounded! The goats win')):L(name(w)+' की जीत!',name(w)+' wins!'),true,w!==2&&(!ai||w===me));
     if(human(S.turn)){if(S.cont>=0)btns.append(pass);c.msg(S.cont>=0?L('फिर कूद सकते हैं','You can jump again'):hunt&&S.turn===0&&S.hand?L('बकरी रखें','Place a goat'):hunt&&S.th?L('बाघ रखें','Place the tiger'):(ai?L('आपकी चाल: ','Your move: '):L('चाल: ','To move: '))+name(S.turn))}
     else{c.msg(L('कंप्यूटर सोच रहा है…','The computer is thinking…'));timer=setTimeout(()=>{if(!dead)act(think(G,S,c.level))},calm.matches?60:320)}}
   step();return()=>{dead=true;clearTimeout(timer)}}
