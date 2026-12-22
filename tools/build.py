@@ -115,6 +115,15 @@ for f in sorted(glob.glob('data/games/*.txt')):
 for nm in list(play)+list(hist):
     if nm not in seen: sys.exit('सूची में नहीं: '+nm)
 
+# ---------- असली खेल से फ़र्क़ ----------
+by={g['i']:g for g in games}
+for l in open('data/fit.txt',encoding='utf-8'):
+    l=l.strip()
+    if not l or l[0]=='#': continue
+    f=l.split(' | ')
+    if len(f)!=3 or not by.get(f[0],{}).get('g'): sys.exit('फ़र्क़: '+l[:80])
+    by[f[0]]['f']=f[1:]
+
 # ---------- हर राज्य में पिन ----------
 def spread(k,need,avoid):
     m=M[k]; big=m['big']; rings=m['rings'] if k in('AN','LD','PY','DN') else [big]
