@@ -1,0 +1,18 @@
+html,body{margin:0;background:#000!important;overflow:hidden}
+#st{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;font-family:Mukta;font-weight:800;color:#2b1016;--hot:#ffb81c}
+#st *{box-sizing:border-box}
+.sc,.fl{position:absolute;inset:0;overflow:hidden}.sc{display:none}
+.ab{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.c{transform-origin:50% 50%}
+.tx{position:absolute;line-height:1.12;letter-spacing:-.01em;white-space:nowrap}
+.w{display:inline-block;overflow:hidden;padding:.34em .08em .2em;margin:-.34em -.08em -.2em;vertical-align:top}.w>i{display:inline-block;font-style:normal;will-change:transform}
+.dd{position:absolute;inset:0;background:url(site/doodle.svg);background-size:900px;opacity:.1}
+.ph{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0}
+.ph .bz{position:absolute;inset:-13px;border-radius:60px;background:#160a0e;box-shadow:0 0 0 2px #4b3239,0 40px 80px #2b101650,0 12px 24px #2b101640}
+.ph .sr{position:absolute;inset:0;border-radius:47px;overflow:hidden;background:#f8edd6}.ph img{position:absolute;left:0;top:0;width:390px;height:844px;display:block}
+.dot{position:absolute;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#ffc72cd9;box-shadow:0 0 0 3px #fffaf0,0 6px 18px #2b101666}
+.cell{display:grid;place-items:center;border-radius:20%;color:#fffaf0}
+.tile{position:absolute;border-radius:26px;overflow:hidden;background:#8f1430;box-shadow:0 30px 60px #14050a70}.tile img{position:absolute;display:block}
+.chip{position:absolute;display:flex;align-items:center;gap:22px;height:104px;padding:0 44px 0 28px;border-radius:30px;background:#fffaf0;color:#2b1016;font-size:56px;white-space:nowrap}
+.chip svg{width:62px;height:62px}
+svg{overflow:visible}

@@ -1,0 +1,12 @@
+c/
+f/
+s/
+*.png
+mix.wav
+final.wav
+ev.json
+tts/out/
+tts/v/
+tts/ko/
+tts/cb/
+tts/wh/

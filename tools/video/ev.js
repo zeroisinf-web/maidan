@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();p.on('pageerror',e=>console.log(e.message));await p.goto('http://localhost:8140/index.html');await p.waitForFunction(()=>document.title==='ok');require('fs').writeFileSync(__dirname+'/ev.json',JSON.stringify(await p.evaluate(()=>({fx:FX,bnd:BND}))));await b.close()})()

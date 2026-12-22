@@ -1,0 +1,5 @@
+// node render.js हिस्सा कुल [fps] [से] [तक] : असली फ़्रेम f/ में
+const {chromium}=require('playwright'),fs=require('fs');const [k,n,fps=60,A=0,Z=1e9]=process.argv.slice(2).map(Number);
+(async()=>{const b=await chromium.launch({args:['--force-color-profile=srgb']});const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log('गड़बड़',e.message));await p.goto('http://localhost:8140/index.html');await p.waitForFunction(()=>document.title==='ok');const end=await p.evaluate(()=>END),N=Math.round(end*fps);const s=await p.context().newCDPSession(p);fs.mkdirSync(__dirname+'/f',{recursive:true});
+const a=Math.round(A*fps),z=Math.min(N,Math.round(Z*fps));let c=0;const t0=Date.now();for(let i=a+k;i<z;i+=n){await p.evaluate(t=>seek(t),i/fps);const{data}=await s.send('Page.captureScreenshot',{format:'jpeg',quality:96,optimizeForSpeed:true});fs.writeFileSync(`${__dirname}/f/${String(i).padStart(5,'0')}.jpg`,Buffer.from(data,'base64'));c++}
+console.log('हिस्सा',k,c,'फ़्रेम',Math.round((Date.now()-t0)/c),'ms प्रति फ़्रेम');await b.close()})()
