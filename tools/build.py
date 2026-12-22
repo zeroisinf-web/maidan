@@ -66,6 +66,41 @@ for k,ps in polys.items():
                 if q>best[0]: best=(q,x,y)
     M[k]=dict(d=d,b=[round(v,2) for v in bx],c=[round(best[1],2),round(best[2],2)],big=big,holes=holes,rings=rings)
 
+# ---------- हल्का नक्शा: पूरे भारत वाले दृश्य के लिए कम बिंदु। साझा सीमा दोनों राज्यों में एक जैसी रहती है ----------
+own=collections.defaultdict(set)
+for k in M:
+    for r in M[k]['rings']+M[k]['holes']:
+        for x,y in r: own[round(x,2),round(y,2)].add(k)
+span={k:max(m['b'][2]-m['b'][0],m['b'][3]-m['b'][1]) for k,m in M.items()}
+def thin(P,t):
+    if len(P)<3: return P
+    (ax,ay),(bx,by)=P[0],P[-1]; dx,dy=bx-ax,by-ay; L=math.hypot(dx,dy)
+    q=[abs((x-ax)*dy-(y-ay)*dx)/L if L else math.hypot(x-ax,y-ay) for x,y in P[1:-1]]; i=max(range(len(q)),key=q.__getitem__)
+    return [P[0],P[-1]] if q[i]<t else thin(P[:i+2],t)[:-1]+thin(P[i+1:],t)
+def light(ring,tol):
+    R=[(round(x,2),round(y,2)) for x,y in ring[:-1]]; m=len(R)
+    cut=[i for i in range(m) if own[R[i]]!=own[R[i-1]] or own[R[i]]!=own[R[(i+1)%m]]]
+    if len(cut)<2: a=R.index(min(R)); cut=sorted({a,max(range(m),key=lambda i:math.hypot(R[i][0]-R[a][0],R[i][1]-R[a][1]))})
+    out=[]
+    for a,z in zip(cut,cut[1:]+[cut[0]+m]):
+        arc=[R[i%m] for i in range(a,z+1)]; ks=set.intersection(*(own[q] for q in arc)); t=min(tol(k) for k in ks); fl=arc[0]>arc[-1]
+        if fl: arc=arc[::-1]
+        arc=thin(arc,t); out+=(arc[::-1] if fl else arc)[:-1]
+    return out
+def path(rings,dec): # छोटे अक्षर वाले पथ: हर बिंदु पिछले से दूरी में, इसलिए आधा वज़न
+    f=10**dec; g=lambda v:('%g'%(v/f)); d=''
+    for r in rings:
+        q=[(round(x*f),round(y*f)) for x,y in r]; q=[c for i,c in enumerate(q) if c!=q[i-1]]
+        if len(q)<3: continue
+        d+=f'M{g(q[0][0])} {g(q[0][1])}l'+' '.join(f'{g(c[0]-a[0])} {g(c[1]-a[1])}' for a,c in zip(q,q[1:]))+'z'
+    return d
+small={'CH','LD','DN','PY','DL','SK','GA'}; shapes={}
+for k,m in M.items():
+    al=m['rings']+m['holes']; shapes[k]=path([r[:-1] for r in al],2 if k in small else 1)
+    keep=[r for r in al if k in ('AN','LD','PY','DN') or abs(area(r))>.25 or r is m['big']]
+    m['lite']=path([light(r,lambda k:min(.5,span[k]/250)) for r in keep],1)
+boot=''.join(path([light(r,lambda k:3) for r in m['rings'] if abs(area(r))>40],0) for m in M.values())
+
 # ---------- खेल ----------
 places={r[0]:dict(hi=r[1] or r[0],en=r[2] or r[0],ll=(float(r[3]),float(r[4])) if r[3] else None,lv=r[5]) for r in rows('data/places.txt')}
 srcs={r[0]:dict(t=r[1],y=int(r[2]) if r[2] else 0,k=r[3],u=r[4]) for r in rows('data/sources.txt')}
@@ -200,12 +235,22 @@ for k,s in states.items():
     for nm in [s['famous']]+s['also']:
         if nm not in seen: sys.exit(f'{k}: मशहूर खेल सूची में नहीं {nm}')
     s['f']=seen[s.pop('famous')]; s['also']=[seen[x] for x in s['also']]
-    m=M[k]; s.update(d=m['d'],b=m['b'],c=m['c'],**view[k])
-json.dump(dict(w=W,h=round(H,1),rip=json.load(open('tools/geo/ripples.json')),states=states),open(f'{OUT}/map.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
-json.dump(dict(games=games,src=srcs,date=SEARCH_DATE,excluded=[r[:2] for r in rows('data/excluded.txt')]),open(f'{OUT}/games.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+    m=M[k]; view[k].update(f=s.pop('f'),also=s.pop('also')); g=games[view[k]['f']]
+    s.update(d=m['lite'],b=m['b'],c=m['c'],np=len(view[k]['pins']),fg={x:g[x] for x in 'ihecg' if x in g})
+# तीन किस्तें: पहले सिर्फ़ नक्शा (तुरंत दिखे), फिर खेल और राज्यों की बारीक सीमाएँ, फिर इतिहास
+def put(f,o): json.dump(o,open(f'{OUT}/{f}.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+put('map',dict(w=W,h=round(H,1),n=len(games),pl=sum('g' in g for g in games),states=states,day=[{x:g[x] for x in 'ihecg'} for g in games if g['s'][0]=='IN' and 'g' in g]))
+put('shapes',shapes)
+put('story',{g['i']:{x:g.pop(x) for x in 'tf' if x in g} for g in games if 't' in g or 'f' in g})
+put('games',dict(games=games,st=view,src=srcs,date=SEARCH_DATE,excluded=[r[:2] for r in rows('data/excluded.txt')]))
+# खुलते ही दिखने वाली ख़ाली गुदड़ी, सीधे पन्ने में
+q=open('docs/index.html',encoding='utf-8').read(); q2=re.sub(r'(<path id="ind" d=")[^"]*',lambda m:m.group(1)+boot,q)
+if q2!=q: open('docs/index.html','w',encoding='utf-8').write(q2)
 
 # ---------- रिपोर्ट ----------
 mx=collections.Counter((s,g['c']) for g in games for s in g['s'])
 empty=[(s,c) for s in states for c in range(1,11) if not mx[s,c]]
 print('खेल',len(games),'| खेलने लायक',sum('g' in g for g in games),'| इतिहास लिखा',len(hist),'| खाली खाने',len(empty),'/ 360')
-print('आकार KB: games',os.path.getsize(f'{OUT}/games.json')//1024,'map',os.path.getsize(f'{OUT}/map.json')//1024)
+import gzip
+print('आकार KB (दबाकर):',{f:len(gzip.compress(open(f'{OUT}/{f}.json','rb').read(),9))//1024 for f in('map','games','shapes','story')},'खाका',len(boot))
+import subprocess; subprocess.run([sys.executable,'tools/stamp.py'],check=True)
