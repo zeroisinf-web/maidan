@@ -1,9 +1,9 @@
-import {h,$,L,D,LANG,setLang,load,find,item,nm,sn,toast,bySlug,cat,CAT,nf} from './core.js';
+import {h,$,L,D,LANG,setLang,load,find,item,nm,sn,toast,bySlug,cat,CAT,marble,nf} from './core.js';
 import home from './home.js';
 import {openSuggest,suggestions} from './suggest.js';
 import {wear} from './cloth.js';
 const main=$('#main'); let off,lastHash='',seq=0,ready=false;
-function chrome(){document.documentElement.lang=LANG.v; $('#lang').textContent=L('EN','हिं'); $('#lang').setAttribute('aria-label',L('Switch to English','हिंदी में बदलें')); $('#suggest .tx').textContent=L('खेल सुझाएँ','Suggest game'); $('#q').placeholder=L('खेल खोजें: किसी भी भाषा में','Search games in any language'); $('.logo b').textContent=L('मैदान','Maidan')}
+function chrome(){document.documentElement.lang=LANG.v; $('#lang').textContent=L('EN','हिं'); $('#lang').setAttribute('aria-label',L('Switch to English','हिंदी में बदलें')); $('#suggest .tx').textContent=L('खेल सुझाएँ','Suggest game'); $('#q').placeholder=L('खेल खोजें: किसी भी भाषा में','Search games in any language')}
 async function route(){
   if(!ready)return; // डेटा आने से पहले कुछ नहीं खुलता; आते ही मौजूदा पन्ना खुलेगा
   const p=decodeURIComponent(location.hash.slice(2)).split('/'); if(typeof off==='function')off(); off=null; const my=++seq,live=()=>my===seq; const same=location.hash===lastHash; lastHash=location.hash;
@@ -25,7 +25,7 @@ function all(q){
   const ttl=h('h1',{style:'font-size:36px'}),chips=h('div',{class:'chips',style:'margin-top:10px'}),list=h('ul',{class:'ls'}),more=h('button',{class:'line',style:'margin:16px auto;display:none',onclick:()=>{n+=120;draw()}}); let n=120;
   const draw=()=>{let g=q?find(q,400):D.games.slice().sort((a,b)=>nm(a).localeCompare(nm(b),LANG.v)); if(c)g=g.filter(x=>x.c===c);
     ttl.textContent=q?L(`"${q}" के लिए ${nf(g.length)} खेल`,`${nf(g.length)} games for “${q}”`):L(`सारे ${nf(g.length)} खेल`,`All ${nf(g.length)} games`);
-    chips.replaceChildren(...CAT.map((x,i)=>x&&h('button',{'aria-pressed':String(c===i),onclick:()=>{c=c===i?0:i;n=120;draw()}},cat(i))).filter(Boolean));
+    chips.replaceChildren(...CAT.map((x,i)=>x&&h('button',{'aria-pressed':String(c===i),onclick:()=>{c=c===i?0:i;n=120;draw()}},marble(i),cat(i))).filter(Boolean));
     list.replaceChildren(...(g.length?g.slice(0,n).map(x=>h('li',null,item(x))):[h('li',{style:'padding:20px 0'},h('p',null,L('यह खेल हमारी सूची में नहीं है। आप जानते हैं तो बताइए।','This game is not on our list. If you know it, tell us.')),h('button',{class:'cta',onclick:()=>openSuggest({name:q})},L('यह खेल सुझाएँ','Suggest this game')))]));
     more.style.display=g.length>n?'flex':'none';more.textContent=L(`और दिखाएँ (${nf(g.length-n)} बाक़ी)`,`Show more (${nf(g.length-n)} left)`)};
   w.append(ttl,chips,list,more);draw();main.replaceChildren(box)}

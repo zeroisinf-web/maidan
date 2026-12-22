@@ -119,37 +119,43 @@ cards:naqsh = Naqsh
 cards:rummy = Indian Rummy ; Open Rummy (Rajasthan) ; Fish (Bengal Rummy) ; Marriage (Card game)
 cards:bid28 = Twenty-eight (28) ; Twenty-nine (29) ; 304 (Three nought four) ; Fifty-six (56)
 # --- छूना-पकड़ना ---
-chase:tag = Pakdam-Pakdai (Tag) ; Surr ; Champo ; Chor-Sipahi ; Dongal Ata ; Hau Khel ; Lakkar Kath ; Bichhu Katta ; Amrit Brichh ; Bechhu Aata ; Chalak Chalanu ; Duka Dukaual ; Jhabar ; Odiyadal ; Tar Lotoknga ; Chhampa Daud ; Muria Chase Game ; Altanal Samti ; Hinam Turnam ; Urli Burli ; Hole Taso Dukanaram ; Ao Cow Catching ; Purampokku ; Kaya Pazhama
-chase:safe?s=stones = Nadi-Parvat ; Nalugu Rallu Aata ; Jethol-kala ; Mankada Kumbhira ; Lokhandpani
-chase:safe?s=pillars = Char Khamb (Four Pillars) ; Khambyani ; Naku Kallu Aata ; Upperuppa Aata
+chase:tag = Pakdam-Pakdai (Tag) ; Chor-Sipahi ; Dongal Ata ; Hau Khel ; Lakkar Kath ; Bichhu Katta ; Amrit Brichh ; Bechhu Aata ; Jhabar ; Odiyadal ; Tar Lotoknga ; Muria Chase Game ; Altanal Samti ; Hinam Turnam ; Urli Burli ; Hole Taso Dukanaram ; Ao Cow Catching ; Purampokku ; Kaya Pazhama ; Bhil Hare and Dogs
+chase:safe?s=stones = Nadi-Parvat ; Mankada Kumbhira ; Lokhandpani
 chase:safe?s=trees = Aati-Paati (Tree Tag) ; Jhad Bendra ; Chilhor ; Dal ma Chadhan-Utaran
 chase:safe?s=shade = Chhayan Chhakdi
-chase:freeze = Vish-Amrit ; Statue ; Uyir Koduthu ; Uyir Ezhuppu
+chase:freeze = Vish-Amrit ; Uyir Koduthu ; Uyir Ezhuppu
 chase:chain = Jod Saakali
 chase:hop = Langdi ; Khodiya ; Dandi Pauha ; Kozhikkal
 chase:water = Hator Siloni ; Holdug ; Pani mein Chhuachhui ; Dhukdhukdiyan ; Pani Dubki ; Bhil Fist Tower Tag ; Jala Krida
 chase:raid = Kabaddi ; Khuduwa ; Goongi Kabaddi ; Sanjeevani Kabaddi ; Gaminee Kabaddi ; Amar Kabaddi ; Woo Laobi ; Wiwi ; Bagri Khel ; Aleer Gudugudu
 chase:raid?round=1 = Circle Kabaddi ; Lambi Kabaddi
 chase:kho = Kho-Kho ; Doriya Bondha ; Gol Kho-Kho
-chase:lanes = Atya-Patya ; Noon (Salt game) ; Gollachut ; Bouchi ; Khupoli ; Mitha Khel ; Noon Miani ; Hoi Khel ; Ettukkodu ; Ali Siga Khel ; Nuntaa ; Sur Kel
+chase:lanes = Atya-Patya ; Noon (Salt game) ; Mitha Khel ; Ettukkodu ; Ali Siga Khel
 chase:snatch = Cheel Jhapatta ; Sune aani Haad ; Pencil Lathi ; Bohuchori (Odisha) ; Kukur Khel
-chase:break = Bachhawpa ; Mao Karsana ; Chhi Chhattar ; Kukur-bilai ; Kukur Mekuri ; Chuha Billi ; Vagh Bakri (Tag) ; Tuyu Merom ; Tuyu Orosim ; Pusi Pusi ; Tsungro Hono ; Muria Gaur Hunt Game ; Ayanga Ayanga ; Bhukhyo Sinh ; Reipeiok Vipairi Karsana ; Bhalumaten ; Bhil Hare and Dogs
+chase:break = Bachhawpa ; Mao Karsana ; Chhi Chhattar ; Kukur-bilai ; Kukur Mekuri ; Chuha Billi ; Vagh Bakri (Tag) ; Tuyu Merom ; Tuyu Orosim ; Pusi Pusi ; Tsungro Hono ; Muria Gaur Hunt Game ; Ayanga Ayanga ; Bhukhyo Sinh ; Reipeiok Vipairi Karsana ; Bhalumaten ; Sudarshan Chakra
 chase:hen = Kozhi Kunju ; Kakka Kunju ; Didi Inu ; Siloni Siloni ; Sim Sim ; Odu Kunju ; Kukri Chu ; Seethadi Kunju
 chase:ring = Kokla Chhapaki ; Marak Bele ; Thoe Thoe ; Watia Karsana ; Giri Giri Karsana
 chase:guard = Bandar Killa ; Khapara Dian ; Alliye Pattaliye ; Kanda Khel ; Gumman Kat Ata ; Hirka Karsana ; Dumna Makhial ; Kantara Kantara ; Bhil Banana Thief ; Kahna Kahna
-chase:hide = Luka-Chhipi (Hide and Seek) ; Ab Atanga ; Anti Fanti ; Uthang Tudang ; Dahi no Ghodo ; Daiyan Duhkre ; Bumanikotor ; Daba Aispais ; Nilappoochi ; Rengma Deer Tracking
+chase:hide = Luka-Chhipi (Hide and Seek) ; Ab Atanga ; Anti Fanti ; Uthang Tudang ; Dahi no Ghodo ; Daiyan Duhkre ; Bumanikotor ; Daba Aispais ; Nilappoochi ; Rengma Deer Tracking ; Champo ; Duka Dukaual
 chase:blind = Aankh Micholi (Blind Man's Buff) ; Iji Tapa-linga
 chase:call?w=talyat = Talyat Malyat ; Nadi Kinara
-chase:follow = Sudarshan Chakra
+chase:corner?s=pillars = Char Khamb (Four Pillars) ; Khambyani ; Upperuppa Aata
+chase:corner = Chalak Chalanu
+chase:corner?s=pits = Jethol-kala
+chase:dash = Gollachut ; Khupoli ; Hoi Khel ; Nuntaa
+chase:bride = Bouchi
+chase:quad = Surr ; Sur Kel
+chase:stones = Nalugu Rallu Aata ; Naku Kallu Aata ; Noon Miani
+chase:statue = A Che Che Sih Hlawk Ah ; Statue
 # --- कूदना ---
-hop:stapoo = Stapoo / Nondi ; Pariharapatham
+hop:stapoo = Stapoo / Nondi ; Pariharapatham ; Khyndat Mala Shito
 hop:leap = Ghodi Kood (Leapfrog) ; Paarikkodu ; Koktar Tidoatinga ; Utar Bhikha Mhari Bari ; Shakkar Bhijji ; Oondri Thandal ; Maattukkal Thaandal
 hop:rope = Rassi-Kood ; Daudi Dian
 hop:high = Naga Jumps (Kitse, Kem) ; Lanzu-Kapru ; Ke'chon ; Toda Hill-view Jump ; Choa-nshu ; Mhamesu ; Mabeh ; Piveh ; Pili
-hop:long = Kathi Khela ; Mangjong ; Gahma Diaan ; Khyndat Mala Shito ; Kuddi Maran ; Phal Maran
+hop:long = Kathi Khela ; Mangjong ; Gahma Diaan ; Kuddi Maran ; Phal Maran
 # --- गिल्ली, गेंद, निशाना ---
-bat:gilli = Gilli-Danda ; Koindya-baal ; Kottiyum Poolum ; Ghatika ; Gidigada ; Kelibadi ; Kati
-bat:cricket = Gully Cricket ; Rettu ; Randos
+bat:gilli = Gilli-Danda ; Koindya-baal ; Kottiyum Poolum ; Ghatika ; Gidigada ; Kelibadi ; Rettu
+bat:cricket = Gully Cricket ; Randos
 bat:keepup = Chungi ; Poona (Badminton) ; Ball Badminton ; Sangam Women's Pandhattam ; Thaal ; Ammanai ; Muchanthattu
 goal:hockey = Khiddo Khundi ; Hulli ; Phodi ; Gir ; Gedi Dado ; Chaki Badi ; Mukna Kangjei ; Hingod
 goal:ball = Dhop Khel ; Gindi ; Yubi Lakpi ; Nadan Panthukali ; Sangam Men's Pandhattam ; Olappanthu ; Khut Gindi
@@ -159,41 +165,45 @@ aim:archery = Arunachal Archery ; Khasi Archery ; Ladakhi Archery ; Sikkimese Ar
 aim:roll = Andaman Rolling Target ; Shelupa Kiche
 aim:sling = Gulel (Slingshot) ; Baptheli Ke'ap ; Goncha-Tukki ; Phutkoli
 aim:spear = Bhalafenk ; Naga Spear Throw ; Chor Kejor ; Pcheda ; Gorokhiya Esari ; Valari ; Suk Langnabi
-aim:seeds = Kang ; Ghila Khel ; Inkawibah ; Inkawihnawk ; Koi (Lushei) ; Seuleucha ; Sue Goa ; Ashitsuksar ; Angami Bean Game ; Khungyung ; Khurocho ; Khurocho (Yimpang) ; Shiangtsu ; Tsoshu Khejong ; Sohkymtoi ; Khalai Sbai ; Thellu Eridhal ; Alau ; Sair Walnuts
-aim:ring = Ringani ; Nicobarese Quoits ; Valay Dand
-aim:circle = Kaudi (Cowrie game) ; Kanche (Marbles) ; Billa ; Charnat ; Hadbati Khel ; Gironti ; Hankush ; Sundu Muthu ; Tripura Arrow Marbles ; Andichottu ; Kachikali ; Koya (Mango Stones)
+aim:seeds = Kang ; Ghila Khel ; Inkawibah ; Inkawihnawk ; Koi (Lushei) ; Seuleucha ; Sue Goa ; Ashitsuksar ; Angami Bean Game ; Khungyung ; Khurocho ; Khurocho (Yimpang) ; Shiangtsu ; Tsoshu Khejong ; Thellu Eridhal ; Alau ; Sair Walnuts ; Kati
+aim:ring = Ringani ; Nicobarese Quoits
+aim:circle = Kanche (Marbles) ; Billa ; Charnat ; Hadbati Khel ; Gironti ; Hankush ; Tripura Arrow Marbles ; Andichottu ; Kachikali ; Koya (Mango Stones) ; Khalai Sbai
 aim:hole = Kidi Marbles (Bhil) ; Mukkuzhiyattam ; Ten-hole Marbles (Tripura) ; Kuzhippanthu ; Ghuchchi (Coin Pit)
 aim:stick = Khila Gadhi ; Gaigodani ; Kambi Aata / Gajpani
 aim:far = Chholawngtheupa ; Kechi Piye ; Nadia Finga ; Tutemo ; Stone Skimming ; Losi-kuring Stone Put
 aim:pot = Matki Phod ; Tekeli Bhonga
+aim:flick = Sohkymtoi ; Sundu Muthu ; Feska
+toss:cowrie = Kaudi (Cowrie game)
+guess:parity = Kali Jota
+goal:pass = Valay Dand
 # --- लट्टू, पतंग ---
 tops:fight = Lattu (Spinning Top) ; Sekkor ; Kuki Whip Top ; Zilazungti
 kite:fight = Patangbazi (Kite Fighting) ; Langariya
 wheel:roll = Pahiya (Wheel Rolling) ; Naga Tribal Go-cart ; Rathaka
 # --- ज़ोर-आज़माइश ---
-power:tug = Rassakashi (Tug of War) ; Naga Tug of War ; Dwkhwi Sotonmung ; Four-legged Tug of War ; Thingreira Khangakhun ; Inter-island Tug of War ; Pulu ; Komora Khel ; Humo Bauli ; Muphuk Sagwnang ; Thouri Chingnabi
-power:wrestle = Kushti (Pehlwani) ; Mukna ; Kene ; Inbuan ; Gatta Gusthi ; Apiapa ; Gogripa ; Bajni ; Ad Lemga ; Nicobarese Wrestling ; Kirip ; Sohlaimmung ; Chhinj ; Onathallu ; Saldu ; Chikka
+power:tug = Rassakashi (Tug of War) ; Naga Tug of War ; Dwkhwi Sotonmung ; Four-legged Tug of War ; Thingreira Khangakhun ; Inter-island Tug of War ; Pulu ; Komora Khel ; Muphuk Sagwnang ; Thouri Chingnabi
+power:wrestle = Kushti (Pehlwani) ; Mukna ; Kene ; Inbuan ; Gatta Gusthi ; Apiapa ; Gogripa ; Bajni ; Ad Lemga ; Nicobarese Wrestling ; Kirip ; Sohlaimmung ; Chhinj ; Onathallu ; Saldu ; Chikka ; Kuttu Varisai
 power:stick = Insuknawr ; Wa'pong Sika ; Sansuri Kachedoi ; Achugwi Phan Sohlaimung ; Phan Sohlaimung ; Musta Seklaio ; An'ding Oka ; Khutighicha ; Niramin Sudo ; Khasi Finger-lock Push ; Tulai Langun ; Ia Tur Masi ; Kukokile
-power:arm = Panja ; Tippri
+power:arm = Panja
 power:cock = Murga Jhapat ; Yen Kaonabi ; Porok-Pamin Sinam ; In-arpa Sual ; Khanchhuak Atanga Invuak Thlak ; Seboti
 power:lift = Kallu Gundu ; Ilavattakkal ; Tukitthkars ; Roong Dea ; Naal Uthana ; Jori (Mudgar) ; Gada Swinging ; Bhara Tangen ; Rah Moo Khrah ; Pang Lhabsol Boulder Race
-duel:stick = Silambam ; Gatka ; Lathi Khela ; Kalaripayattu ; Sqay ; Thang-Ta ; Mardani Khel ; Sarit Sarak ; Kuttu Varisai ; Adimurai ; Nicobarese Stick Fencing ; Paika Akhada ; Gauda Badi ; Baneti ; Pari-Khanda ; Dandpatta ; Karra Samu ; Kathi Samu ; Kuluke
+duel:stick = Silambam ; Gatka ; Lathi Khela ; Kalaripayattu ; Sqay ; Thang-Ta ; Mardani Khel ; Sarit Sarak ; Adimurai ; Nicobarese Stick Fencing ; Paika Akhada ; Gauda Badi ; Baneti ; Pari-Khanda ; Dandpatta ; Karra Samu ; Kathi Samu ; Kuluke
 duel:kick = Aki Kiti ; Dapo
 # --- दौड़ ---
 rush:boat = Vallam Kali ; Nao Khel ; Nouka Baich ; Hiyang Tannaba ; Asol Aap ; Ar Tirlanga ; Jahadhoni Race ; Punai Vilaiyattu
 rush:swim = Sansrinai ; Ba Katan ; Meh Tengtom Langvek
 rush:stilts = Gedi ; Kaldong ; Kalchhet Kal ; Coconut Shell Stilts ; Kokkazhi Kattai ; Dak-Dal ; Bobo (Boha-Beni)
-rush:run = Lamjel ; Village race games ; Dongge ; Langthe Pen Kekat
+rush:run = Lamjel ; Village race games ; Dongge ; Langthe Pen Kekat ; Chhampa Daud
 rush:climb = Greased Bamboo Climbing ; Urimaram ; Mallakhamb
 # --- ताल और गीत ---
-rhythm:clap = Hukus Bukus ; Chappatlu ; Kummi ; Zimma ; Karvanti Zimma ; Athali Puthali ; Tapori ; Merom Bhet ; Badhana Padam ; Buchi Karsana ; Pinga ; Kis Bai Kis ; Nach Ga Ghuma ; Agota Pagota ; Latya Bai Latya ; Thai Thakka Thai ; Chemma Chekka ; Oppula Kuppa ; Thumbi Thullal ; Tarweling Karsana ; Nana Darbena Karsana ; Wanjing Karsana
-rhythm:sticks = Kolkali ; Kolattam ; Tipari ; Kazhiyal ; Goph ; Lezim
-rhythm:spin = Kikli ; Fugdi ; Hikat ; Bas Fugdi ; Tava Fugdi ; Vakdi Fugdi ; Fingri Fugdi ; Vatvaghul Fugdi ; Chain Main ; Kirukiru Mambazham ; Thattamalai ; Tirutar Soriya Khel ; Panghura ; Puchi
+rhythm:clap = Hukus Bukus ; Chappatlu ; Kummi ; Zimma ; Karvanti Zimma ; Athali Puthali ; Tapori ; Merom Bhet ; Badhana Padam ; Buchi Karsana ; Pinga ; Kis Bai Kis ; Nach Ga Ghuma ; Agota Pagota ; Latya Bai Latya ; Thai Thakka Thai ; Chemma Chekka ; Thumbi Thullal ; Tarweling Karsana ; Nana Darbena Karsana ; Wanjing Karsana ; Humo Bauli
+rhythm:sticks = Kolkali ; Kolattam ; Tipari ; Kazhiyal ; Goph ; Lezim ; Tippri
+rhythm:spin = Kikli ; Fugdi ; Hikat ; Bas Fugdi ; Tava Fugdi ; Vakdi Fugdi ; Fingri Fugdi ; Vatvaghul Fugdi ; Chain Main ; Kirukiru Mambazham ; Thattamalai ; Tirutar Soriya Khel ; Panghura ; Puchi ; Oppula Kuppa
 rhythm:swing = Jhoola (Swing) ; Ig Lelanga ; Pipu Uai ; Raja Doli ; Longoi Chokmung ; Kadar Merry-go-round ; Rehechi Khel ; Dalund Huli Khilan
 # --- बूझना, याद, हाथ की सफ़ाई ---
 toss:five = Gutte (Five Stones) ; Khullokpi ; Harra Toss ; Dhapa ; Senguti ; Fatrani ; Sarongkol ; Raj-Vashtar
-toss:snatch = Feska ; Santika ; Eerkkil Kali
-guess:hand = Kali Jota ; Ghai Pokuwa Khel ; Mundi Karsana (Guessing) ; Aarude Kayyil Mothiram ; Kal Pidithal ; Manikyachempazhukka ; Mudi Lucha ; Churi Lukaul ; Dasko Musko ; Horotase ; Chango Khel
+toss:snatch = Santika ; Eerkkil Kali ; Kachapani (Bangle Glass)
+guess:hand = Ghai Pokuwa Khel ; Mundi Karsana (Guessing) ; Aarude Kayyil Mothiram ; Kal Pidithal ; Manikyachempazhukka ; Mudi Lucha ; Churi Lukaul ; Dasko Musko ; Horotase ; Chango Khel
 guess:circle = Nawan Goti ; Bhil Broken Stick
 guess:bury = Vigopitayashty Anveshana ; Nuhnuhi ; Kin Min Kani Kon Kinian ; Tibbla Tibbli ; Pari (Punjab) ; Rengma Leaf Grab
 guess:who = Dundu Khel ; Kor Karsana (Cock) ; Golap Tagar ; Tokor Mora Khel ; Chirmi Thola ; Kaprel-Narvel ; Min Karsana ; In Hming Hriat
