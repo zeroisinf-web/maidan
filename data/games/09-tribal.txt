@@ -42,7 +42,7 @@
 स्त्रुत|Strut||ML|10|A|GAR|Q|Garo Hills@25.51,90.22|गारो खेल; नियम अभी नहीं मिले
 देराम देराम|Deram Deram||ML|10|A|GAR|S|Garo Hills@25.51,90.22|गीत गाते हुए खींचने का खेल
 बाओ बाओ ते-कांगकांग|Bao Bao Te'kangkang||ML|10|A|GAR|S|Garo Hills@25.51,90.22|कद्दू की बेल का अभिनय-खेल
-गोग्रिपा|Gogripa|Chagripa|ML|8|A|PLF|S|Garo Hills@25.51,90.22|गारो कुश्ती
+गोग्रिपा|Gogripa|Chagripa;Gando Makal Pala|ML|8|A|PLF,ITR|S|Garo Hills@25.51,90.22|गारो कुश्ती
 जेथोल काला|Jethol-kala||ML|5|A|PLF|S|Garo Hills@25.51,90.22|गड्ढों को घर मानकर एक घर से दूसरे घर दौड़ना, बीच में पकड़ने वाले
 जाहलिया|Jahelia||ML|8|A|PLF|Q|Garo Hills@25.51,90.22|गारो ज़ोर-आज़माइश; नियम अभी नहीं मिले
 आकारु-बिदिल साला|Akaru-bidil-sala||ML|8|A|PLF|Q|Garo Hills@25.51,90.22|खींचने वाला गारो ज़ोर; नियम अभी नहीं मिले
@@ -93,10 +93,10 @@
 मबेह|Mabeh||NL|8|A|HUT|S|Kohima@25.67,94.11|उछलकर ऊँचा निशान हाथ से छूना (अंगामी)
 पिली|Pili||NL|8|A|HUT|S|Kohima@25.67,94.11|एक पैर से ऊँचा निशान मारना (अंगामी)
 म्हामेसु|Mhamesu|Asu-pusuke;Nshu|NL|8|A|HUT,HUS,MLL|S|Kohima@25.67,94.11|दोनों पैर जोड़कर ऊँचा निशान मारना; अंगामी, सुमी और लोथा तीनों में
-केची पिये|Kechi Piye|Athu-peveke;Olungeyen|NL|8|A|HUT,HUS,MLL|S|Kohima@25.67,94.11|गोल पत्थर दूर फेंकना; तीनों जनजातियों में अलग नाम
+केची पिये|Kechi Piye|Athu-peveke;Olungeyen;Atuvepuu kuxu|NL|8|A|HUT,HUS,MLL,ITR|S|Kohima@25.67,94.11|गोल पत्थर दूर फेंकना; तीनों जनजातियों में अलग नाम
 थेद्ज़े केया|Thedze Keya||NL|6|A|HUT|S|Kohima@25.67,94.11|बैठी टोलियों के बीच पत्तों की गेंद से बारी-बारी मारना
 पिवेह|Piveh||NL|8|A|HUT|S|Kohima@25.67,94.11|उछलकर हवा में पैरों की कैंची बनाना
-कीत्से और केम|Naga Jumps (Kitse, Kem)|Kem;Untsongeyen;Eyenda;Akukike;Asu-ilheche|NL|8|A|HUT,HUS,MLL|S|Kohima@25.67,94.11|नागा ऊँची और लंबी कूद; हर जनजाति में अलग नाम
+कीत्से और केम|Naga Jumps (Kitse, Kem)|Kem;Untsongeyen;Eyenda;Akukike;Asu-ilheche;Asükighilhe;Püxakuxü|NL|8|A|HUT,HUS,MLL,ITR|S|Kohima@25.67,94.11|नागा ऊँची और लंबी कूद; हर जनजाति में अलग नाम
 अंगामी बीज खेल|Angami Bean Game||NL|6|A|HUT|D|Kohima@25.67,94.11|घिला बीज उँगली से चलाकर जोड़ियाँ गिराना; अध्याय में नाम नहीं
 खुरोचो (पंक्ति)|Khurocho||NL|6|A|MLL|D|Wokha@26.10,94.26|खड़े बीजों की पंक्ति चार रेखाओं से बारी-बारी गिराना; पूरे नियम दर्ज (लोथा)
 खुरोचो (यिंपांग)|Khurocho (Yimpang)||NL|6|A|MLL|D|Yimpang, Wokha@26.10,94.26|बीजों की दो कतारों से ऊपर वाले बीज ही गिराने का खेल
@@ -105,7 +105,7 @@
 ये-मोली की|Yemoli-ki||NL|10|A|HUS|S|Zunheboto@25.97,94.52|मिट्टी के टीले में दोनों ओर से सुरंग मिलाना (सुमी)
 अज़ुंग|Azung||NL|7|A|HUS|S|Zunheboto@25.97,94.52|तूंबी के छेद में घूमने वाली डंडी का लट्टू (सुमी)
 ज़िलाज़ुंगती|Zilazungti||NL|7|A|HUS|S|Zunheboto@25.97,94.52|घास की डंडी और गुठली से बना लट्टू (सुमी)
-अलाउ|Alau||NL|6|A|HUS|D|Zunheboto@25.97,94.52|तीन बीज एक-एक कर गिराना: थुमोली, होहे, आइना (सुमी)
+अलाउ|Alau|Alaukikive|NL|6|A|HUS,ITR|D|Zunheboto@25.97,94.52|तीन बीज एक-एक कर गिराना: थुमोली, होहे, आइना (सुमी)
 कितिमी बोशू|Kitimi-boshu||NL|10|A|HUS|S|Zunheboto@25.97,94.52|घास मोड़कर बनी पहेली (सुमी)
 कितिमी त्सूको|Kitimi-tsuko||NL|10|A|HUS|S|Zunheboto@25.97,94.52|केले के पत्ते की गुँथी पहेली (सुमी)
 कुलुके|Kuluke||NL|8|A|HUS|S|Zunheboto@25.97,94.52|नकली ढाल-भाले की टोली-लड़ाई (सुमी)
@@ -335,7 +335,7 @@
 मारक बेले|Marak Bele|Peacock's Egg|JH|5|A|TRI|D|Dumka@24.27,87.25|"मोर का अंडा": पैर की उँगलियों में पत्थर दबाकर घेरे के पीछे घूमना और किसी के पीछे छोड़ना
 जांबू बिन|Jamboo Bin||JH|10|A|TRI|S|Dumka@24.27,87.25|"पत्ते का साँप": लंबी कतार साँप की तरह गाँव में लहराती है
 दुम तेंगोन|Dump Tengon||JH|5|A|TRI|S|Dumka@24.27,87.25|बैठे खिलाड़ी एक-एक कर बिना छुए खड़े होते हैं
-बहूचोरी|Bohuchori (Odisha)|Bohu Chori;Bohu-Bar Khel|OD|5|A|TRI|S|Koraput@18.81,82.71|दुल्हन को पहरे से चुराकर छिपाना और ढूँढना
+बहूचोरी|Bohuchori (Odisha)|Bohu Chori;Bohu-Bar Khel;BahuChor|OD,JH|5|A|TRI,ITR|S|Koraput@18.81,82.71|दुल्हन को पहरे से चुराकर छिपाना और ढूँढना
 पेंसिल लाठी|Pencil Lathi||OD|5|A|TRI|D|Koraput@18.81,82.71|दौड़कर दूर रखी चीज़ सबसे पहले उठाना
 बाणकबाएर|Banakbaer||OD|10|A|TRI|Q|Western Odisha@20.70,83.48|बनाकर खेलने वाला खेल; नियम अभी नहीं मिले
 डालिंब खेल|Dalimbakhel||OD|10|A|TRI|Q|Western Odisha@20.70,83.48|नाम अनार का है (अनुमान); नियम अभी नहीं मिले

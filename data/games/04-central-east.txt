@@ -1,5 +1,5 @@
 # name_hi|name_en|aliases|states|cat|conf|src|play|place|note
-गेड़ी|Gedi|Gedi race;बोगोली ठेंगिया;Bogoli thengia;गेंड़ी;চাক ঘোঁৰা বাঁহৰ ঠেং;பொய்க்கால் நடை;Bamboo stick walk;পেং খেল;Ghudel;Ranapa;Yarrana kel;Kathi;chui;kodang|CG,OD,AS,AR,NL,MN,TG|9|A|ODP,IKS,WAS,CGH,TRI,AON,HAG|S|हरेली पर्व|बाँस पर चलना
+गेड़ी|Gedi|Gedi race;बोगोली ठेंगिया;Bogoli thengia;गेंड़ी;চাক ঘোঁৰা বাঁহৰ ঠেং;பொய்க்கால் நடை;Bamboo stick walk;পেং খেল;Ghudel;Ranapa;Yarrana kel;Kathi;chui;kodang;Kakapu pokuxu|CG,OD,AS,AR,NL,MN,TG|9|A|ODP,IKS,WAS,CGH,TRI,AON,HAG,ITR|S|हरेली पर्व|बाँस पर चलना
 फुगड़ी|Fugdi|फुगड़ी;Phugri|CG,MH,GA,MP|10|A|CGK,CGG,ELB|S||
 भिर्री|Bhirri|भिर्री|CG|10|A|CGK|S||फिरकी
 कुचि|Kuchi|कुचि|CG|10|A|CGK|Q||
@@ -41,10 +41,10 @@
 तीर-धनुष|Teer Dhanush|teer-dhanush;কাঁড় খেল;విలువిద్య;வில்லுக்குச்சி;Tir khel|IN,BR,AS,AP,OD,JH|6|C|SAH,WAS,WTE,TRI|D||
 एखट-दुखट|Ekhat Dukhat|ekhat-dukhat|BR|5|A|SAH|S||
 कट्टम-कुट्टई|Kattam Kuttai|kattam-kuttai|BR|1|A|SAH|D||
-सेक्कोर / भौंरा|Sekkor|Sekkor;Sekor;Bhowra|JH|7|A|IKS,TIT,TRI,ROM|D|खूँटी|हो और मुंडा समुदाय का लट्टू-युद्ध; माना जाता है इससे बारिश आती है
-काती|Kati|Santhal katti;काती;Kati;Khati|JH,OD,WB|6|A|IKS,TIT,WHI,TRI|S|कोल्हान, मयूरभंज|संथाल
+सेक्कोर / भौंरा|Sekkor|Sekkor;Sekor;Bhowra|JH|7|A|IKS,TIT,TRI,ROM,ITR|D|खूँटी|हो और मुंडा समुदाय का लट्टू-युद्ध; माना जाता है इससे बारिश आती है
+काती|Kati|Santhal katti;काती;Kati;Khati|JH,OD,WB|6|A|IKS,TIT,WHI,TRI,ITR|S|कोल्हान, मयूरभंज|संथाल
 फोदी|Phodi|Phodi|JH|6|A|TIT,TRI,ROM|S|खूँटी, तमाड़|मुंडा हॉकी
-छूर|Chhur|Chhur;Chhuf|JH,OD|5|A|TRI,ROH|S||चरवाहे लड़कों की दो टोलियाँ; एक इलाक़ा बचाती है, दूसरी घुसती है
+छूर|Chhur|Chhur;Chhuf|JH,OD|5|A|TRI,ROH,ITR|S||चरवाहे लड़कों की दो टोलियाँ; एक इलाक़ा बचाती है, दूसरी घुसती है
 तिल-गुटी|Til Guti|Til-guti|JH|7|A|TRI,ROM|Q||मुंडा
 कौड़ी-इनु|Kouri Inu|kouri-inu|JH|2|A|TRI,ROM|Q||मुंडा
 डुंडू-खेल|Dundu Khel|Dundu-khel;Dundu enech|JH|5|A|TRI,ROB|D||आँख पर पट्टी; थपकी देने वाले को पहचानना

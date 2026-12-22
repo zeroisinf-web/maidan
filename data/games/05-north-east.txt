@@ -29,7 +29,7 @@
 हाठा-बठा|Hatha Botha|হাঠাবঠা বা দাণ্ডা বটা|AS|6|A|WAS|Q||
 ढुलनि|Dhuloni|ঢুলনি|AS|10|A|WAS|S||
 चौबीस बकुल-गुटी|Soubista Bokul Guti|ছৌবিশটা বকুল গুটি|AS|3|A|WAS|Q||24 बीज वाला खेल
-तेल-बाँस चढ़ना|Greased Bamboo Climbing|Oiled bamboo climbing;তেল দিয়া বাঁহ;வழுக்கு மரம் ஏறல்;Seene Chaksunam|AS,NL,AR,TN,MZ,ML|9|A|WAS,WTA,GUR|S||
+तेल-बाँस चढ़ना|Greased Bamboo Climbing|Oiled bamboo climbing;তেল দিয়া বাঁহ;வழுக்கு மரம் ஏறல்;Seene Chaksunam;Akhedu kumugho|AS,NL,AR,TN,MZ,ML,SK|9|A|WAS,WTA,GUR,ITR|S||
 नाव-खेल|Nao Khel|নাওখেল|AS|9|A|WAS|S||
 हाँचियाइ|Hasiyai|হাঁচিয়াই|AS|10|A|WAS|Q||
 चंडाली|Sondali|চণ্ডালী|AS|10|A|WAS|Q||
@@ -83,14 +83,14 @@
 इन-हौङबी|In-hawngbi||MZ|10|A|WEN|Q||
 इन-साइहरुइ पौह|In-saihrui Pawh||MZ|8|A|WEN|Q||
 बिंगते साई रौकाह|Bingte Sai Rawkah||MZ|10|A|WEN|Q||
-अकी किती|Aki Kiti|aki kiti;kitike|NL|8|A|IKS,WEN,MLC,HUS|S|ज़ुन्हेबोटो|सुमी; केवल पैर के तलवे से
-केने (नागा कुश्ती)|Kene|Naga wrestling;kenneh|NL|8|A|WEN,HUT|S|कोहिमा|
+अकी किती|Aki Kiti|aki kiti;kitike;Apukhukiti|NL|8|A|IKS,WEN,MLC,HUS,ITR|S|ज़ुन्हेबोटो|सुमी; केवल पैर के तलवे से
+केने (नागा कुश्ती)|Kene|Naga wrestling;kenneh;Kükha|NL|8|A|WEN,HUT,ITR|S|कोहिमा|
 प्चेदा|Pcheda||NL|6|A|WEN|S||तय दूरी से बाँस की पतली छड़ी फेंकना
-नागा भाला-फेंक|Naga Spear Throw|Tribal Spear Throw;rethgu piye|NL|6|A|NLD,HUT|S|कोहिमा|
+नागा भाला-फेंक|Naga Spear Throw|Tribal Spear Throw;rethgu piye;Awuchobo kiche|NL|6|A|NLD,HUT,ITR|S|कोहिमा|
 दांछू खुलिएघेवा|Danchu Khulieghewa|Danchü Khulieghewa|NL|10|A|WNL|Q||रेंगमा
 त्सुंगरो होनो|Tsungro Hono||NL|5|A|WNL|S||लोथा: जंगली बिल्ली और मुर्ग़ियाँ
 सीए मालुहोई|Sie Maluhoi||NL|5|A|WNL|Q||पोचुरी
-मॉपोइन|Mawpoin|mawpoin|ML|6|A|WEN,WMG|S|पूर्वी खासी पहाड़ियाँ|सात पत्थर का खासी रूप
+मॉपोइन|Mawpoin|mawpoin|ML|6|A|WEN,WMG,ITR|S|पूर्वी खासी पहाड़ियाँ|सात पत्थर का खासी रूप
 मॉ किंटिंग|Mawkynting|mawkynting|ML|10|A|WEN,MLC|D||
 खासी तीरंदाज़ी|Khasi Archery|jingsiat khnam;Teer|ML|6|A|WEN,MLC,GUR|D|शिलांग|सट्टे के बिना
 खलाई स्बाई|Khalai Sbai|siat sbai;Kawang Kot|ML|6|A|IKS,MLC|D||कौड़ियों पर निशाना
@@ -122,6 +122,6 @@
 मुफुक सग्वनांग|Muphuk Sagwnang||TR|8|A|WEN|S||सीने से बच्चा चिपकाकर रस्सी के ख़िलाफ़ आगे बढ़ना
 मुस्ता सेकलाइओ|Musta Seklaio||TR|8|A|WEN|S||बाँस पर पकड़ की ताक़त
 सोह्लाइमुंग|Sohlaimmung||TR|8|A|WEN|S||खुले हाथ की कुश्ती
-सिक्किमी तीरंदाज़ी|Sikkimese Archery||SK|6|A|WSK|D||ब्लॉग-स्तर के स्रोत; पुष्टि बाक़ी
+सिक्किमी तीरंदाज़ी|Sikkimese Archery||SK|6|A|WSK,ITR|D||ब्लॉग-स्तर के स्रोत; पुष्टि बाक़ी
 कुंगो|Kungo||SK|5|A|WSK|Q|ज़ोंगू|लेप्चा; पुष्टि बाक़ी
 थोप-थोप|Thop Thop||SK|10|A|WSK|Q|ज़ोंगू|लेप्चा; पुष्टि बाक़ी

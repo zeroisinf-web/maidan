@@ -132,6 +132,21 @@ def spread(k,need,avoid):
     # बराबर फैलाव: केंद्र के पास से शुरू
     keep=[pts[int(i*len(pts)/need)] for i in range(need)]
     return keep
+TINY={'LD','AN','DN','PY','CH','DL'}
+def land(k,x,y): return any(inside(x,y,r) for r in M[k]['rings'])
+def snap(k,x,y): # नक्शे की रेखा सरल है: ज़रा बाहर पड़ी जगह को सीमा के भीतर लाओ
+    if k in TINY or land(k,x,y): return x,y
+    best=None
+    for r in M[k]['rings']:
+        for i in range(len(r)):
+            (ax,ay),(bx,by)=r[i],r[i-1]; dx,dy=bx-ax,by-ay; L=dx*dx+dy*dy
+            u=max(0,min(1,((x-ax)*dx+(y-ay)*dy)/L)) if L else 0; a,c=ax+u*dx,ay+u*dy; e=math.hypot(x-a,y-c)
+            if best is None or e<best[0]: best=(e,a,c)
+    e,a,c=best
+    for f in (1,.6,.3):
+        n=e or 1; p,q=a+(a-x)/n*f,c+(c-y)/n*f
+        if land(k,p,q): return p,q
+    return x,y
 view={}
 for k in states:
     here=[i for i,g in enumerate(games) if k in g['s']]
@@ -142,7 +157,7 @@ for k in states:
         g=games[i]
         if '_ll' in g:
             x,y=P(g['_ll'][1],g['_ll'][0]); b=M[k]['b']
-            if any(inside(x,y,r) for r in M[k]['rings']) or (g['s'][0]==k and b[0]-6<x<b[2]+6 and b[1]-6<y<b[3]+6): exact.append((i,x,y)); continue
+            if land(k,x,y) or (g['s'][0]==k and b[0]-6<x<b[2]+6 and b[1]-6<y<b[3]+6): exact.append((i,*snap(k,x,y))); continue
         rest.append(i)
     # एक ही जगह के खेल: घुमाव में फैलाओ
     size=math.sqrt(sum(abs(area(r)) for r in M[k]['rings'])/max(len(here),12))*.42
@@ -150,13 +165,19 @@ for k in states:
     for i,x,y in exact: by[(round(x,1),round(y,1))].append(i)
     pins=[]
     for (x,y),L in by.items():
-        for j,i in enumerate(L):
-            rr=size*1.15*math.sqrt(j) ; pins.append([i,round(x+rr*math.cos(j*2.39996),2),round(y+rr*math.sin(j*2.39996),2),1])
+        j=0
+        for i in L:
+            for q in range(j,j+80): # सीमा के बाहर पड़ने वाली जगह छोड़ो
+                rr=size*1.15*math.sqrt(q); a,c=x+rr*math.cos(q*2.39996),y+rr*math.sin(q*2.39996)
+                if k in TINY or land(k,a,c): break
+            else: a,c=x+size*1.15*math.sqrt(j)*math.cos(j*2.39996),y+size*1.15*math.sqrt(j)*math.sin(j*2.39996); q=j
+            j=q+1; pins.append([i,round(a,2),round(c,2),1])
     if rest:
         rest.sort(key=lambda i:(games[i]['c'],games[i]['e']))
         for i,(x,y) in zip(rest,spread(k,len(rest),[(a[1],a[2]) for a in pins])): pins.append([i,round(x,2),round(y,2),0])
     if len(pins)!=len(here): sys.exit(f'{k}: पिन {len(pins)} खेल {len(here)}')
-    view[k]=dict(pins=pins,r=round(size,3))
+    view[k]=dict(pins=pins,r=round(size,3)); out=[games[p[0]]['h'] for p in pins if k not in TINY and not land(k,p[1],p[2])]
+    if out: print(k,'सीमा से बाहर:',' ; '.join(out))
 for g in games: g.pop('_ll',None)
 for k,s in states.items():
     for nm in [s['famous']]+s['also']:

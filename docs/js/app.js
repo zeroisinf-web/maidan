@@ -1,9 +1,10 @@
 import {h,$,L,D,LANG,setLang,load,find,item,nm,sn,toast,bySlug,cat,CAT,marble,nf} from './core.js';
 import home from './home.js';
 import {openSuggest,suggestions} from './suggest.js';
-const main=$('#main'); let off,lastHash='',seq=0;
+const main=$('#main'); let off,lastHash='',seq=0,ready=false;
 function chrome(){document.documentElement.lang=LANG.v; $('#lang').textContent=L('EN','हिं'); $('#lang').setAttribute('aria-label',L('Switch to English','हिंदी में बदलें')); $('#suggest .tx').textContent=L('खेल सुझाएँ','Suggest game'); $('#q').placeholder=L('खेल खोजें: किसी भी भाषा में','Search games in any language'); $('.logo b').textContent=L('मैदान','Maidan')}
 async function route(){
+  if(!ready)return; // डेटा आने से पहले कुछ नहीं खुलता; आते ही मौजूदा पन्ना खुलेगा
   const p=decodeURIComponent(location.hash.slice(2)).split('/'); if(typeof off==='function')off(); off=null; const my=++seq,live=()=>my===seq; const same=location.hash===lastHash; lastHash=location.hash;
   if(p[0]!=='all'&&!same&&$('#q').value)$('#q').value='';
   let t='';
@@ -28,8 +29,8 @@ function all(q){
 let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{const v=e.target.value.trim();if(v){const u='#/all/'+encodeURIComponent(v);if(location.hash.startsWith('#/all')){history.replaceState(null,'',u);route()}else location.hash=u}else if(location.hash.startsWith('#/all/'))location.hash='#/'},180)});
 $('.search').addEventListener('submit',e=>e.preventDefault());
 $('#lang').onclick=()=>{setLang(LANG.v==='en'?'hi':'en');chrome();lastHash=location.hash;route()};
-$('#suggest').onclick=()=>openSuggest({state:/^#\/s\/(\w\w)/.exec(location.hash)?.[1]});
+$('#suggest').onclick=()=>boot.then(()=>openSuggest({state:/^#\/s\/(\w\w)/.exec(location.hash)?.[1]})).catch(()=>{});
 addEventListener('hashchange',()=>route().catch(fail));
 const fail=e=>{console.error(e);main.replaceChildren(h('p',{class:'boot'},L('यह पन्ना नहीं खुल पाया। इंटरनेट देखकर दोबारा कोशिश करें। ','This page could not open. Check your connection and try again. '),h('button',{class:'cta',onclick:()=>location.reload()},L('दोबारा खोलें','Reload'))))};
-chrome();load().then(route).catch(fail);
+chrome();const boot=load();boot.then(()=>{ready=true;return route()}).catch(fail);
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!location.host.includes('claude'))navigator.serviceWorker.register('sw.js').catch(()=>{});

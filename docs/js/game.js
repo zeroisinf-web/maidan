@@ -1,7 +1,7 @@
 import {h,s,$,L,LANG,D,CAT,cat,marble,nm,sn,item,toast,stat,STAT} from './core.js';
 import {srcLine} from './pages.js';
 import {openSuggest} from './suggest.js';
-import {HOW,CATHOW} from './how.js';
+import {HOW,CATHOW,OWN} from './how.js';
 const CONF={A:['पक्का','Firm'],B:['ठीक-ठाक','Fair'],C:['कच्चा','Weak']};
 const FILE={hunt:'graph',war:'graph',tops:'spin',kite:'spin',wheel:'spin',react:'guess',school:'words',aksha:'guess'};
 export const parse=k=>{const[a,q]=k.split('?'),[e,v]=a.split(':');return{e,v,p:Object.fromEntries(new URLSearchParams(q||''))}};
@@ -18,7 +18,7 @@ function first(g){
   if(!a)return L('इस खेल का तारीख वाला पुराना लिखित ज़िक्र हमें अभी नहीं मिला। जो पता है वह नीचे के स्रोतों से है।','We have not yet found a dated early record of this game. What we know comes from the sources below.');
   return a.k==='ancient'?L(`सबसे पुराना ज़िक्र जो हमें मिला: ${a.t}।`,`Earliest mention we found: ${a.t}.`):a.y<1985?L(`सबसे पुराना लिखित ज़िक्र जो हमें मिला, ${a.y} का है: ${a.t}।`,`The earliest written record we found is from ${a.y}: ${a.t}.`):L(`हमें इसका लिखित ज़िक्र ${a.y} के स्रोत में मिला: ${a.t}। खेल इससे पुराना हो सकता है, पर उसका सबूत अभी नहीं मिला।`,`We found it recorded in a ${a.y} source: ${a.t}. The game may well be older, but we have no proof yet.`)}
 export async function history(main,g){
-  const {e}=g.g?parse(g.g):{}, how=(e&&(HOW[g.g.split('?')[0]]||HOW[e]))||(g.p==='S'||g.p==='D'?CATHOW[g.c]:null);
+  const {e}=g.g?parse(g.g):{}, how=g.i in OWN?OWN[g.i]:(e&&(HOW[g.g.split('?')[0]]||HOW[e]))||(g.p==='S'||g.p==='D'?CATHOW[g.c]:null);
   const st=g.s.filter(x=>x!=='IN'),home=g.pl?L(g.pl[0],g.pl[1])+', '+sn(g.s[0]):st.length?sn(st[0]):null;
   const story=[]; if(g.t)story.push(...L(g.t[0],g.t[1]).split('¶').map(t=>h('p',null,t)));
   if(!g.t||!L(...g.t).match(/\d{3}/))story.push(h('p',null,first(g)));
@@ -60,7 +60,7 @@ export function kit(main,g){
   const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
   const cnt=n=>{let c=0;const b=h('div',{class:'num'},'0'),z=d=>{c=Math.max(0,c+d);b.textContent=c};return h('div',null,h('b',null,n),b,h('div',{class:'row',style:'margin-top:8px'},h('button',{class:'cta',onclick:()=>z(1),'aria-label':n+' +1'},'+1'),h('button',{class:'line',onclick:()=>z(-1),'aria-label':n+' −1'},'−1')))};
   const start=h('button',{class:'cta',onclick:()=>{run=!run;start.textContent=run?L('रोकें','Pause'):L('चलाएँ','Start');clearInterval(iv);if(run)iv=setInterval(()=>{t++;fmt()},1000)}},L('चलाएँ','Start'));
-  const how=(g.g&&(HOW[g.g.split('?')[0]]||HOW[parse(g.g).e]))||CATHOW[g.c];
+  const how=OWN[g.i]||(g.g&&(HOW[g.g.split('?')[0]]||HOW[parse(g.g).e]))||CATHOW[g.c];
   main.replaceChildren(h('div',{class:'page'},h('div',{class:'wrap',style:'padding-block:14px 60px;max-width:820px'},h('a',{class:'back',href:'#/g/'+g.i},'← ',nm(g)),h('h1',{style:'font-size:34px;margin-bottom:16px'},L('मैदान सहायक','Field helper')),h('div',{class:'kit'},
     how?h('div',{class:'bx'},h('h3',null,L('कैसे खेलें','How to play')),g.n?h('p',null,g.n):null,steps(L(...how))):null,
     h('div',{class:'bx'},h('h3',null,L('टीम बाँटें','Make teams')),names,h('div',{class:'row',style:'margin-top:10px'},h('button',{class:'cta',onclick:()=>{const a=sh(names.value.split(/[,،\n]/).map(x=>x.trim()).filter(Boolean));if(a.length<2)return toast(L('कम से कम दो नाम लिखें','Write at least two names'));const k=Math.ceil(a.length/2);teams.replaceChildren(h('p',{style:'margin:12px 0 0'},h('b',null,L('टीम 1: ','Team 1: ')),a.slice(0,k).join(', ')),h('p',null,h('b',null,L('टीम 2: ','Team 2: ')),a.slice(k).join(', ')))}},L('दो टीम बनाएँ','Split into two')),h('button',{class:'line',onclick:()=>{const a=names.value.split(',').map(x=>x.trim()).filter(Boolean);teams.replaceChildren(h('p',{style:'margin:12px 0 0'},a.length?L('दाँव देगा: ','It is: '):L('पहले नाम लिखें','Write names first'),h('b',null,a.length?a[Math.floor(Math.random()*a.length)]:'')))}},L('दाँव किसका?','Who is it?'))),teams),

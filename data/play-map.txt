@@ -156,7 +156,7 @@ goal:ball = Dhop Khel ; Gindi ; Yubi Lakpi ; Nadan Panthukali ; Sangam Men's Pan
 dodge:ball = Dhain Goli ; Mardadi ; Rabb di Khutti ; Armu Kepathu ; Dajji Ball ; Donkey Donkey ; Eripandhu ; Peipandhu ; Cheitek Kotpi ; Sheen Jung ; Gochi Snowball Game ; Pillaiyar Pandhu ; Ledi-Bedi ; Sooru Chendu ; Abadhubi
 aim:stack = Lagori / Pitthu ; Mawpoin ; Jodi Chendu
 aim:archery = Arunachal Archery ; Khasi Archery ; Ladakhi Archery ; Sikkimese Archery ; Baiga Dhanushban ; Teer Dhanush ; Dhanuka ; Bhejabindha ; Upuk Apka Sunam ; Teer Mora Khel ; Topa Khel ; Thoda
-aim:roll = Andaman Rolling Target
+aim:roll = Andaman Rolling Target ; Shelupa Kiche
 aim:sling = Gulel (Slingshot) ; Baptheli Ke'ap ; Goncha-Tukki ; Phutkoli
 aim:spear = Bhalafenk ; Naga Spear Throw ; Chor Kejor ; Pcheda ; Gorokhiya Esari ; Valari ; Suk Langnabi
 aim:seeds = Kang ; Ghila Khel ; Inkawibah ; Inkawihnawk ; Koi (Lushei) ; Seuleucha ; Sue Goa ; Ashitsuksar ; Angami Bean Game ; Khungyung ; Khurocho ; Khurocho (Yimpang) ; Shiangtsu ; Tsoshu Khejong ; Sohkymtoi ; Khalai Sbai ; Thellu Eridhal ; Alau ; Sair Walnuts
@@ -164,7 +164,7 @@ aim:ring = Ringani ; Nicobarese Quoits ; Valay Dand
 aim:circle = Kaudi (Cowrie game) ; Kanche (Marbles) ; Billa ; Charnat ; Hadbati Khel ; Gironti ; Hankush ; Sundu Muthu ; Tripura Arrow Marbles ; Andichottu ; Kachikali ; Koya (Mango Stones)
 aim:hole = Kidi Marbles (Bhil) ; Mukkuzhiyattam ; Ten-hole Marbles (Tripura) ; Kuzhippanthu ; Ghuchchi (Coin Pit)
 aim:stick = Khila Gadhi ; Gaigodani ; Kambi Aata / Gajpani
-aim:far = Chholawngtheupa ; Kechi Piye ; Nadia Finga ; Tutemo ; Stone Skimming
+aim:far = Chholawngtheupa ; Kechi Piye ; Nadia Finga ; Tutemo ; Stone Skimming ; Losi-kuring Stone Put
 aim:pot = Matki Phod ; Tekeli Bhonga
 # --- लट्टू, पतंग ---
 tops:fight = Lattu (Spinning Top) ; Sekkor ; Kuki Whip Top ; Zilazungti
@@ -173,10 +173,10 @@ wheel:roll = Pahiya (Wheel Rolling) ; Naga Tribal Go-cart ; Rathaka
 # --- ज़ोर-आज़माइश ---
 power:tug = Rassakashi (Tug of War) ; Naga Tug of War ; Dwkhwi Sotonmung ; Four-legged Tug of War ; Thingreira Khangakhun ; Inter-island Tug of War ; Pulu ; Komora Khel ; Humo Bauli ; Muphuk Sagwnang ; Thouri Chingnabi
 power:wrestle = Kushti (Pehlwani) ; Mukna ; Kene ; Inbuan ; Gatta Gusthi ; Apiapa ; Gogripa ; Bajni ; Ad Lemga ; Nicobarese Wrestling ; Kirip ; Sohlaimmung ; Chhinj ; Onathallu ; Saldu ; Chikka
-power:stick = Insuknawr ; Wa'pong Sika ; Sansuri Kachedoi ; Achugwi Phan Sohlaimung ; Phan Sohlaimung ; Musta Seklaio ; An'ding Oka ; Khutighicha ; Niramin Sudo ; Khasi Finger-lock Push ; Tulai Langun ; Ia Tur Masi
+power:stick = Insuknawr ; Wa'pong Sika ; Sansuri Kachedoi ; Achugwi Phan Sohlaimung ; Phan Sohlaimung ; Musta Seklaio ; An'ding Oka ; Khutighicha ; Niramin Sudo ; Khasi Finger-lock Push ; Tulai Langun ; Ia Tur Masi ; Kukokile
 power:arm = Panja ; Tippri
 power:cock = Murga Jhapat ; Yen Kaonabi ; Porok-Pamin Sinam ; In-arpa Sual ; Khanchhuak Atanga Invuak Thlak ; Seboti
-power:lift = Kallu Gundu ; Ilavattakkal ; Tukitthkars ; Roong Dea ; Naal Uthana ; Jori (Mudgar) ; Gada Swinging ; Bhara Tangen ; Rah Moo Khrah
+power:lift = Kallu Gundu ; Ilavattakkal ; Tukitthkars ; Roong Dea ; Naal Uthana ; Jori (Mudgar) ; Gada Swinging ; Bhara Tangen ; Rah Moo Khrah ; Pang Lhabsol Boulder Race
 duel:stick = Silambam ; Gatka ; Lathi Khela ; Kalaripayattu ; Sqay ; Thang-Ta ; Mardani Khel ; Sarit Sarak ; Kuttu Varisai ; Adimurai ; Nicobarese Stick Fencing ; Paika Akhada ; Gauda Badi ; Baneti ; Pari-Khanda ; Dandpatta ; Karra Samu ; Kathi Samu ; Kuluke
 duel:kick = Aki Kiti ; Dapo
 # --- दौड़ ---

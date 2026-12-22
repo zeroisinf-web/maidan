@@ -139,15 +139,15 @@
 रंग-रंग (टिप्पी-टॉप)|Colour Colour|colour-colour;tippi-tippi-top;కలర్స్ ఆట|IN,JK,AP,TG|10|C|KKL|D||
 आर्यो-मार्यो|Aaryo Maryo||JK|10|A|WJK|Q||पारी चुनने का मंत्र-खेल
 स्क़ै|Sqay|SQAY|JK|8|A|WEN|S||
-लद्दाखी पोलो|Ladakhi Polo|Polo|LA|9|A|INZ,WLA|S|लेह, द्रास, चुशोत|घोड़े: बिना हिंसा
-लद्दाखी तीरंदाज़ी|Ladakhi Archery|archery|LA|6|A|INZ,WLA|D|लेह|
+लद्दाखी पोलो|Ladakhi Polo|Polo|LA|9|A|INZ,WLA,IJB|S|लेह, द्रास, चुशोत|घोड़े: बिना हिंसा
+लद्दाखी तीरंदाज़ी|Ladakhi Archery|archery|LA|6|A|INZ,WLA,IJB|D|लेह|
 ठोडा|Thoda|Thoda;ठोडा|HP,UK|6|A|WHP,INZ|S|शिमला, सिरमौर, सोलन|तीर, नृत्य और संगीत
 छिंज|Chhinj|छिंज|HP,JK|8|B|WHP|S||मेले की कुश्ती; स्रोत मज़बूत करना बाक़ी
 गिंदी (गेंद मेला)|Gindi|Gindi mela;हथ गिंदी|UK|6|A|WUK,KUK|S|डाडामंडी, थलनदी (पौड़ी)|मकर संक्रांति पर
-मुर्गा-झपट|Murga Jhapat|Murgha Jhapat;கோழிச்சண்டை;Arpa Insual;कुकरा-कुकरी;কুকুৰা যুঁজ খেল;Morog Lorai;Kukudaladhei;मुर्गा झबेटी|IN,UK,TN,CG,AS,WB,MZ,OD|8|C|IKS,WTA,CGK,TRI,KUK|S||एक टाँग पर भिड़ंत
+मुर्गा-झपट|Murga Jhapat|Murgha Jhapat;கோழிச்சண்டை;Arpa Insual;कुकरा-कुकरी;কুকুৰা যুঁজ খেল;Morog Lorai;Kukudaladhei;मुर्गा झबेटी;Awudu kumugho|IN,UK,TN,CG,AS,WB,MZ,OD,NL|8|C|IKS,WTA,CGK,TRI,KUK,ITR|S||एक टाँग पर भिड़ंत
 सुर्र|Surr||UP|5|A|IKS,WEN|S|अयोध्या|
 दंगल-पतंग: कबूतरबाज़ी|Kabootarbaazi||DL,UP,PB,HR|9|B|WEN|H|पुरानी दिल्ली, लखनऊ|जानवर: केवल इतिहास
-पोषम-पा|Posham Pa|पोसम पा;Openti Bioscope;London Aata|IN,UP,DL,CG|10|C|CGK,WEN|D||
+पोषम-पा|Posham Pa|पोसम पा;Openti Bioscope;London Aata|IN,UP,DL,CG|10|C|CGK,WEN,ITR|D||
 अक्कड़-बक्कड़|Akkad Bakkad|अटकन-मटकन;Openti;અડકો;ओक्का-बोक्का|IN,UP,CG|10|C|CGK,CGG,PRT|D||
 घोघो रानी|Ghogho Rani|घोर घोर रानी;गोल गोल रानी;Ghogho-Ghogho Rani|UP,CG,JH,BR|10|A|CGH,CGG,WCG,PRT|S||
 लाठी-संचालन (बनेटी)|Baneti|બનેટી;Lathi|GJ,UP,BR|8|C|GJV|S||
