@@ -72,7 +72,7 @@ MOD|स्कूली खेल: ESPNcricinfo और USC Folklore Archive||web|
 PLI|पालि ग्रंथ (दीघनिकाय) की खेल-सूची||ancient|https://en.wikipedia.org/wiki/List_of_games_that_Buddha_would_not_play
 MAN|मानसोल्लास (12वीं सदी, सोमेश्वर तृतीय)||ancient|https://en.wikipedia.org/wiki/Manasollasa
 MNS|मानसोल्लास की क्रीड़ाएँ – sreenivasaraos.com||ancient|https://sreenivasaraos.com/tag/vimsathi/
-KUK|भीष्म कुकरेती, Folk Games of Uttarakhand (खोज-परिणामों से पढ़ा)|2014|web|https://www.merapahadforum.com/culture-of-uttarakhand/folk-games-of-uttarakhand/50/
+KUK|मेरा पहाड़ फ़ोरम: उत्तराखंड की लोक क्रीड़ाएँ (भीष्म कुकरेती का संग्रह)|2014|web|https://www.merapahadforum.com/index.php?topic=580.0
 UKP|उत्तराखंड खेल महाकुंभ के समाचार||news|https://www.etvbharat.com/
 DEX|Daily Excelsior||news|https://www.dailyexcelsior.com/
 LDG|लद्दाख प्रशासन – Indus Dispatch||govt|https://ladakh.gov.in/indusdispatch
@@ -102,7 +102,10 @@ MHB|मराठी बचपन के खेल: मायबोली चर�
 MNP|मैतेई देसी खेल: Imphal Times और विकिपीडिया (खोज-परिणामों से)||news|https://www.imphaltimes.com/articles/indigenous-games-of-meitei/
 AKH|अखाड़े की कसरतें: विकिपीडिया (Pehlwani), The Federal||web|https://thefederal.com/category/the-eighth-column/how-varanasi-akhadas-hook-religion-with-wrestling-98929
 AIN|आईन-ए-अकबरी पर लेख (मुग़ल काल के खेल)|1590|ancient|https://www.dawn.com/news/616197
-PRT|प्रतापगढ़ (उ.प्र.) के पारंपरिक खेल (खोज-परिणामों से)||web|https://www.pratapgarhup.in/p/traditional-sports-pratapgarh.html
+PRT|प्रतापगढ़ (उ.प्र.) के पारंपरिक खेल||web|https://www.pratapgarhup.in/p/traditional-sports-pratapgarh.html
 KAR|कर्नाटक के लोक-खेल: जानपद परिषद, होनलु, Karnataka.com (खोज-परिणामों से)||web|https://www.karnataka.com/profile/traditional-games/
 MYS|श्रीतत्त्वनिधि (कौतुकनिधि): Deccan Herald का लेख||ancient|https://deccanherald.com/spectrum/spectrum-top-stories/art-play-676569.html
 RCL|आम जानकारी से जोड़ा गया; लिखित स्रोत अभी जोड़ना बाक़ी||recall|
+IMT|Imphal Times: Indigenous games of Meitei|2023|news|https://www.imphaltimes.com/articles/indigenous-games-of-meitei/
+OMM|ommeodinodi: कर्नाटक के जानपद खेल (कन्नड)|2015|web|https://ommeodinodi.wordpress.com/2015/01/14/
+MAY|मायबोली: लहानपणीचे खेळ (मराठी पाठकों की यादें)|2009|web|https://www.maayboli.com/node/8235

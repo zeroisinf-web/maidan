@@ -46,7 +46,7 @@ export default function home(root,k,q){
     h('div',{class:'row'},h('a',{class:'cta',href:'#/g/'+g.i},L('इतिहास और खेल','History and play')),more?h('a',{class:'line',href:'#/s/'+c},L(`और देखें (${x.pins.length})`,`Explore more (${x.pins.length})`)):null),
     x.also.length?h('p',{style:'margin:14px 0 0;font-size:16px'},L('ये भी मशहूर: ','Also famous: '),x.also.map((i,j)=>[j?', ':'',h('a',{href:'#/g/'+D.games[i].i},nm(D.games[i]))])):null)};
   function pick(c){sel=c;for(const j in el)el[j].classList.toggle('on',j===c);india();if(innerWidth<=900)side.scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'start'});else side.scrollTop=0}
-  function india(){
+  function india(){head.classList.add('in');
     head.replaceChildren(h('h1',null,L('भारत का हर खेल, अपनी मिट्टी पर','Every Indian game, on its own soil')),h('p',null,L(`${nf(D.games.length)} खेल, 36 राज्य और केंद्रशासित प्रदेश, ${nf(playN)} यहीं खेलने लायक`,`${nf(D.games.length)} games, 36 states and territories, ${nf(playN)} playable here`)));
     const all=D.games.filter(g=>g.s[0]==='IN'&&g.g), day=all[Math.floor(Date.now()/864e5)%all.length];
     side.replaceChildren(...[sel?famous(sel,true):h('div',{class:'fam'},h('p',{class:'k'},L('आज का खेल','Game of the day')),h('h2',null,nm(day)),h('p',null,L('नक्शे पर कोई राज्य छुएँ, या यहीं से शुरू करें।','Tap a state on the map, or start here.')),h('a',{class:'cta',href:'#/g/'+day.i},L('इतिहास और खेल','History and play'))),
@@ -61,7 +61,7 @@ export default function home(root,k,q){
   function size(){if(!zoom)return;const u=unit(),R=st[k].r; for(const p of pins){const r=Math.max(Math.min(R*.52,12*u),3.4*u)*(p.g.x===st[k].f?1.5:1);p.c.setAttribute('r',r);p.c.setAttribute('stroke-width',(p.ex?1.6:.7)*u);if(p.t){p.t.setAttribute('font-size',15*u);p.t.setAttribute('stroke-width',4*u);p.t.setAttribute('y',p.y-r-5*u)}}}
   function state(){
     const x=st[k]; el[k].classList.add('on'); field.append(h('div',{class:'zb'},[['+',.7,L('बड़ा करें','Zoom in')],['−',1.4,L('छोटा करें','Zoom out')]].map(([t,f,a])=>h('button',{'aria-label':a,onclick:()=>{const r=svg.getBoundingClientRect();scale(f,r.x+r.width/2,r.y+r.height/2)}},t))));
-    head.replaceChildren(h('a',{class:'back',href:'#/'},'← ',L('पूरा भारत','All India')),h('h1',null,sn(k)),h('p',null,L(`${x.pins.length} खेल। कोई कंचा छुएँ।`,`${x.pins.length} games. Tap a marble.`)));
+    head.classList.remove('in');head.replaceChildren(h('a',{class:'back',href:'#/'},'← ',L('पूरा भारत','All India')),h('h1',null,sn(k)),h('p',null,L(`${x.pins.length} खेल। कोई कंचा छुएँ।`,`${x.pins.length} games. Tap a marble.`)));
     pins=x.pins.map(([i,px,py,ex])=>{const g=D.games[i],c=s('circle',{cx:px,cy:py,fill:`url(#m${g.c})`}),e=s('g',{class:'pin'},c);const p={g,x:px,y:py,ex,c,el:e};if(i===x.f){p.t=s('text',{class:'lb',x:px,y:py},short(nm(g)));e.append(p.t)}return p});
     pins.sort((a,b)=>(a.g.x===x.f)-(b.g.x===x.f)); gP.append(...pins.map(p=>p.el)); setTimeout(size,calm.matches?0:540); size();
     const cnt={};pins.forEach(p=>cnt[p.g.c]=(cnt[p.g.c]||0)+1);

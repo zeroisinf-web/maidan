@@ -33,7 +33,7 @@
 ओंथाई दोनखोमनाइ|Onthai Dwnkhwmanai||AS|9|A|BDO|S|Kochugaon, Kokrajhar@26.56,90.05|पानी में छिपा पत्थर खोजना
 दाओखा जानाइ|Daokha Janai||AS|9|A|BDO|S|Kochugaon, Kokrajhar@26.56,90.05|गीत के साथ कौआ बनकर पानी में पकड़म-पकड़ाई
 सानस्रिनाइ|Sansrinai||AS|9|A|BDO|S|Kochugaon, Kokrajhar@26.56,90.05|बोडो तैराकी-दौड़
-पानी पर पत्थर उछालना|Stone Skimming|Onthai Embu Barhwnai;Chechekanga;Dica-kechianga;Ducks and drakes|AS,AN|9|A|BDO,MAN85|D|Kochugaon, Kokrajhar@26.56,90.05|चपटा पत्थर या सीप पानी की सतह पर उछालना; बोडो और अंडमानी दोनों में दर्ज
+पानी पर पत्थर उछालना|Stone Skimming|Onthai Embu Barhwnai;Chechekanga;Dica-kechianga;Ducks and drakes;छिछली|AS,AN,UP|9|A|BDO,MAN85,PRT|D|Kochugaon, Kokrajhar@26.56,90.05|चपटा पत्थर या सीप पानी की सतह पर उछालना; बोडो और अंडमानी दोनों में दर्ज
 ## गारो, मेघालय
 आनदिंग ओका|An'ding Oka|Ading-sala;An.ding Oka|ML|8|A|GAR,PLF|S|Garo Hills@25.51,90.22|बैठकर लकड़ी पकड़कर एक-दूसरे को खींचना
 सुए गोआ|Sue Goa|Sue-goa|ML|6|A|GAR,PLF|D|Garo Hills@25.51,90.22|बड़ी घिला फली के बीज से निशाना; गोटी जीतने-हारने वाला गारो खेल

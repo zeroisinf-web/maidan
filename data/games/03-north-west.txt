@@ -31,7 +31,7 @@
 चूँढी-मुक्का|Chundhi Mukka|ਚੂੰਢੀ-ਮੁੱਕਾ|PB|10|A|WPA|Q||
 ऊठक-बैठक|Uthak Baithak|ਊਠਕ ਬੈਠਕ|PB|10|A|WPA,WPM|Q||
 दो मंज़ली|Do Manzli|ਦੋ ਮੰਜ਼ਲੀ|PB|5|A|WPA|Q||
-नदी-किनारा|Nadi Kinara|ਨਦੀ ਕਿਨਾਰਾ;Kere Dada;ಕೆರೆ ದಡ;नदी-दड|PB,IN,KA|10|C|WPA,WPM,KAR|S||
+नदी-किनारा|Nadi Kinara|ਨਦੀ ਕਿਨਾਰਾ;Kere Dada;ಕೆರೆ ದಡ;नदी-दड;केरे-दंडे|PB,IN,KA|10|C|WPA,WPM,KAR,OMM|S||
 चिड़ी उड़, काँ उड़|Chidiya Ud|ਚਿੜੀ ੳੱਡ ਕਾਂ ਉੱਡ;ਚਿੜੀ ਓੱਡ;ચકલી ઊડે|IN,PB,GJ|10|C|WPA,GJV|D||
 लंगड़ा शेर|Langra Sher|ਲੰਗੜਾ ਸ਼ੇਰ|PB|5|A|WPA|Q||
 भड़प्पा-सोटी|Bharappa Soti|ਭੜੱਪਾ ਸੋਟੀ|PB|6|A|WPA|Q||
@@ -143,11 +143,11 @@
 लद्दाखी तीरंदाज़ी|Ladakhi Archery|archery|LA|6|A|INZ,WLA|D|लेह|
 ठोडा|Thoda|Thoda;ठोडा|HP,UK|6|A|WHP,INZ|S|शिमला, सिरमौर, सोलन|तीर, नृत्य और संगीत
 छिंज|Chhinj|छिंज|HP,JK|8|B|WHP|S||मेले की कुश्ती; स्रोत मज़बूत करना बाक़ी
-गिंदी (गेंद मेला)|Gindi|Gindi mela|UK|6|A|WUK|S|डाडामंडी, थलनदी (पौड़ी)|मकर संक्रांति पर
-मुर्गा-झपट|Murga Jhapat|Murgha Jhapat;கோழிச்சண்டை;Arpa Insual;कुकरा-कुकरी;কুকুৰা যুঁজ খেল;Morog Lorai;Kukudaladhei|IN,UK,TN,CG,AS,WB,MZ,OD|8|C|IKS,WTA,CGK,TRI|S||एक टाँग पर भिड़ंत
+गिंदी (गेंद मेला)|Gindi|Gindi mela;हथ गिंदी|UK|6|A|WUK,KUK|S|डाडामंडी, थलनदी (पौड़ी)|मकर संक्रांति पर
+मुर्गा-झपट|Murga Jhapat|Murgha Jhapat;கோழிச்சண்டை;Arpa Insual;कुकरा-कुकरी;কুকুৰা যুঁজ খেল;Morog Lorai;Kukudaladhei;मुर्गा झबेटी|IN,UK,TN,CG,AS,WB,MZ,OD|8|C|IKS,WTA,CGK,TRI,KUK|S||एक टाँग पर भिड़ंत
 सुर्र|Surr||UP|5|A|IKS,WEN|S|अयोध्या|
 दंगल-पतंग: कबूतरबाज़ी|Kabootarbaazi||DL,UP,PB,HR|9|B|WEN|H|पुरानी दिल्ली, लखनऊ|जानवर: केवल इतिहास
 पोषम-पा|Posham Pa|पोसम पा;Openti Bioscope;London Aata|IN,UP,DL,CG|10|C|CGK,WEN|D||
-अक्कड़-बक्कड़|Akkad Bakkad|अटकन-मटकन;Openti;અડકો|IN,UP,CG|10|C|CGK,CGG|D||
-घोघो रानी|Ghogho Rani|घोर घोर रानी;गोल गोल रानी;Ghogho-Ghogho Rani|UP,CG,JH,BR|10|A|CGH,CGG,WCG|S||
+अक्कड़-बक्कड़|Akkad Bakkad|अटकन-मटकन;Openti;અડકો;ओक्का-बोक्का|IN,UP,CG|10|C|CGK,CGG,PRT|D||
+घोघो रानी|Ghogho Rani|घोर घोर रानी;गोल गोल रानी;Ghogho-Ghogho Rani|UP,CG,JH,BR|10|A|CGH,CGG,WCG,PRT|S||
 लाठी-संचालन (बनेटी)|Baneti|બનેટી;Lathi|GJ,UP,BR|8|C|GJV|S||

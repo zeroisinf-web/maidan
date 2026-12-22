@@ -34,12 +34,12 @@
 बोथाटी|Bothati||MH|8|A|WEN|H||घोड़े पर भाले का मराठा युद्ध-खेल; सिर्फ़ इतिहास
 लेज़ीम|Lezim|लेझीम|MH,GJ|8|B|WEN|S||झनझनाते लेज़ीम के साथ कसरत और ताल
 # --- मणिपुर ---
-लमजेल|Lamjel|Lamchel;Kiyang Lamjel|MN|8|A|MNP|S|इंफाल@24.81,93.94|पुरानी मैतेई दौड़-प्रतियोगिता
-मङजोङ|Mangjong||MN|8|A|MNP|S||मैतेई लंबी कूद
+लमजेल|Lamjel|Lamchel;Kiyang Lamjel|MN|8|A|MNP,IMT|S|इंफाल@24.81,93.94|पुरानी मैतेई दौड़-प्रतियोगिता
+मङजोङ|Mangjong||MN|8|A|MNP,IMT|S||मैतेई लंबी कूद
 लिकोन शानबा|Likon Shanaba|Likkon Sannaba|MN|2|A|MNP|Q||
-हौदोङ कौबी|Houdong Koubi||MN|10|A|MNP|Q||
-तोङद्रङमल|Tongdrangmal||MN|10|A|MNP|Q||
-लाइधिबी शानबा|Laidhibi Sanaba||MN|10|A|MNP|S||गुड़ियों का खेल
+हौदोङ कौबी|Houdong Koubi||MN|10|A|MNP,IMT|Q||
+तोङद्रङमल|Tongdrangmal||MN|10|A|MNP,IMT|Q||
+लाइधिबी शानबा|Laidhibi Sanaba||MN|10|A|MNP,IMT|S||गुड़ियों का खेल
 # --- उत्तर भारत ---
 परी-खंडा|Pari-Khanda|Pari Khanda|BR,JH|8|A|WEN|S||ढाल और तलवार की कला; छऊ नृत्य की जड़
 जोड़ी (मुगदर)|Jori (Mudgar)|Mugdar;Mudgar;Indian club;जोड़ी फेरना|UP,PB,IN|8|B|AKH|S|वाराणसी@25.32,82.97|भारी मुगदर घुमाने की होड़
@@ -49,10 +49,10 @@
 चंदल-मंडल|Chandal Mandal||UP,IN|2|B|AIN|R|आगरा@27.18,78.01|आईन-ए-अकबरी में दर्ज; पूरे नियम अभी नहीं मिले
 नेज़ाबाज़ी|Neza Baazi|Tent pegging|PB,HR,IN|9|C|WEN|H||घुड़सवारी और भाला; सिर्फ़ इतिहास
 झाबर|Jhabar||UP|5|A|PRT|S|प्रतापगढ़@25.90,81.94|फुर्ती वाला गाँव का खेल
-शोरां|Shoran||UP|5|A|PRT|Q|प्रतापगढ़@25.90,81.94|
+शोरां|Shoran||UP|5|A|PRT|S|प्रतापगढ़@25.90,81.94|
 चिल्होर|Chilhor|Chilhor Pati|UP|5|A|PRT|S|प्रतापगढ़@25.90,81.94|आम-महुए के बाग़ में गर्मी की दोपहर का खेल
-चौवा-मग्धा|Chauva Magdha||UP|2|A|PRT|Q|प्रतापगढ़@25.90,81.94|
-काल-कलौटी|Kaal Kalauti||UP|10|A|PRT|Q|प्रतापगढ़@25.90,81.94|बारिश बुलाने का बच्चों का खेल-गीत
+चौवा-मग्धा|Chauva Magdha||UP|2|A|PRT|D|प्रतापगढ़@25.90,81.94|
+काल-कलौटी|Kaal Kalauti|काले मेघा पानी दे|UP|10|A|PRT|H|प्रतापगढ़@25.90,81.94|बारिश बुलाने का बच्चों का खेल-गीत
 चाँई-माँई|Chain Main|चांई मांई|UP,MP|10|A|BUN|S|बुंदेलखंड@25.45,78.57|हाथ फैलाकर गोल घूमना
 दुका-दुकौअल|Duka Dukaual||UP,MP|5|A|BUN|S|बुंदेलखंड@25.45,78.57|छिपने-ढूँढने का बुंदेली रूप
 मगरतला|Magartala||UP,MP|5|A|BUN|Q|बुंदेलखंड@25.45,78.57|

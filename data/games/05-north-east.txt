@@ -49,7 +49,7 @@
 शेन जुँझ|Hen Juj|শেন যুঁজ;শেন মেলা|AS|9|A|WAS|H||बाज़; केवल इतिहास
 हाथी जुँझ|Hati Juj|হাতী যুঁজ;বাঘ-ভালুক যুঁজ;ঘঁৰিয়াল যুঁজ|AS|9|A|WAS|H|रंगघर, शिवसागर|आहोम काल; केवल इतिहास
 घोड़ा-दौड़|Ghora Dour|ঘোঁৰা দৌৰ;ઘોડદોડ (રમત)|AS,GJ|9|C|WAS,GJV|H||केवल इतिहास
-बलिट ज़िलगुटी (पान ढूँढो)|Vigopitayashty Anveshana|Balit Xilguti;Kichu Kichu Tambulam;கிச்சுக் கிச்சுத் தம்பலம்|AS,TN|10|A|IKS,WTA|D||रेत में छिपी चीज़ ढूँढना
+बलिट ज़िलगुटी (पान ढूँढो)|Vigopitayashty Anveshana|Balit Xilguti;Kichu Kichu Tambulam;கிச்சுக் கிச்சுத் தம்பலம்;उप्पुप्पु कड्डि;ಉಪ್ಪುಪ್ಪು ಕಡ್ಡಿ|AS,TN,KA|10|A|IKS,WTA,OMM|D||रेत में छिपी चीज़ ढूँढना
 रिमिन निहलाइबा|Rimin Nihlaiba||AS|10|A|WAS2|Q||दिमासा
 लोंगखाइडु शिगबा|Longkhaidu Shigba||AS|6|A|WAS2|Q||दिमासा
 सगोल काङजै|Sagol Kangjei|ꯁꯒꯣꯜ ꯀꯥꯡꯖꯩ|MN|9|A|IKS,WEN,WMT|S|इंफाल|आधुनिक पोलो की जड़
@@ -58,15 +58,15 @@
 युबी लाकपी|Yubi Lakpi|যুবি লাকপি|MN|5|A|IKS,WEN,WMT|S|इंफाल|नारियल छीनना
 काङ|Kang|Kang Shanaba;Kaang|MN|6|A|IKS,WEN,WMT,HOD|D||
 हियाङ तान्नबा|Hiyang Tannaba|Hiyang tanaba|MN|9|A|WEN,WMT,MLC|S|कांगला|
-अरम्बाई हुन्बा|Arambai Hunba|Arambai Hunba;ਅਰੰਬਾਈ ਹੁਨਬਾ|MN|6|A|WEN,WMT|S||घोड़े से बाण फेंकना
+अरम्बाई हुन्बा|Arambai Hunba|Arambai Hunba;ਅਰੰਬਾਈ ਹੁਨਬਾ|MN|6|A|WEN,WMT,IMT|S||घोड़े से बाण फेंकना
 वू लाओबी|Woo Laobi|Woo Laobi|MN|5|A|WEN,WMT|S||"वू" बोलते हुए छूना; कबड्डी जैसा
 थांग-ता|Thang-Ta|Thang Ta;Cheibi|MN|8|A|WEN|S||
 सरित-सरक|Sarit Sarak|Sarit Sarak|MN|8|A|WEN|S||
-चैतेक कोत्पी|Cheitek Kotpi||MN|6|A|WEN|S||बाँस की छड़ी से धूल उछालकर निशाना
+चैतेक कोत्पी|Cheitek Kotpi||MN|6|A|WEN,IMT|S||बाँस की छड़ी से धूल उछालकर निशाना
 काङखिन|Kaangkhin||MN|10|A|WEN|S||पैर पर बीज रखकर लंगड़ी चाल
 खुल्लोकपी|Khullokpi||MN|10|A|WEN|D||कंकड़ हाथ की पीठ से उछालकर लपकना
-मरुम कोनबी|Marum Konbi||MN|10|A|WEN|S||अंडे सेने का अभिनय
-फिबुल हाबी|Phibul Haabi||MN|5|A|WEN|S||घोड़ा और सवार, घेरे में
+मरुम कोनबी|Marum Konbi||MN|10|A|WEN,IMT|S||अंडे सेने का अभिनय
+फिबुल हाबी|Phibul Haabi||MN|5|A|WEN,IMT|S||घोड़ा और सवार, घेरे में
 सेबोती|Seboti||MN|8|A|WEN|S||उकड़ूँ बैठकर पैर चलाना
 येन काओनबी|Yen Kaonabi||MN|8|A|WEN|S||एक टाँग पर मुर्गा-भिड़ंत
 इन्सुकनौर|Insuknawr|ইনচুকনর|MZ|8|A|WEN,TIT,MLC|S||डंडे से धकेलना

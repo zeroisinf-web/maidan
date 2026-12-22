@@ -41,8 +41,8 @@ export async function history(main,g){
       h('section',null,h('h2',null,L('स्रोत','Sources')),h('p',null,L('भरोसा: ','Confidence: '),h('b',null,L(...CONF[g.k]))),h('ul',{class:'fact'},g.r.map(srcLine)),h('button',{class:'line',onclick:()=>openSuggest({name:nm(g),state:st[0],how:''})},L('कुछ ग़लत या अधूरा है? बताइए','Something wrong or missing? Tell us'))),
       near.length?h('section',null,h('h2',null,L('ऐसे और खेल','More like this')),h('ul',{class:'ls'},near.map(x=>h('li',null,item(x))))):null))));
   if(g.g)try{const r=rulesOf(g,await engine(e));if(r)rb.replaceChildren(h('section',{style:'margin-top:28px'},h('h2',null,L('इस साइट पर कैसे खेलें','How it plays here')),steps(L(...r))))}catch(x){console.error(x)}}
-export async function play(main,g){
-  if(!g.g)return void(location.hash='#/g/'+g.i); const {e,v,p}=parse(g.g),m=await engine(e); let end,mode,level=1;
+export async function play(main,g,live=()=>true){
+  if(!g.g)return void(location.hash='#/g/'+g.i); const {e,v,p}=parse(g.g),m=await engine(e); if(!live())return; let end,mode,level=1;
   const modes=m.modes?.(v,p,e)||['solo']; mode=modes[0]; const stage=h('div',{class:'stage'}),M={ai:L("कंप्यूटर से","vs computer"),two:L("दो खिलाड़ी","Two players"),four:L("चार खिलाड़ी","Four players"),solo:""},r=m.rules?.(v,p,e);
   const start=()=>{end?.();const msg=h('p',{class:'msg',role:'status','aria-live':'polite'}),sc=h('div',{class:'score'}),body=h('div',{style:'width:100%;display:flex;flex-direction:column;align-items:center;gap:12px'}),dead={v:false};
     stage.replaceChildren(sc,msg,body,...(r?[h('details',{class:'rules',open:true},h('summary',null,L('नियम','Rules')),steps(L(...r)))]:[]));
